@@ -237,7 +237,7 @@ A country with several cables still has a weakness if they share a route or a la
 
 ## Choosing links
 
-For the clinic, the choices follow from the physics. Copper to fixed desks gives reliable full-duplex gigabit links. Wi-Fi serves the waiting room and the tablets that staff carry. The connection to the outside world should be the best wired or fibre service available, with a second, independent path, often a mobile data link from a different provider, for the days when the first fails. Chapter 13 returns to this design. Whatever is chosen, write down where each cable runs, what each provider supplies and how to report a fault to each of them, because the record is worth most on the day something breaks.
+For the clinic, the choices follow from the physics. Copper to fixed desks gives reliable full-duplex gigabit links. Wi-Fi serves the waiting room and the tablets that staff carry. The connection to the outside world should be the best wired or fibre service available, with a second, independent path, often a mobile data link from a different provider, for the days when the first fails. Chapter 13 returns to this design. Whatever is chosen, write down where each cable runs, what each provider supplies and how to report a fault to each of them, because this record is worth most on the day that something breaks. Review it whenever anything changes, however small the change seems at the time.
 
 ## Exercises
 
