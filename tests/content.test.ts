@@ -93,4 +93,13 @@ describe.each(published.map((p) => [p.course.card.id, p.course] as const))('publ
     const questions = [...chapters.flatMap((c) => c.quiz), ...detail.exam].map((q) => q.q);
     expect(repeated(questions)).toEqual([]);
   });
+
+  // The app shows options in the order written, so a favoured position would let a student guess.
+  it('spreads the correct answers across positions', () => {
+    const sets = { 'chapter quizzes': chapters.flatMap((c) => c.quiz), 'final exam': detail.exam };
+    for (const [label, questions] of Object.entries(sets)) {
+      const counts = [0, 1, 2, 3].map((position) => questions.filter((q) => q.answer === position).length);
+      expect(Math.max(...counts) / questions.length, label).toBeLessThanOrEqual(0.4);
+    }
+  });
 });
