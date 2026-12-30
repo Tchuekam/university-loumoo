@@ -30,10 +30,10 @@ quiz:
   - q: Why does the Internet use packet switching rather than reserved circuits?
     options:
       - Packets never get lost.
-      - A circuit cannot carry digital data.
       - Links are shared on demand, which suits traffic that arrives in bursts.
+      - A circuit cannot carry digital data.
       - Packet switching needs no addresses.
-    answer: 2
+    answer: 1
     why: Capacity is not held idle for silent users, at the cost of queues and occasional loss.
   - q: A 1,500-byte packet is sent on a 10 Mbit/s link. About how long does it take to put all its bits on the link?
     options:
@@ -46,10 +46,10 @@ quiz:
   - q: Which delay depends on the distance between the two ends?
     options:
       - Transmission delay
-      - Processing delay
-      - Queueing delay
       - Propagation delay
-    answer: 3
+      - Queueing delay
+      - Processing delay
+    answer: 1
     why: Signals travel at a finite speed, so longer paths take longer however fast the link.
   - q: Which layer delivers data between programs rather than between machines?
     options:
@@ -61,11 +61,11 @@ quiz:
     why: Port numbers in the transport header identify the program on each host.
   - q: What happens to a packet's headers as it passes down the stack on the sending host?
     options:
-      - Each layer removes the header above.
-      - All layers share one header.
       - Each layer adds its own header around what it received.
+      - All layers share one header.
+      - Each layer removes the header above.
       - Headers are added only by routers.
-    answer: 2
+    answer: 0
     why: The receiving host removes them in the reverse order.
   - q: A queue at a router's outgoing link is full when another packet arrives. What usually happens?
     options:
@@ -79,9 +79,9 @@ quiz:
     options:
       - Selling domain names.
       - Assigning addresses to phones.
-      - Storing web pages permanently.
       - Letting networks connect to each other and exchange traffic directly.
-    answer: 3
+      - Storing web pages permanently.
+    answer: 2
     why: Local exchange keeps local traffic local, which lowers delay and cost.
 ---
 

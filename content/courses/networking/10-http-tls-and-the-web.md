@@ -43,11 +43,11 @@ quiz:
     why: Codes beginning with 4 mean the request cannot be fulfilled as made.
   - q: Which three properties does TLS give a connection?
     options:
-      - Encryption, integrity and authentication of the server.
       - Speed, anonymity and compression.
+      - Encryption, integrity and authentication of the server.
       - Routing, addressing and switching.
       - Backup, caching and logging.
-    answer: 0
+    answer: 1
     why: Anonymity is not among them, since addresses remain visible.
   - q: What does a certificate authority check before issuing an ordinary certificate?
     options:
@@ -60,10 +60,10 @@ quiz:
   - q: Which of these can an observer on the network still learn about an HTTPS visit?
     options:
       - The passwords typed into forms.
-      - The contents of the pages.
-      - The cookies sent.
       - Which server address the device is talking to.
-    answer: 3
+      - The cookies sent.
+      - The contents of the pages.
+    answer: 1
     why: Packets must still be addressed to be delivered.
   - q: What is the main change HTTP/2 brought over HTTP/1.1?
     options:
@@ -75,11 +75,11 @@ quiz:
     why: Requests no longer queue behind one another on a connection.
   - q: Why should certificate renewal be automated?
     options:
-      - Manual certificates are illegal.
-      - Automation makes encryption stronger.
       - Permitted lifetimes are short and getting shorter, and forgotten renewals cause outages.
+      - Automation makes encryption stronger.
+      - Manual certificates are illegal.
       - Browsers require a robot to sign them.
-    answer: 2
+    answer: 0
     why: The maximum for public certificates has been 200 days since March 2026.
   - q: A certificate for *.sanza.example covers which name?
     options:

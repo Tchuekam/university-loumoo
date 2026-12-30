@@ -50,11 +50,11 @@ quiz:
     why: 192.168.0.0/16 is one of the three ranges reserved for private networks.
   - q: A host at 192.168.10.20/26 wants to reach 192.168.10.90. What does it do?
     options:
-      - Sends directly with ARP, since they share a /24.
       - Sends to its default gateway, since 90 is in a different /26.
+      - Sends directly with ARP, since they share a /24.
       - Broadcasts the packet to the whole Internet.
       - Drops the packet.
-    answer: 1
+    answer: 0
     why: The /26 containing .20 runs from .0 to .63, so .90 is outside it.
   - q: What does a device use if DHCP gets no answer on an IPv4 network?
     options:
@@ -66,11 +66,11 @@ quiz:
     why: Seeing a 169.254 address is a sign that no DHCP server replied.
   - q: What does ARP do?
     options:
-      - Finds the MAC address for an IPv4 address on the local network.
-      - Assigns IP addresses.
       - Encrypts packets.
+      - Assigns IP addresses.
+      - Finds the MAC address for an IPv4 address on the local network.
       - Finds the route to another continent.
-    answer: 0
+    answer: 2
     why: Frames need a hardware address even when packets carry an IP address.
   - q: How long is an IPv6 address?
     options:
@@ -83,10 +83,10 @@ quiz:
   - q: What happened to AFRINIC's supply of IPv4 addresses in January 2020?
     options:
       - It ran out completely.
-      - It entered the final phase of its exhaustion policy, with only small blocks available.
-      - It was replaced by IPv6.
       - It doubled.
-    answer: 1
+      - It was replaced by IPv6.
+      - It entered the final phase of its exhaustion policy, with only small blocks available.
+    answer: 3
     why: Networks could then obtain only limited amounts of new IPv4 space.
 ---
 

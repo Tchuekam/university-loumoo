@@ -29,18 +29,18 @@ quiz:
   - q: What should a network design start from?
     options:
       - The newest equipment available.
-      - What people need to do and what happens if they cannot.
       - The number of colours of cable.
+      - What people need to do and what happens if they cannot.
       - The provider's advertisement.
-    answer: 1
+    answer: 2
     why: Requirements decide what is worth buying and how much resilience is justified.
   - q: In a clinic with one router and two internet links, what is a single point of failure?
     options:
-      - The second internet link.
-      - The guest network.
       - The router.
+      - The guest network.
+      - The second internet link.
       - The network diagram.
-    answer: 2
+    answer: 0
     why: If it fails, both links are useless until it is replaced.
   - q: Two independent links are available 99 and 95 per cent of the time. Roughly how often is at least one available?
     options:
@@ -53,10 +53,10 @@ quiz:
   - q: What would make two internet links less independent than they seem?
     options:
       - Different providers.
-      - One using fibre and one mobile radio.
-      - Separate power supplies.
       - Both running through the same duct into the building.
-    answer: 3
+      - Separate power supplies.
+      - One using fibre and one mobile radio.
+    answer: 1
     why: A single accident can then cut both.
   - q: What is an acceptance test?
     options:
@@ -78,9 +78,9 @@ quiz:
     options:
       - Management tools are slow.
       - Regulators forbid it.
-      - If the change breaks the network, engineers lose the means to repair it.
       - Cables cannot carry management traffic.
-    answer: 2
+      - If the change breaks the network, engineers lose the means to repair it.
+    answer: 3
     why: Both Meta in 2021 and Rogers in 2022 lost access when their networks failed.
 ---
 

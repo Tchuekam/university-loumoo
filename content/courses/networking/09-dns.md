@@ -36,58 +36,58 @@ quiz:
   - q: What does an A record hold?
     options:
       - The name of the mail server.
-      - An IPv4 address.
       - A password.
+      - An IPv4 address.
       - The owner's telephone number.
-    answer: 1
+    answer: 2
     why: AAAA records hold IPv6 addresses.
   - q: Which server does a laptop usually ask, expecting it to find the whole answer?
     options:
-      - A root server.
-      - The website's own server.
       - A recursive resolver.
+      - The website's own server.
+      - A root server.
       - A switch.
-    answer: 2
+    answer: 0
     why: The resolver does the walking from the root and remembers the results.
   - q: Why can a changed DNS record take a while to be seen everywhere?
     options:
-      - Resolvers keep old answers until their time to live expires.
       - The root servers update once a month.
+      - Resolvers keep old answers until their time to live expires.
       - Records travel by post.
       - Browsers ignore new records.
-    answer: 0
+    answer: 1
     why: Lowering the time to live before a planned change shortens the wait.
   - q: What does an MX record specify?
     options:
       - The maximum size of a file.
       - The address of the website.
-      - The name of the registrar.
       - Which server receives email for the domain.
-    answer: 3
+      - The name of the registrar.
+    answer: 2
     why: A priority number allows backup mail servers.
   - q: Who do you normally deal with to register a name and set its name servers?
     options:
       - A root server operator.
-      - A registrar.
-      - An internet exchange point.
       - A browser maker.
-    answer: 1
+      - An internet exchange point.
+      - A registrar.
+    answer: 3
     why: The registrar passes the registration to the registry that runs the top-level domain.
   - q: What does DNSSEC protect?
     options:
       - The secrecy of which names you look up.
-      - Your web passwords.
       - That answers are authentic and unaltered.
+      - Your web passwords.
       - The speed of lookups.
-    answer: 2
+    answer: 1
     why: Privacy needs encrypted transport, such as DNS over HTTPS or TLS.
   - q: In the Sea Turtle campaign, why did browsers trust the attackers' servers?
     options:
-      - Controlling the DNS let the attackers obtain valid certificates for the victims' domains.
+      - The attackers cut the victims' cables.
       - The browsers were very old.
       - Certificates are never checked.
-      - The attackers cut the victims' cables.
-    answer: 0
+      - Controlling the DNS let the attackers obtain valid certificates for the victims' domains.
+    answer: 3
     why: Certificate authorities check control of a domain, which the attackers had gained.
 ---
 

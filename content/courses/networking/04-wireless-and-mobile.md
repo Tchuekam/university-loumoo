@@ -37,50 +37,50 @@ quiz:
   - q: Why does Wi-Fi wait a random time before sending on a busy channel?
     options:
       - To save battery only.
-      - So that stations waiting for the same moment are unlikely to start at once.
       - Because the access point is slow.
+      - So that stations waiting for the same moment are unlikely to start at once.
       - To encrypt the data.
-    answer: 1
+    answer: 2
     why: A station cannot reliably detect a collision while transmitting, so it tries to avoid one.
   - q: A network's signal is strong but very slow in a crowded hall. What is the likely reason?
     options:
-      - Many stations share the same airtime, and each must wait.
+      - The cables are too short.
       - The password is too long.
       - Strong signals always mean slow links.
-      - The cables are too short.
-    answer: 0
+      - Many stations share the same airtime, and each must wait.
+    answer: 3
     why: Radio capacity is shared by everyone on the channel.
   - q: What is a weakness of a shared WPA2 password in a café?
     options:
       - It cannot be typed on phones.
-      - It makes the radio signal weaker.
-      - It prevents the access point from working.
       - Anyone who knows it and captures a device's connection can derive its keys.
-    answer: 3
+      - It prevents the access point from working.
+      - It makes the radio signal weaker.
+    answer: 1
     why: WPA3's handshake is designed so that knowing the password does not reveal other users' session keys.
   - q: What did the KRACK attack exploit?
     options:
       - Weak default administrator passwords.
-      - A flaw in how the WPA2 handshake installed keys, which could be replayed.
-      - An error in the DNS.
       - The 2.4 GHz channel numbers.
-    answer: 1
+      - An error in the DNS.
+      - A flaw in how the WPA2 handshake installed keys, which could be replayed.
+    answer: 3
     why: Patches to clients and access points closed the flaw without new passwords.
   - q: Why can mobile operators reuse the same frequencies in different places?
     options:
       - Phones use different passwords.
-      - Radio waves never travel far.
       - Cells far enough apart do not interfere significantly with each other.
+      - Radio waves never travel far.
       - Each phone has its own cable.
-    answer: 2
+    answer: 1
     why: Reuse is what lets a limited spectrum serve millions of users.
   - q: A clinic relies on mobile data as a backup link. What should it check?
     options:
-      - That the backup uses a different provider and infrastructure from the main link, and has enough data allowance.
-      - That both links use the same mast and provider.
       - That the backup is never tested.
+      - That both links use the same mast and provider.
+      - That the backup uses a different provider and infrastructure from the main link, and has enough data allowance.
       - That the phone is switched off.
-    answer: 0
+    answer: 2
     why: A backup that shares the same failure is no backup.
 ---
 

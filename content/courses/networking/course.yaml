@@ -1,0 +1,853 @@
+code: NET 101
+title: Computer Networking
+school: infrastructure
+discipline: Networking
+level: Introductory
+motif: rings
+summary: How data crosses a room and a continent, from cables and addresses to the web and its security, ending with the design of a network for a small organisation.
+
+description:
+  - Every payment, call and web page depends on a network that someone had to plan and someone has to keep running. This course follows the data from the signal on a cable to the page on a screen, covering switching, Wi-Fi, addressing, routing, transport, names, the web, security, fault finding and design.
+  - Each chapter examines a documented event, such as a cable cut off the West African coast or a national carrier that stopped for most of a day, and one invented organisation, a clinic in Bafoussam, runs through the course as a worked example. The short programs are in Python, and their printed results have been checked by running them.
+
+prerequisites:
+  - Comfort using a computer and a web browser, and finding the settings of your own machine.
+  - Reading short Python programs helps, although each example is explained. No earlier study of networks is needed.
+
+outcomes:
+  - Explain how packets cross networks through layers of protocols, and account for the delays they meet.
+  - Choose cables, switches and wireless equipment, and separate a local network into virtual networks.
+  - Plan IPv4 subnets, and describe how addresses are assigned and how routers choose paths, including between providers.
+  - Compare UDP, TCP and QUIC, and reason about latency, throughput, loss, jitter and congestion.
+  - Trace how a web page is fetched through name resolution, transport, encryption and HTTP.
+  - Protect a small network with address planning, firewall zones and safe remote access.
+  - Diagnose faults methodically with standard tools, and design, document and test a network for an organisation.
+
+project:
+  title: A network for a real organisation
+  hours: 20
+  brief: |
+    Design a network for an organisation that you know or can interview, such as a clinic, a school, a shop with a back
+    office, a cooperative or a small firm. Start from what people need to do and what happens when they cannot, and finish
+    with a design that someone else could build, test and maintain.
+
+    Look at an existing network only with the owner's permission. Leave real passwords, private addresses and other details
+    that would expose the organisation out of what you hand in, and use invented values in their place.
+  deliverables:
+    - At least six testable requirements, with the constraints of budget, power and building.
+    - A diagram showing cabling, wireless coverage, switches, router and lines.
+    - An addressing and virtual network plan, produced or checked with a short program.
+    - A capacity estimate for the busiest hour, and a list of single points of failure with the decision taken on each.
+    - A table of firewall rules between the zones and a plan for remote access.
+    - Acceptance tests, a short runbook and the one-off and monthly costs.
+  rubric:
+    - criterion: Requirements and fit
+      weight: 20
+      excellent: Each requirement is specific and testable, and every major design choice can be traced back to one.
+    - criterion: Addressing, segmentation and capacity
+      weight: 25
+      excellent: Subnets are correct and leave room to grow, groups are separated for stated reasons and capacity figures show their assumptions.
+    - criterion: Security and resilience
+      weight: 25
+      excellent: Rules deny by default, management and remote access are protected and every single point of failure is removed or knowingly accepted.
+    - criterion: Testing, documentation and operation
+      weight: 20
+      excellent: The tests cover every requirement, and someone other than the author could run the network from the documents.
+    - criterion: Clarity about cost
+      weight: 10
+      excellent: Diagrams and tables are readable, one-off and recurring costs are separated and estimates are marked as estimates.
+
+exam:
+  - q: A video call and a large file download share one link. Why can both make progress?
+    options:
+      - Each is given a fixed share that the other can never use.
+      - The link is copied once for each application.
+      - Their packets take turns on the link as they arrive, so neither holds it while idle.
+      - The download waits until the call has ended.
+    answer: 2
+    why: Packet switching shares a link on demand, at the price of queueing when both want it at once.
+  - q: A long satellite link is upgraded from 10 to 100 Mbit/s. Which delay falls?
+    options:
+      - The time for a signal to travel to the satellite and back.
+      - The processing time of the distant server.
+      - The distance delay.
+      - The time needed to put the bits of a packet onto the link.
+    answer: 3
+    why: A higher rate shortens transmission delay, while propagation depends on distance.
+  - q: Every link on a path checks its frames, yet a transferred file arrives damaged. What does the end-to-end argument suggest?
+    options:
+      - Check each link twice as often.
+      - Trust the checks made by the routers.
+      - Let the two ends verify the whole file themselves.
+      - Use only optical fibre.
+    answer: 2
+    why: Damage can occur inside equipment between links, so only the ends can confirm that the whole result is correct.
+  - q: Two buildings 150 metres apart need a wired link. Which choice is sensible?
+    options:
+      - A telephone extension lead.
+      - One run of category 6 twisted pair.
+      - Two twisted-pair cables joined end to end.
+      - Optical fibre.
+    answer: 3
+    why: Ordinary Ethernet over twisted pair is limited to 100 metres, while fibre covers far longer runs.
+  - q: A link sold as 100 Mbit/s moves a file at about 90 Mbit/s. What is the most reasonable explanation?
+    options:
+      - The provider has cut the cable.
+      - File sizes are measured in the wrong unit by every computer.
+      - A tenth of the file is lost for ever.
+      - Headers, acknowledgements and gaps between frames use part of the raw rate.
+    answer: 3
+    why: Useful throughput is always below the raw signalling rate because the protocols spend some of it.
+  - q: A clinic buys a backup line from a second provider whose traffic uses the same undersea cable as the first. What is the weakness?
+    options:
+      - One cable fault can cut both at once.
+      - The two lines cannot use different addresses.
+      - The second line makes the first slower.
+      - Backup lines are only useful over satellite.
+    answer: 0
+    why: Resilience depends on paths that do not fail together.
+  - q: Someone plugs a small unmanaged switch into two wall sockets and the whole network grinds to a halt. What is the likeliest cause?
+    options:
+      - An expired certificate.
+      - A full disk on the server.
+      - A forwarding loop that multiplies broadcast frames.
+      - A resolver that has stopped answering.
+    answer: 2
+    why: Without loop protection, frames circle and multiply until the links are saturated.
+  - q: What does spanning tree do with a spare link between two switches?
+    options:
+      - Uses it together with the first to double the speed.
+      - Turns it into a management port.
+      - Removes it from the switch permanently.
+      - Holds it blocked until the active path fails.
+    answer: 3
+    why: Blocking the redundant path prevents loops while keeping it ready.
+  - q: Which change gives a crowded office the most extra channel room, at the cost of shorter range?
+    options:
+      - Hiding the network's name.
+      - Moving every device to the 2.4 GHz band.
+      - Turning off encryption.
+      - Moving capable devices to the 5 and 6 GHz bands.
+    answer: 3
+    why: The higher bands offer many more and wider channels, and their signals carry less far.
+  - q: A network administrator wants patients to have Wi-Fi without risking the clinic's records. What should they set up?
+    options:
+      - A separate guest network with no route to internal systems.
+      - One network with a long password shown in the waiting room.
+      - A hidden network name shared by staff and patients.
+      - A network with no password, to make joining easy.
+    answer: 0
+    why: Keeping unknown devices apart limits what a compromised one can reach.
+  - q: To which subnet does the host 192.168.20.77/26 belong?
+    options:
+      - 192.168.20.0
+      - 192.168.20.64
+      - 192.168.20.76
+      - 192.168.20.128
+    answer: 1
+    why: Blocks of 64 addresses start at 0, 64, 128 and 192, and 77 falls in the second.
+  - q: How many addresses, counting the network and broadcast addresses, does a /26 contain?
+    options:
+      - "26"
+      - "32"
+      - "64"
+      - "128"
+    answer: 2
+    why: Six bits remain for hosts, giving two to the sixth power.
+  - q: A computer wants to send to a server on another subnet. Whose hardware address does it need first?
+    options:
+      - The distant server's.
+      - Its default gateway's.
+      - Every computer's on the Internet.
+      - The name server's, whatever the destination.
+    answer: 1
+    why: The frame only travels across the local link, so it is addressed to the router that will forward the packet.
+  - q: A router holds routes for 192.168.20.64/26 by interface A, 192.168.20.0/24 by interface B and a default route by interface C. Where does it send a packet for 192.168.20.70?
+    options:
+      - It discards the packet.
+      - Interface B.
+      - Interface C.
+      - Interface A.
+    answer: 3
+    why: Both the /26 and the /24 match, and the longer prefix wins.
+  - q: Why can a single mistaken route announcement affect users on another continent?
+    options:
+      - Every router is wired directly to every other.
+      - Encrypted routes cannot be withdrawn.
+      - Name servers copy routes to all resolvers.
+      - Neighbouring networks tend to believe announcements and pass them on unless they filter or validate them.
+    answer: 3
+    why: The routing system between providers was built on trust, which filtering and RPKI now limit.
+  - q: Why does a live voice call usually use UDP rather than TCP?
+    options:
+      - A late packet is useless, and waiting for it to be resent would delay everything after it.
+      - TCP cannot carry sound.
+      - UDP guarantees delivery in order.
+      - TCP has no port numbers.
+    answer: 0
+    why: Live media tolerates small losses better than delay.
+  - q: A client sends two messages of 100 bytes each over one TCP connection. What may the server receive in a single read?
+    options:
+      - Always exactly the first message.
+      - Any part of the byte stream that has arrived, such as all 200 bytes or half of the first message.
+      - Only the second message.
+      - Nothing until the connection closes.
+    answer: 1
+    why: TCP delivers a stream of bytes and preserves no boundaries between writes.
+  - q: A server sets aside memory for every connection request and never receives the final step of the handshake. Which attack takes advantage of this?
+    options:
+      - A SYN flood.
+      - A cable cut.
+      - Bufferbloat.
+      - Cache poisoning.
+    answer: 0
+    why: Many unfinished requests can exhaust the space reserved for new connections.
+  - q: A path carries 20 Mbit/s and has a round-trip time of 200 ms. About how much data must be in flight to keep it full?
+    options:
+      - 4,000 bytes.
+      - 20,000 bytes.
+      - 500,000 bytes.
+      - 4,000,000 bytes.
+    answer: 2
+    why: 20 million bits a second multiplied by 0.2 seconds is 4 million bits, or 500,000 bytes.
+  - q: A link is almost fully used and pages feel sluggish although few packets are lost. What is the likeliest cause?
+    options:
+      - The cable has been unplugged.
+      - Packets are waiting in queues before being sent.
+      - The name server has failed.
+      - The packets' time to live is too high.
+    answer: 1
+    why: Queueing delay grows steeply as a link approaches full use, well before anything is dropped.
+  - q: A website will move to a new server next week. What should be done to its address record in advance?
+    options:
+      - Lower its time to live, early enough for the old value to expire.
+      - Delete it until the move is over.
+      - Raise its time to live to a month.
+      - Replace it with a mail record.
+    answer: 0
+    why: Resolvers keep an answer for its time to live, so the lower value must be in circulation before the change.
+  - q: Which kind of record makes one name an alias for another?
+    options:
+      - CNAME
+      - A
+      - MX
+      - TXT
+    answer: 0
+    why: A CNAME record points a name at another name, whose records are then used.
+  - q: What best protects the account that controls an organisation's domain?
+    options:
+      - A password shared by all staff so that none is locked out.
+      - A unique password and a second factor, with access limited to named people.
+      - The same password as the office email.
+      - Removing the contact details from the account.
+    answer: 1
+    why: Whoever controls the domain can redirect its websites and mail.
+  - q: A payment request times out and the client cannot tell whether it succeeded. What makes a retry safe?
+    options:
+      - Sending it as a GET request.
+      - An identifier for the operation that lets the server recognise a repeat.
+      - Sending several copies at once.
+      - Turning off encryption so the request is faster.
+    answer: 1
+    why: With an idempotency key, the server returns the first result instead of charging twice.
+  - q: A browser warns that the certificate of a site asking for a password has expired. What should a visitor do?
+    options:
+      - Continue and enter the password as usual.
+      - Set the computer's clock back a year.
+      - Not enter the password, and report it to the site's owner through a trusted route.
+      - Switch to plain HTTP.
+    answer: 2
+    why: The warning means the browser cannot confirm who it is talking to under current rules.
+  - q: A camera's web page must be viewed from home. Which approach is safest?
+    options:
+      - Keep the camera unreachable from outside and connect through a VPN with a second factor.
+      - Give the camera a public address.
+      - Forward a port from the Internet straight to the camera.
+      - Turn off the firewall while viewing.
+    answer: 0
+    why: The camera is never exposed, and only an authenticated person reaches the internal network.
+  - q: A first-match firewall must block one computer but allow the rest of its subnet. How should the rules be ordered?
+    options:
+      - Allow the subnet first, then block the computer.
+      - Block the computer first, then allow the subnet.
+      - Only an allow rule is needed.
+      - The order makes no difference.
+    answer: 1
+    why: The first matching rule decides, so the narrow exception must come before the broad permission.
+  - q: One of two identical laptops side by side cannot get online. What is a quick and useful first step?
+    options:
+      - Replace the building's cabling.
+      - Ask the provider to send an engineer.
+      - Compare the network settings of the two.
+      - Reinstall the records server.
+    answer: 2
+    why: Comparing a working case with a failing one usually exposes the difference at once.
+  - q: Large file transfers stall over a VPN while small requests succeed. What should be suspected?
+    options:
+      - An expired domain name.
+      - A maximum transmission unit mismatch on the path.
+      - A faulty keyboard.
+      - A loop between two switches.
+    answer: 1
+    why: Packets too large for a tunnel can be silently dropped, while small ones pass.
+  - q: A design has a single switch with 23 of its 24 ports in use on the first day. What is the strongest criticism?
+    options:
+      - A switch should never be kept in a cabinet.
+      - Switches with 24 ports cannot use virtual networks.
+      - The higher-numbered ports are slower.
+      - It leaves no room to grow and one failure takes everything down.
+    answer: 3
+    why: Spare capacity and limiting the effect of one failure are both basic design aims.
+  - q: Which separation of costs should a design proposal make?
+    options:
+      - Costs of cables by their colour.
+      - Spending in the morning and in the afternoon.
+      - One-off costs of equipment and installation, and costs that recur every month.
+      - Costs paid by patients and by doctors.
+    answer: 2
+    why: The owner needs to know both what it takes to start and what it takes to keep running.
+
+resources:
+  - title: "Computer Networks: A Systems Approach"
+    by: Larry Peterson and Bruce Davie
+    url: https://book.systemsapproach.org/
+    kind: Book
+    note: A free textbook under a Creative Commons licence that goes further into every topic of the course.
+  - title: "Computer Networking: Principles, Protocols and Practice"
+    by: Olivier Bonaventure, UCLouvain
+    url: https://oer.uclouvain.be/jspui/handle/20.500.12279/37
+    kind: Book
+    note: An open textbook with exercises, useful for a second explanation of transport and routing.
+  - title: Intro to networking
+    by: Ben Eater
+    url: https://eater.net/inet
+    kind: Video
+    note: A video series that builds up from signals on a wire to a TCP connection, showing the bits at each step.
+  - title: Cisco Packet Tracer
+    by: Cisco Networking Academy
+    url: https://www.netacad.com/learning-collections/cisco-packet-tracer
+    kind: Practice
+    note: A free simulator, after creating an account, for building and testing networks of switches and routers.
+  - title: Beej's Guide to Networking Concepts
+    by: Brian "Beej Jorgensen" Hall
+    url: https://www.beej.us/guide/bgnet0/
+    kind: Reading
+    note: A free, plain-spoken guide with Python projects that implement parts of the protocols.
+  - title: Wireshark User's Guide
+    by: Richard Sharpe, Ed Warnicke and Ulf Lamping
+    url: https://www.wireshark.org/docs/wsug_html_chunked/
+    kind: Reference
+    note: The official guide to capturing and reading packets, for use only on networks you have permission to examine.
+
+sources:
+  - id: peterson-davie
+    title: "Computer Networks: A Systems Approach"
+    by: Larry Peterson and Bruce Davie
+    url: https://book.systemsapproach.org/
+    licence: CC BY 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: bonaventure
+    title: "Computer Networking: Principles, Protocols and Practice"
+    by: Olivier Bonaventure
+    url: https://oer.uclouvain.be/jspui/handle/20.500.12279/37
+    licence: CC BY 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc1122
+    title: "Requirements for Internet Hosts: Communication Layers (RFC 1122)"
+    by: R. Braden, editor, IETF, 1989
+    url: https://www.rfc-editor.org/rfc/rfc1122
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: chm-arpanet
+    title: The Computer History Museum, SRI International, and BBN Celebrate the 40th Anniversary of First ARPANET Transmission
+    by: Computer History Museum, 2009
+    url: https://computerhistory.org/press-releases/museum-celebrates-arpanet-anniversary/
+    licence: Web page, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: saltzer-1984
+    title: End-to-End Arguments in System Design
+    by: J. H. Saltzer, D. P. Reed and D. D. Clark, ACM Transactions on Computer Systems, 1984
+    url: https://web.mit.edu/saltzer/www/publications/endtoend/endtoend.txt
+    licence: Journal article, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: shannon-1948
+    title: A Mathematical Theory of Communication
+    by: Claude E. Shannon, Bell System Technical Journal, 1948
+    url: https://people.csail.mit.edu/dmoshkov/courses/codes/shannon1948.pdf
+    licence: Journal article, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: isoc-2024
+    title: 2024 West Africa Submarine Cable Outage Report
+    by: Internet Society, 2024
+    url: https://www.internetsociety.org/resources/doc/2024/2024-west-africa-submarine-cable-outage-report/
+    licence: Copyright the publisher
+    use: consulted
+    accessed: "2026-12-30"
+  - id: camtel-carrier
+    title: Camtel Carrier
+    by: Cameroon Telecommunications (Camtel)
+    url: https://carrier.camtel.cm/
+    licence: Web page, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ieee-8021q
+    title: "IEEE 802.1Q: Bridges and Bridged Networks"
+    by: IEEE Standards Association
+    url: https://standards.ieee.org/ieee/802.1q/10323/
+    licence: Standard, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: berinato-2003
+    title: All Systems Down
+    by: Scott Berinato, CIO, republished by Computerworld, 2003
+    url: https://www.computerworld.com/article/2581420/all-systems-down.html
+    licence: Copyright the publisher
+    use: consulted
+    accessed: "2026-12-30"
+  - id: wfa-wifi7
+    title: Wi-Fi Alliance introduces Wi-Fi CERTIFIED 7
+    by: Wi-Fi Alliance, 2024
+    url: https://wi-fi.org/news-events/newsroom/wi-fi-alliance-introduces-wi-fi-certified-7
+    licence: Copyright the publisher
+    use: consulted
+    accessed: "2026-12-30"
+  - id: krack
+    title: Key Reinstallation Attacks
+    by: Mathy Vanhoef, 2017
+    url: https://krackattacks.com/
+    licence: Web page, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: certeu-krack
+    title: Security Advisory 2017-021
+    by: CERT-EU, 2017
+    url: https://www.cert.europa.eu/publications/security-advisories/2017-021/
+    licence: Web page, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc791
+    title: Internet Protocol (RFC 791)
+    by: J. Postel, editor, 1981
+    url: https://www.rfc-editor.org/rfc/rfc791
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc1918
+    title: Address Allocation for Private Internets (RFC 1918)
+    by: Y. Rekhter and others, IETF, 1996
+    url: https://www.rfc-editor.org/rfc/rfc1918
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc4632
+    title: "Classless Inter-domain Routing (CIDR) (RFC 4632)"
+    by: V. Fuller and T. Li, IETF, 2006
+    url: https://www.rfc-editor.org/rfc/rfc4632
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc2131
+    title: Dynamic Host Configuration Protocol (RFC 2131)
+    by: R. Droms, IETF, 1997
+    url: https://www.rfc-editor.org/rfc/rfc2131
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc826
+    title: An Ethernet Address Resolution Protocol (RFC 826)
+    by: D. Plummer, 1982
+    url: https://www.rfc-editor.org/rfc/rfc826
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc8200
+    title: Internet Protocol, Version 6 (IPv6) Specification (RFC 8200)
+    by: S. Deering and R. Hinden, IETF, 2017
+    url: https://www.rfc-editor.org/rfc/rfc8200
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: python-ipaddress
+    title: "ipaddress: IPv4/IPv6 manipulation library"
+    by: Python Software Foundation
+    url: https://docs.python.org/3/library/ipaddress.html
+    licence: PSF License; examples also Zero-Clause BSD
+    use: consulted
+    accessed: "2026-12-30"
+  - id: nro-2011
+    title: Free Pool of IPv4 Address Space Depleted
+    by: Number Resource Organization, 2011
+    url: https://www.nro.net/ipv4-free-pool-depleted
+    licence: Web page, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: afrinic-2020
+    title: IPv4 Exhaustion
+    by: AFRINIC
+    url: https://afrinic.net/exhaustion
+    licence: Web page, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc2328
+    title: OSPF Version 2 (RFC 2328)
+    by: J. Moy, IETF, 1998
+    url: https://www.rfc-editor.org/rfc/rfc2328
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc4271
+    title: A Border Gateway Protocol 4 (BGP-4) (RFC 4271)
+    by: Y. Rekhter, T. Li and S. Hares, editors, IETF, 2006
+    url: https://www.rfc-editor.org/rfc/rfc4271
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ripe-youtube
+    title: "YouTube Hijacking: A RIPE NCC RIS case study"
+    by: RIPE NCC, 2008
+    url: https://www.ripe.net/about-us/news/youtube-hijacking-a-ripe-ncc-ris-case-study/
+    licence: Copyright the publisher
+    use: consulted
+    accessed: "2026-12-30"
+  - id: isoc-ixp
+    title: "IXP Tracker: Cameroon"
+    by: Internet Society Pulse
+    url: https://pulse.internetsociety.org/en/ixp-tracker/country/CM/
+    licence: Web page, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: manrs
+    title: "MANRS Network Guide: Overview"
+    by: Mutually Agreed Norms for Routing Security
+    url: https://docs.manrs.org/docs/network-guide/overview/
+    licence: Copyright the publisher
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc768
+    title: User Datagram Protocol (RFC 768)
+    by: J. Postel, 1980
+    url: https://www.rfc-editor.org/rfc/rfc768
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc9293
+    title: Transmission Control Protocol (TCP) (RFC 9293)
+    by: W. Eddy, editor, IETF, 2022
+    url: https://www.rfc-editor.org/rfc/rfc9293
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc7323
+    title: TCP Extensions for High Performance (RFC 7323)
+    by: D. Borman and others, IETF, 2014
+    url: https://www.rfc-editor.org/rfc/rfc7323
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc9000
+    title: "QUIC: A UDP-Based Multiplexed and Secure Transport (RFC 9000)"
+    by: J. Iyengar and M. Thomson, editors, IETF, 2021
+    url: https://www.rfc-editor.org/rfc/rfc9000
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc4987
+    title: TCP SYN Flooding Attacks and Common Mitigations (RFC 4987)
+    by: W. Eddy, IETF, 2007
+    url: https://www.rfc-editor.org/rfc/rfc4987
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: time-panix
+    title: Panix Attack
+    by: TIME, 1996
+    url: https://time.com/archive/6729702/panix-attack/
+    licence: Copyright the publisher
+    use: consulted
+    accessed: "2026-12-30"
+  - id: panix-rosen
+    title: Understanding and Defending Against SYN Attacks
+    by: Alexis Rosen, DIMACS workshop on network threats
+    url: https://archive.dimacs.rutgers.edu/Workshops/Threats/Rosen.html
+    licence: Web page, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: bernstein-syncookies
+    title: SYN cookies
+    by: D. J. Bernstein
+    url: https://cr.yp.to/syncookies.html
+    licence: Copyright the author
+    use: consulted
+    accessed: "2026-12-30"
+  - id: jacobson-1988
+    title: Congestion Avoidance and Control
+    by: Van Jacobson and Michael J. Karels, SIGCOMM 1988
+    url: https://people.eecs.berkeley.edu/~sylvia/cs268/papers/congavoid.pdf
+    licence: Copyright the authors
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc5681
+    title: TCP Congestion Control (RFC 5681)
+    by: M. Allman, V. Paxson and E. Blanton, IETF, 2009
+    url: https://www.rfc-editor.org/rfc/rfc5681
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc9438
+    title: CUBIC for Fast and Long-Distance Networks (RFC 9438)
+    by: L. Xu and others, IETF, 2023
+    url: https://www.rfc-editor.org/rfc/rfc9438
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: bbr-draft
+    title: BBR Congestion Control (draft-ietf-ccwg-bbr)
+    by: IETF Congestion Control Working Group
+    url: https://datatracker.ietf.org/doc/draft-ietf-ccwg-bbr/
+    licence: IETF draft, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: gettys-2011
+    title: "Bufferbloat: Dark Buffers in the Internet"
+    by: Jim Gettys and Kathleen Nichols, ACM Queue, 2011
+    url: https://queue.acm.org/detail.cfm?id=2071893
+    licence: Copyright the publisher
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc3168
+    title: The Addition of Explicit Congestion Notification (ECN) to IP (RFC 3168)
+    by: K. Ramakrishnan, S. Floyd and D. Black, IETF, 2001
+    url: https://www.rfc-editor.org/rfc/rfc3168
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc8290
+    title: The Flow Queue CoDel Packet Scheduler and Active Queue Management Algorithm (RFC 8290)
+    by: T. Hoeiland-Joergensen and others, IETF, 2018
+    url: https://www.rfc-editor.org/rfc/rfc8290
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc1034
+    title: "Domain Names: Concepts and Facilities (RFC 1034)"
+    by: P. Mockapetris, IETF, 1987
+    url: https://www.rfc-editor.org/rfc/rfc1034
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc1035
+    title: "Domain Names: Implementation and Specification (RFC 1035)"
+    by: P. Mockapetris, IETF, 1987
+    url: https://www.rfc-editor.org/rfc/rfc1035
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc4033
+    title: DNS Security Introduction and Requirements (RFC 4033)
+    by: R. Arends and others, IETF, 2005
+    url: https://www.rfc-editor.org/rfc/rfc4033
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc7858
+    title: Specification for DNS over Transport Layer Security (RFC 7858)
+    by: Z. Hu and others, IETF, 2016
+    url: https://www.rfc-editor.org/rfc/rfc7858
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc8484
+    title: DNS Queries over HTTPS (RFC 8484)
+    by: P. Hoffman and P. McManus, IETF, 2018
+    url: https://www.rfc-editor.org/rfc/rfc8484
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: root-servers
+    title: Root Server Technical Operations
+    by: Root Server Operators
+    url: https://root-servers.org/
+    licence: Web page, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: iana-cm
+    title: Delegation record for .CM
+    by: IANA
+    url: https://www.iana.org/domains/root/db/cm.html
+    licence: Web page, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: talos-seaturtle
+    title: DNS Hijacking Abuses Trust In Core Internet Service
+    by: Cisco Talos, 2019
+    url: https://blog.talosintelligence.com/seaturtle/
+    licence: Copyright the publisher
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc9110
+    title: HTTP Semantics (RFC 9110)
+    by: R. Fielding, M. Nottingham and J. Reschke, editors, IETF, 2022
+    url: https://www.rfc-editor.org/rfc/rfc9110
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc9113
+    title: HTTP/2 (RFC 9113)
+    by: M. Thomson and C. Benfield, editors, IETF, 2022
+    url: https://www.rfc-editor.org/rfc/rfc9113
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc9114
+    title: HTTP/3 (RFC 9114)
+    by: M. Bishop, editor, IETF, 2022
+    url: https://www.rfc-editor.org/rfc/rfc9114
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc9846
+    title: The Transport Layer Security (TLS) Protocol Version 1.3 (RFC 9846)
+    by: E. Rescorla, IETF, 2026
+    url: https://www.rfc-editor.org/rfc/rfc9846
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc8555
+    title: Automatic Certificate Management Environment (ACME) (RFC 8555)
+    by: R. Barnes and others, IETF, 2019
+    url: https://www.rfc-editor.org/rfc/rfc8555
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: digicert-validity
+    title: TLS Certificate Lifetimes Will Officially Reduce to 47 Days
+    by: DigiCert, 2025
+    url: https://www.digicert.com/blog/tls-certificate-lifetimes-will-officially-reduce-to-47-days
+    licence: Copyright the publisher
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ofcom-o2
+    title: "Decision to conclude investigation: O2 network outage"
+    by: Ofcom
+    url: https://www.ofcom.org.uk/siteassets/resources/documents/about-ofcom/bulletins/enforcement-bulletin/all-cases/cw_01235/decision-to-conclude-investigation---o2-network-outage
+    licence: Copyright the publisher
+    use: consulted
+    accessed: "2026-12-30"
+  - id: techcrunch-o2
+    title: Here's what caused yesterday's O2 and SoftBank outages
+    by: TechCrunch, 2018
+    url: https://techcrunch.com/2018/12/07/heres-what-caused-yesterdays-o2-and-softbank-outages
+    licence: Copyright TechCrunch
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc3022
+    title: Traditional IP Network Address Translator (RFC 3022)
+    by: P. Srisuresh and K. Egevang, IETF, 2001
+    url: https://www.rfc-editor.org/rfc/rfc3022
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc6598
+    title: IANA-Reserved IPv4 Prefix for Shared Address Space (RFC 6598)
+    by: J. Weil and others, IETF, 2012
+    url: https://www.rfc-editor.org/rfc/rfc6598
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: nist-800-41
+    title: "SP 800-41 Revision 1: Guidelines on Firewalls and Firewall Policy"
+    by: National Institute of Standards and Technology, 2009
+    url: https://csrc.nist.gov/pubs/sp/800/41/r1/final
+    licence: US government work, public domain
+    use: consulted
+    accessed: "2026-12-30"
+  - id: nist-800-207
+    title: "SP 800-207: Zero Trust Architecture"
+    by: National Institute of Standards and Technology, 2020
+    url: https://csrc.nist.gov/pubs/sp/800/207/final
+    licence: US government work, public domain
+    use: consulted
+    accessed: "2026-12-30"
+  - id: wireguard
+    title: "WireGuard: Next Generation Kernel Network Tunnel"
+    by: Jason A. Donenfeld
+    url: https://www.wireguard.com/papers/wireguard.pdf
+    licence: Copyright the author
+    use: consulted
+    accessed: "2026-12-30"
+  - id: krebs-capitalone
+    title: What We Can Learn from the Capital One Hack
+    by: Brian Krebs, KrebsOnSecurity, 2019
+    url: https://krebsonsecurity.com/2019/08/what-we-can-learn-from-the-capital-one-hack/
+    licence: Copyright the author
+    use: consulted
+    accessed: "2026-12-30"
+  - id: certeu-capitalone
+    title: CERT-EU Memo 190802-1
+    by: CERT-EU, 2019
+    url: https://cert.europa.eu/static/MEMO/2019/TLP-WHITE-CERT-EU-MEMO-190802-1.pdf
+    licence: Web document, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: occ-capitalone
+    title: OCC Assesses $80 Million Civil Money Penalty Against Capital One
+    by: Office of the Comptroller of the Currency, 2020
+    url: https://www.occ.treas.gov/news-issuances/news-releases/2020/nr-occ-2020-101.html
+    licence: US government work, public domain
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc792
+    title: Internet Control Message Protocol (RFC 792)
+    by: J. Postel, 1981
+    url: https://www.rfc-editor.org/rfc/rfc792
+    licence: IETF document, free to read
+    use: consulted
+    accessed: "2026-12-30"
+  - id: wireshark-guide
+    title: Wireshark User's Guide
+    by: Richard Sharpe, Ed Warnicke and Ulf Lamping
+    url: https://www.wireshark.org/docs/wsug_html_chunked/
+    licence: Free documentation, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: sre-troubleshooting
+    title: Effective Troubleshooting
+    by: Google, Site Reliability Engineering, chapter 12
+    url: https://sre.google/sre-book/effective-troubleshooting/
+    licence: CC BY-NC-ND 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: sre-postmortem
+    title: "Postmortem Culture: Learning from Failure"
+    by: Google, Site Reliability Engineering, chapter 15
+    url: https://sre.google/sre-book/postmortem-culture/
+    licence: CC BY-NC-ND 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: sre-risk
+    title: Embracing Risk
+    by: Google, Site Reliability Engineering, chapter 3
+    url: https://sre.google/sre-book/embracing-risk/
+    licence: CC BY-NC-ND 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: meta-outage
+    title: More details about the October 4 outage
+    by: Santosh Janardhan, Meta Engineering, 2021
+    url: https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/
+    licence: Copyright the publisher
+    use: consulted
+    accessed: "2026-12-30"
+  - id: crtc-xona
+    title: "Assessment of Rogers Networks for Resiliency and Reliability Following the 8 July 2022 Outage: Executive Summary"
+    by: Xona Partners for the CRTC, 2024
+    url: https://crtc.gc.ca/eng/publications/reports/xona2024.htm
+    licence: Web page, used for reference
+    use: consulted
+    accessed: "2026-12-30"

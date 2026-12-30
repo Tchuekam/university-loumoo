@@ -30,27 +30,27 @@ sources:
 quiz:
   - q: A router has routes for 10.0.0.0/8 and 10.20.0.0/16. Where does it send a packet for 10.20.5.9?
     options:
-      - To the /8 route, because it was added first.
       - To the /16 route, because it is more specific.
+      - To the /8 route, because it was added first.
       - To both.
       - It drops the packet.
-    answer: 1
+    answer: 0
     why: The longest matching prefix wins.
   - q: What is the default route?
     options:
-      - The route to the router itself.
-      - The fastest link.
       - The route used when no more specific entry matches, written 0.0.0.0/0.
+      - The fastest link.
+      - The route to the router itself.
       - A route that never changes.
-    answer: 2
+    answer: 0
     why: It matches everything, so it is used only as a last resort.
   - q: How does a link-state protocol such as OSPF choose paths?
     options:
-      - Each router builds a map of the network and computes shortest paths on it.
-      - Each router asks the destination for directions.
       - Routers pick a random neighbour.
+      - Each router asks the destination for directions.
+      - Each router builds a map of the network and computes shortest paths on it.
       - A central server chooses each packet's path.
-    answer: 0
+    answer: 2
     why: Routers flood the state of their links, and each runs the same shortest-path computation.
   - q: What do autonomous systems use to exchange reachability information?
     options:
@@ -63,26 +63,26 @@ quiz:
   - q: Why did Pakistan Telecom's 2008 announcement capture YouTube's traffic worldwide?
     options:
       - It was faster than YouTube's servers.
-      - It announced a more specific prefix, and its provider passed it on without checking.
       - It broke YouTube's passwords.
+      - It announced a more specific prefix, and its provider passed it on without checking.
       - It cut the submarine cables.
-    answer: 1
+    answer: 2
     why: Routers prefer the more specific prefix, and nothing verified who was entitled to announce it.
   - q: What happens to a packet whose time to live reaches zero?
     options:
       - It is sent back to the start and tried again.
       - It is stored until a route appears.
-      - The router discards it and usually sends an error message to the source.
       - Its lifetime is reset.
-    answer: 2
+      - The router discards it and usually sends an error message to the source.
+    answer: 3
     why: This stops packets circling forever in a routing loop.
   - q: What is a benefit of exchanging traffic at a local exchange point?
     options:
-      - Local traffic stays local, with lower delay and cost and less dependence on international links.
+      - It replaces the providers.
       - It removes the need for routers.
       - It encrypts all traffic.
-      - It replaces the providers.
-    answer: 0
+      - Local traffic stays local, with lower delay and cost and less dependence on international links.
+    answer: 3
     why: Without it, traffic between neighbours may travel abroad and back.
 ---
 

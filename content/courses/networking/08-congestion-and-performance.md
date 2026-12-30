@@ -35,18 +35,18 @@ quiz:
   - q: What is jitter?
     options:
       - The share of packets lost on a path.
-      - The variation in delay between packets.
-      - The maximum rate of a cable.
       - The time taken to open a connection.
-    answer: 1
+      - The maximum rate of a cable.
+      - The variation in delay between packets.
+    answer: 3
     why: Live voice and video suffer when packets arrive unevenly.
   - q: What does the bandwidth-delay product tell a sender?
     options:
       - How many users a link can serve.
       - How much a month of data costs.
-      - How much data must be in flight to keep the path full.
       - How long a packet may live.
-    answer: 2
+      - How much data must be in flight to keep the path full.
+    answer: 3
     why: A window smaller than this leaves capacity unused.
   - q: What happens to queueing delay as a link approaches full use?
     options:
@@ -66,27 +66,27 @@ quiz:
     why: Loss is taken as a sign that a queue on the path has overflowed.
   - q: What made the 1986 congestion collapse so severe?
     options:
-      - All the cables failed at once.
       - Hosts kept resending into a full network, so capacity was spent on duplicates.
+      - All the cables failed at once.
       - The routers ran out of addresses.
       - A virus flooded the network.
-    answer: 1
+    answer: 0
     why: Retransmissions added load exactly when the network could carry none.
   - q: A call breaks up whenever someone uploads a large file. Which remedy addresses the cause?
     options:
-      - A longer cable to the computer.
-      - A newer web browser.
       - Queue management or priority at the router where the upload meets the slow line.
+      - A newer web browser.
+      - A longer cable to the computer.
       - Turning off encryption on the call.
-    answer: 2
+    answer: 0
     why: The delay builds up in the queue at the bottleneck.
   - q: Why can prioritising voice traffic not solve every problem?
     options:
-      - Priority shares out capacity but does not create any.
-      - Voice packets cannot be marked.
       - Routers ignore all markings everywhere.
+      - Voice packets cannot be marked.
+      - Priority shares out capacity but does not create any.
       - Priority makes packets larger.
-    answer: 0
+    answer: 2
     why: If the link is too small for everything that matters, something will still wait.
 ---
 

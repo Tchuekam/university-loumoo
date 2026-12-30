@@ -36,18 +36,18 @@ quiz:
   - q: How does a router let many devices share one public address?
     options:
       - By giving every device the same private address.
-      - By rewriting source addresses and ports and keeping a table of the translations.
-      - By switching devices off in turn.
       - By sending all traffic as broadcasts.
-    answer: 1
+      - By switching devices off in turn.
+      - By rewriting source addresses and ports and keeping a table of the translations.
+    answer: 3
     why: The table lets replies be returned to the right device.
   - q: Why does an incoming connection from outside usually fail behind translation?
     options:
-      - No table entry says which internal device should receive it.
       - Public addresses cannot receive packets.
+      - No table entry says which internal device should receive it.
       - The server uses the wrong language.
       - Incoming packets are always encrypted.
-    answer: 0
+    answer: 1
     why: Only traffic that devices started, or explicit forwarding rules, has an entry.
   - q: What does a default deny policy mean?
     options:
@@ -60,34 +60,34 @@ quiz:
   - q: In a first-match rule list, what happens if a broad allow comes before a specific deny?
     options:
       - Both apply, so traffic is halved.
-      - The deny wins because it is more specific.
-      - The firewall restarts.
       - The deny never takes effect for traffic the allow matches.
-    answer: 3
+      - The firewall restarts.
+      - The deny wins because it is more specific.
+    answer: 1
     why: Order matters, so specific restrictions go first.
   - q: Why can a stateful firewall permit web replies without a rule for incoming traffic?
     options:
       - It allows everything from port 443.
-      - It remembers the connections it allowed out and matches the replies to them.
-      - Replies are not packets.
       - Servers send replies by email.
-    answer: 1
+      - Replies are not packets.
+      - It remembers the connections it allowed out and matches the replies to them.
+    answer: 3
     why: The state table records each permitted connection.
   - q: What is a safe way for an administrator to manage the router from home?
     options:
-      - Expose the management page to the whole Internet.
-      - Share the administrator password with all staff.
       - Connect through a VPN with strong authentication, then open the management page.
+      - Share the administrator password with all staff.
+      - Expose the management page to the whole Internet.
       - Disable the firewall while working.
-    answer: 2
+    answer: 0
     why: Management interfaces should never be open to everyone.
   - q: Which principle limits the damage when one component is taken over?
     options:
-      - Least privilege.
-      - Plug and play.
       - Longest prefix match.
+      - Plug and play.
+      - Least privilege.
       - Slow start.
-    answer: 0
+    answer: 2
     why: A compromised part can then reach only what it needed for its own work.
 ---
 

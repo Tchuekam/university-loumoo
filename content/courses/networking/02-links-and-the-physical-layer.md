@@ -29,10 +29,10 @@ quiz:
   - q: What does Shannon's capacity formula say limits the rate of a noisy channel?
     options:
       - The price of the equipment.
-      - Its bandwidth and its signal-to-noise ratio.
-      - The number of users.
       - The colour of the cable.
-    answer: 1
+      - The number of users.
+      - Its bandwidth and its signal-to-noise ratio.
+    answer: 3
     why: No coding method can exceed it, although modern systems come close.
   - q: Why can optical fibre span far longer distances than twisted-pair copper?
     options:
@@ -44,35 +44,35 @@ quiz:
     why: Modern fibre loses about 0.2 dB per kilometre at the wavelengths used for long distances.
   - q: A 3 dB loss means the signal power is about
     options:
-      - halved.
+      - reduced to a thousandth.
       - reduced by a third of a percent.
       - doubled.
-      - reduced to a thousandth.
-    answer: 0
+      - halved.
+    answer: 3
     why: Decibels are logarithmic, and 3 dB corresponds to a factor of about two.
   - q: Why do geostationary satellite links feel slow for interactive use?
     options:
       - Their data rate is always tiny.
-      - Radio waves travel slowly in space.
-      - They can only send, not receive.
       - The signal travels about 36,000 km up and the same down, adding hundreds of milliseconds.
-    answer: 3
+      - They can only send, not receive.
+      - Radio waves travel slowly in space.
+    answer: 1
     why: Low-orbit satellites are far closer and much quicker to reach.
   - q: What does full duplex mean?
     options:
       - Data is sent twice.
-      - Both ends can send at the same time.
-      - Only one end can ever send.
       - The link has two cables to two providers.
-    answer: 1
+      - Only one end can ever send.
+      - Both ends can send at the same time.
+    answer: 3
     why: Modern switched Ethernet is full duplex; a shared radio channel is not.
   - q: In March 2024, why did several West African countries lose much of their internet capacity at once?
     options:
       - A satellite failed.
-      - A software update broke every router.
       - Damage off Côte d'Ivoire cut several submarine cables that run close together.
+      - A software update broke every router.
       - Power failed across the region.
-    answer: 2
+    answer: 1
     why: The Internet Society reported a suspected underwater rock slide that affected four cable systems.
   - q: What is the main protection against a single cable failure?
     options:

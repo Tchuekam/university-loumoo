@@ -32,59 +32,59 @@ sources:
 quiz:
   - q: What is the first step when someone reports that "the network is down"?
     options:
-      - Restart every device.
       - Find out exactly what fails, for whom, since when and what changed.
+      - Restart every device.
       - Replace the router.
       - Call the provider at once.
-    answer: 1
+    answer: 0
     why: A precise problem statement rules out most causes before any test.
   - q: A laptop can ping 8.8.8.8 but cannot open any website by name. Where should you look first?
     options:
-      - The network cable.
-      - The switch ports.
       - Name resolution.
+      - The switch ports.
+      - The network cable.
       - The laptop's screen.
-    answer: 2
+    answer: 0
     why: The path to the Internet works, so the failing step is the lookup.
   - q: What does a successful ping prove?
     options:
       - That every service on the machine works.
-      - That the machine answered ICMP echo at that moment.
-      - That the path will stay fast.
       - That no firewall exists.
-    answer: 1
+      - That the path will stay fast.
+      - That the machine answered ICMP echo at that moment.
+    answer: 3
     why: A machine may answer ping while its web server is down, or ignore ping while it works.
   - q: Why record measurements while the network is healthy?
     options:
-      - So that faults can be compared with normal behaviour.
+      - To avoid documenting the network.
       - To use up spare disk space.
       - Because tools stop working during faults.
-      - To avoid documenting the network.
-    answer: 0
+      - So that faults can be compared with normal behaviour.
+    answer: 3
     why: Without a baseline, you cannot tell which numbers are unusual.
   - q: What should be true before you capture packets on a network?
     options:
       - The network is broken.
       - You have the latest laptop.
-      - All users are asleep.
       - You have permission, and you handle the capture as sensitive data.
-    answer: 3
+      - All users are asleep.
+    answer: 2
     why: Captures can contain personal information and credentials.
   - q: Why is out-of-band access valuable?
     options:
       - It makes the network faster.
-      - It lets you repair equipment when the normal network path to it has failed.
       - It encrypts all traffic.
+      - It lets you repair equipment when the normal network path to it has failed.
       - It replaces backups.
-    answer: 1
+    answer: 2
     why: Management that depends on the broken network is lost when it is needed most.
   - q: What is the aim of a blameless post-incident review?
     options:
-      - To find the person at fault and penalise them.
-      - To keep the outage secret.
       - To understand how the system allowed the failure and change it.
+      - To keep the outage secret.
+      - To find the person at fault and penalise them.
       - To prove that nothing could have been done.
-    answer: 2
+    answer: 0
     why: People report honestly, and fixes address causes rather than individuals.
 ---
 

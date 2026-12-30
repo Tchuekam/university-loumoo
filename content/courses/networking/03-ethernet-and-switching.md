@@ -67,19 +67,19 @@ quiz:
     why: A VLAN is a separate network, so traffic between VLANs is routed.
   - q: What does the frame check sequence allow a receiver to do?
     options:
-      - Decrypt the frame.
-      - Find the sender's name.
       - Detect that a frame was damaged and discard it.
+      - Find the sender's name.
+      - Decrypt the frame.
       - Route the frame across the Internet.
-    answer: 2
+    answer: 0
     why: Damaged frames are dropped, and higher layers arrange retransmission if needed.
   - q: Why do recent phones often use a different, random MAC address on each network?
     options:
-      - To make it harder to track the owner across places.
-      - Because the standard forbids fixed addresses.
       - To increase the speed.
+      - Because the standard forbids fixed addresses.
+      - To make it harder to track the owner across places.
       - To avoid needing IP addresses.
-    answer: 0
+    answer: 2
     why: A fixed hardware address could identify a device wherever it goes.
 ---
 

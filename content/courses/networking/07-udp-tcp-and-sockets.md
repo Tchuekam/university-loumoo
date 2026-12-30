@@ -49,11 +49,11 @@ quiz:
     why: Thousands of clients can use port 443 at once because their addresses and ports differ.
   - q: What does UDP promise about a datagram?
     options:
-      - Neither that it arrives nor that it arrives in order.
-      - That it arrives, though perhaps out of order.
       - That it arrives in order.
+      - That it arrives, though perhaps out of order.
+      - Neither that it arrives nor that it arrives in order.
       - That it arrives encrypted.
-    answer: 0
+    answer: 2
     why: An application that needs reliability on top of UDP must add it itself.
   - q: A receiver sends the acknowledgement number 8001. What does it mean?
     options:
@@ -66,18 +66,18 @@ quiz:
   - q: Why does a long round-trip time limit throughput when the window is small?
     options:
       - Long paths always lose more packets.
-      - The sender must stop after a window of data and wait for acknowledgements to return.
-      - Bits travel more slowly over long distances.
       - The receiver encrypts each byte.
-    answer: 1
+      - Bits travel more slowly over long distances.
+      - The sender must stop after a window of data and wait for acknowledgements to return.
+    answer: 3
     why: At most one window can be in flight during each round trip.
   - q: Why must a program using TCP mark where each message ends?
     options:
-      - TCP discards messages it cannot understand.
-      - TCP delivers each message twice.
       - TCP delivers a stream of bytes, which may split or join what was sent.
+      - TCP delivers each message twice.
+      - TCP discards messages it cannot understand.
       - Ports change between messages.
-    answer: 2
+    answer: 0
     why: The boundaries of the sending calls are not preserved.
   - q: What do SYN cookies let a server do?
     options:
