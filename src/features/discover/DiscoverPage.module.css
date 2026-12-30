@@ -60,7 +60,7 @@
 
 .heroPhoto {
   aspect-ratio: auto !important;
-  height: clamp(26rem, 68svh, 36rem);
+  height: clamp(22rem, 54svh, 32rem);
 }
 
 .heroText {
@@ -171,13 +171,21 @@
   }
 }
 
-/* A gentle drift as the picture scrolls away, only where supported. */
+/*
+ * A gentle drift as the picture scrolls away, only where supported. The timeline belongs to the hero:
+ * the photo frame clips its image, which would otherwise count as its own scroller and never move.
+ */
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
-    .heroPhoto img {
+    .hero {
+      view-timeline-name: --hero;
+    }
+
+    /* The in-app "Reduce motion" setting turns this off too. */
+    :global(:root:not([data-motion='reduced'])) .heroPhoto img {
       animation: drift linear both;
-      animation-timeline: view();
-      animation-range: exit -20% exit 100%;
+      animation-timeline: --hero;
+      animation-range: exit 0% exit 100%;
     }
 
     @keyframes drift {
@@ -185,7 +193,7 @@
         transform: scale(1.001);
       }
       to {
-        transform: scale(1.08) translateY(3%);
+        transform: translateY(10%) scale(1.06);
       }
     }
   }

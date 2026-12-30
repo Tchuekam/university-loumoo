@@ -19,7 +19,7 @@ export const schools: School[] = [
     id: 'computing',
     title: 'School of Computing',
     short: 'Computing',
-    image: 'network',
+    image: 'computing',
     summary: 'Software, data and intelligent systems, learned by building real things.',
     body: [
       'Computing at LOUMOO is taught through projects that ship. From the first semester, students write code that other people use, read and criticize.',
@@ -266,7 +266,7 @@ export const courses: Course[] = [
     code: 'CS 310',
     title: 'Machine Learning Foundations',
     school: 'computing',
-    image: 'network',
+    image: 'lecture',
     weeks: 12,
     level: 'Intermediate',
     hoursPerWeek: 9,

@@ -6,7 +6,7 @@ import { Wordmark } from '../../components/Logo';
 import { sandboxed } from '../../components/preview';
 import { Masonry, type MasonryEntry } from '../../components/Masonry';
 import { Photo } from '../../components/Photo';
-import { NoteCard, PinCard, pinWeight } from '../../components/PinCard';
+import { NoteCard, PinCard, PosterPin, pinWeight } from '../../components/PinCard';
 import { SectionHeader } from '../../components/ui';
 import { courses, events, getItem, opportunities, programs, schools, stories } from '../../data/catalog';
 import { addDays, formatMonthShort, upcomingIntakes } from '../../data/dates';
@@ -36,9 +36,9 @@ const byTopic: Record<Exclude<Topic, 'all'>, CatalogItem[]> = {
 
 /** The home feed, curated as three spreads with a section between each. */
 const spreads = [
-  ['bsc-computer-science', 'open-day', 'late-library', 'merit-scholarship', 'design-thinking', 'bsc-public-health', 'public-lecture', 'ba-architecture'],
-  ['beng-renewable-energy', 'courtyard', 'note:studio', 'llb-law', 'machine-learning', 'founders-table', 'academic-writing', 'semester-exchange'],
-  ['model-studio', 'human-anatomy', 'mooting', 'bba-entrepreneurship', 'research-assistant', 'solar-installation', 'bsc-data-ai', 'algorithms', 'entrepreneurial-finance', 'rooftop-shift', 'build-night'],
+  ['bsc-computer-science', 'late-library', 'merit-scholarship', 'bsc-public-health', 'open-day', 'design-thinking', 'public-lecture', 'llb-law'],
+  ['beng-renewable-energy', 'courtyard', 'note:studio', 'ba-architecture', 'machine-learning', 'poster:founders-table', 'academic-writing', 'semester-exchange'],
+  ['bba-entrepreneurship', 'model-studio', 'algorithms', 'mooting', 'research-assistant', 'solar-installation', 'human-anatomy', 'entrepreneurial-finance', 'bsc-data-ai', 'rooftop-shift', 'poster:build-night'],
 ];
 
 const notes: Record<string, { title: string; body: string; to: string; action: string }> = {
@@ -54,8 +54,10 @@ function toEntries(ids: string[], now: Date, showKind: boolean, priorityCount = 
   return ids.flatMap((id, index) => {
     const note = notes[id];
     if (note) return [{ key: id, weight: 1.15, node: <NoteCard {...note} /> }];
-    const item = getItem(id);
+    const poster = id.startsWith('poster:');
+    const item = getItem(poster ? id.slice('poster:'.length) : id);
     if (!item) return [];
+    if (poster && item.kind === 'event') return [{ key: id, weight: 1.3, node: <PosterPin item={item} now={now} /> }];
     return [{ key: id, weight: pinWeight(item), node: <PinCard item={item} now={now} showKind={showKind} priority={index < priorityCount} /> }];
   });
 }

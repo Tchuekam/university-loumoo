@@ -7,6 +7,7 @@
   --paper: #ffffff;
   --paper-2: #f4f4f0;
   --paper-3: #eaebe5;
+  --sand: #efe7d8;
   --raised: #ffffff;
 
   /* Text */
@@ -104,6 +105,7 @@
 :root[data-theme='dark'] {
   color-scheme: dark;
   --paper: #0e1110;
+  --sand: #29241b;
   --paper-2: #181c1a;
   --paper-3: #222724;
   --raised: #171b19;
@@ -131,6 +133,7 @@
   :root[data-theme='system'] {
     color-scheme: dark;
     --paper: #0e1110;
+    --sand: #29241b;
     --paper-2: #181c1a;
     --paper-3: #222724;
     --raised: #171b19;

@@ -100,7 +100,7 @@ export function MaterialList({ course }: { course: Course }) {
           >
             <span className={styles.text}>
               <span className={styles.title}>{material.title}</span>
-              <span className="meta">{material.kind} · Text file</span>
+              <span className="meta">{material.title === material.kind ? 'Text file' : `${material.kind} · Text file`}</span>
             </span>
             <DownloadSimple size={20} aria-hidden />
           </button>

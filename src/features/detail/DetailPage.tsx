@@ -17,6 +17,7 @@ import { addDays, atTime, formatFullDate, formatLongDate, upcomingIntakes } from
 import { actions, useStore, visibleApplications } from '../../data/store';
 import { demoStudent } from '../../data/student';
 import type { CatalogItem, Course, EventItem, Kind, Opportunity, Program, School, Story } from '../../data/types';
+import { images } from '../../data/images.gen';
 import { downloadCalendar } from '../../lib/files';
 import { blockedInPreview } from '../../components/preview';
 import { useDocumentTitle, useNow } from '../../lib/hooks';
@@ -474,6 +475,8 @@ function SchoolBody({ school }: { school: School }) {
 
 function Related({ item, now }: { item: CatalogItem; now: Date }) {
   const school = item.kind === 'school' ? item.id : item.school;
+  const sceneOf = (entry: CatalogItem) => (entry.image ? images[entry.image].scene : null);
+  const shown = new Set([sceneOf(item)]);
   const related = catalog
     .filter((other) => other.id !== item.id && other.kind !== 'school' && !(item.kind === 'school' && (other.kind === 'program' || other.kind === 'course')))
     .map((other) => ({
@@ -481,8 +484,16 @@ function Related({ item, now }: { item: CatalogItem; now: Date }) {
       rank: (other.kind !== 'school' && other.school === school && school ? 2 : 0) + (other.kind === item.kind ? 1 : 0),
     }))
     .sort((a, b) => b.rank - a.rank)
-    .slice(0, 6)
-    .map((r) => r.other);
+    .map((r) => r.other)
+    // Two crops of one photograph side by side read as a mistake.
+    .filter((other) => {
+      const scene = sceneOf(other);
+      if (scene === null) return true;
+      if (shown.has(scene)) return false;
+      shown.add(scene);
+      return true;
+    })
+    .slice(0, 6);
 
   return (
     <section className={`page ${styles.related}`} aria-labelledby="related-title">

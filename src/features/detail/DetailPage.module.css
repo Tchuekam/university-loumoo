@@ -313,3 +313,24 @@
     --toast-lift: 0px;
   }
 }
+
+/* The same gentle drift as on Discover, timed by the block around the clipping frame. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .media {
+      view-timeline-name: --detail-photo;
+    }
+
+    :global(:root:not([data-motion='reduced'])) .photo img {
+      animation: settle linear both;
+      animation-timeline: --detail-photo;
+      animation-range: exit 0% exit 100%;
+    }
+
+    @keyframes settle {
+      to {
+        transform: translateY(10%) scale(1.04);
+      }
+    }
+  }
+}

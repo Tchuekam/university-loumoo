@@ -5,6 +5,7 @@ const weekdayShort = new Intl.DateTimeFormat(LOCALE, { weekday: 'short' });
 const dayMonth = new Intl.DateTimeFormat(LOCALE, { day: 'numeric', month: 'long' });
 const dayMonthShort = new Intl.DateTimeFormat(LOCALE, { day: 'numeric', month: 'short' });
 const monthShort = new Intl.DateTimeFormat(LOCALE, { month: 'short' });
+const monthLong = new Intl.DateTimeFormat(LOCALE, { month: 'long' });
 const full = new Intl.DateTimeFormat(LOCALE, { day: 'numeric', month: 'long', year: 'numeric' });
 
 export function addDays(date: Date, days: number): Date {
@@ -33,6 +34,7 @@ export const formatWeekday = (d: Date) => weekdayLong.format(d);
 export const formatWeekdayShort = (d: Date) => weekdayShort.format(d);
 export const formatDayMonth = (d: Date) => dayMonth.format(d);
 export const formatDayMonthShort = (d: Date) => dayMonthShort.format(d);
+export const formatMonth = (d: Date) => monthLong.format(d);
 export const formatMonthShort = (d: Date) => monthShort.format(d);
 export const formatFullDate = (d: Date) => full.format(d);
 

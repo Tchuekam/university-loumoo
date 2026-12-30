@@ -2,9 +2,9 @@ import { ArrowUpRight } from '@phosphor-icons/react';
 import type { CSSProperties } from 'react';
 import { Link } from 'react-router';
 import { itemPath } from '../data/catalog';
-import { addDays, formatDayMonthShort, formatMonthShort, formatWeekdayShort } from '../data/dates';
+import { addDays, formatDayMonthShort, formatMonth, formatMonthShort, formatWeekdayShort } from '../data/dates';
 import { images } from '../data/images.gen';
-import type { CatalogItem, Opportunity } from '../data/types';
+import type { CatalogItem, EventItem, Opportunity } from '../data/types';
 import { cx } from '../lib/cx';
 import { Photo } from './Photo';
 import { SaveButton } from './SaveButton';
@@ -104,6 +104,26 @@ function OpportunityCard({ item, now }: { item: Opportunity; now: Date }) {
         <span className={styles.opportunityFoot}>
           {metaLine(item, now)}
           <ArrowUpRight size={18} aria-hidden />
+        </span>
+      </Link>
+      <SaveButton id={item.id} title={item.title} className={styles.save} />
+    </article>
+  );
+}
+
+/** An event set in type, used where one more photograph would repeat a scene already on screen. */
+export function PosterPin({ item, now }: { item: EventItem; now: Date }) {
+  const path = itemPath(item);
+  const date = addDays(now, item.inDays);
+  return (
+    <article className={styles.pin}>
+      <Link to={path} viewTransition className={styles.poster}>
+        <span className={styles.posterKind}>Event</span>
+        <span className={styles.posterDay}>{date.getDate()}</span>
+        <span className={styles.posterMonth}>{formatMonth(date)}</span>
+        <span className={styles.posterTitle}>{item.title}</span>
+        <span className={styles.posterMeta}>
+          {formatWeekdayShort(date)} {item.start} · {item.place}
         </span>
       </Link>
       <SaveButton id={item.id} title={item.title} className={styles.save} />

@@ -38,7 +38,7 @@ const entries = [
   { id: 'arches', src: 'courtyard', crop: [0, 280, 470, 680], alt: 'A run of brick arches in late light' },
   { id: 'models', src: 'studio', crop: [0, 570, 700, 610], alt: 'White and balsa architectural models on a drawing table' },
   { id: 'drawings', src: 'studio', crop: [330, 330, 560, 560], alt: 'Drawings pinned above adjustable studio lamps' },
-  { id: 'network', src: 'computing', crop: [505, 5, 450, 540], alt: 'Neural network sketched on a glass whiteboard' },
+  { id: 'network', src: 'computing', crop: [440, 70, 544, 730], alt: 'Neural network sketched on a whiteboard above two screens of code' },
   { id: 'keyboard', src: 'computing', crop: [185, 440, 600, 560], alt: 'Notebook, mug and keyboard under a desk lamp' },
   { id: 'microscope', src: 'health', crop: [180, 430, 520, 560], alt: 'Binocular microscope on a pale lab bench' },
   { id: 'instruments', src: 'solar', crop: [320, 440, 620, 450], alt: 'Tool bag and multimeters beside solar panels' },
@@ -84,6 +84,7 @@ async function main() {
     width: ${width},
     height: ${height},
     focus: ${JSON.stringify(entry.focus ?? '50% 50%')},
+    scene: ${JSON.stringify(entry.src)},
     src: ${fallback},
     srcSet: \`${srcSet.map(([b, w]) => `\${${b}} ${w}w`).join(', ')}\`,
     placeholder: ${JSON.stringify(await placeholder(pipeline))},
@@ -98,6 +99,8 @@ export interface ImageAsset {
   width: number;
   height: number;
   focus: string;
+  /** The photograph a crop was cut from: crops of one scene look alike. */
+  scene: string;
   src: string;
   srcSet: string;
   placeholder: string;

@@ -42,7 +42,7 @@ import models700 from '../assets/img/models-700.webp';
 import drawings360 from '../assets/img/drawings-360.webp';
 import drawings560 from '../assets/img/drawings-560.webp';
 import network360 from '../assets/img/network-360.webp';
-import network450 from '../assets/img/network-450.webp';
+import network544 from '../assets/img/network-544.webp';
 import keyboard360 from '../assets/img/keyboard-360.webp';
 import keyboard600 from '../assets/img/keyboard-600.webp';
 import microscope360 from '../assets/img/microscope-360.webp';
@@ -61,6 +61,8 @@ export interface ImageAsset {
   width: number;
   height: number;
   focus: string;
+  /** The photograph a crop was cut from: crops of one scene look alike. */
+  scene: string;
   src: string;
   srcSet: string;
   placeholder: string;
@@ -72,6 +74,7 @@ export const images = {
     width: 928,
     height: 1152,
     focus: "55% 45%",
+    scene: "courtyard",
     src: courtyard640,
     srcSet: `${courtyard360} 360w, ${courtyard640} 640w, ${courtyard928} 928w`,
     placeholder: "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAAAwBgCdASoYAB4APu1wr1KppiQiqAgBMB2JYgC7MwD2mgQvzxUoTLIF0FkyHRqdutPbsrmjZ/6Cnyw6AP6hUDuLOjPTMCLAgtgM7cIInV8m6yI0w1pbf+LQbPGfl4XYQAHWN8g0hv+8WU3U9Jpg5SPk7F6ErVOr/nHEtwcxAWkjipYduXG8c/PH4LOa2Les8cG/gIryIgLucgue3KDIKBRxpuj/nCEI46DKjdaHDII1zFQAAAA=",
@@ -81,6 +84,7 @@ export const images = {
     width: 928,
     height: 1152,
     focus: "50% 70%",
+    scene: "library",
     src: library640,
     srcSet: `${library360} 360w, ${library640} 640w, ${library928} 928w`,
     placeholder: "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAACQBQCdASoYAB4APt1WpU2opKOiN/qoARAbiUAWI9oYVK54OnfmeMWMuQQMmDiwyJ2+7SHdAADOHp9tW7l+nQG9s/Syvc5+o7ME7SCIqBgM3t+M1k94RTDMAlpsw0mEMCwq21job4EdJtdHCaNemKj1CottZ1dD9r2GIR8s5XkRZ0rhcmuWCQyKmthYlrFhyFJTBjbgFnyEecHrNJwqm9+AAAA=",
@@ -90,6 +94,7 @@ export const images = {
     width: 896,
     height: 1200,
     focus: "45% 65%",
+    scene: "studio",
     src: studio640,
     srcSet: `${studio360} 360w, ${studio640} 640w, ${studio896} 896w`,
     placeholder: "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACQBQCdASoYACAAPu1mp02ppaMiMBgMATAdiUAXYAas4QuUDpEjz+uCP7m3yrNChoBL5eT/gAD+6GvrRuCHjhvlUZb1hvVwk+SO6ZME5dRTIik5QqJplwYqV0B6B5n72SDRqsMjhbNrb6ac1a+/gdD6xxfEK4e6G62+vnttE5AnHjzJAa3mW7kkbCQROJgh04gv1nbJ4O3YVYlteZx2rLZkZyWzDQAA",
@@ -99,6 +104,7 @@ export const images = {
     width: 1024,
     height: 1024,
     focus: "55% 55%",
+    scene: "computing",
     src: computing640,
     srcSet: `${computing360} 360w, ${computing640} 640w, ${computing960} 960w, ${computing1024} 1024w`,
     placeholder: "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAACQBQCdASoYABgAPuFepU2opSOiMAwBEBwJYwDLLCG6Vvn6/OuWfekjiZZuv+TriLfNr3T+MAD+8Nkga1fkciZ6S2lICUcS097XhR/bm+Zxd3IJNHZaHzydD0AhngG8KB9thCtyrQI+T9iUT93T5dR0QHkdTKZwtPBtyvVg0QOXxsU4fU4AAA==",
@@ -108,6 +114,7 @@ export const images = {
     width: 928,
     height: 1152,
     focus: "45% 65%",
+    scene: "health",
     src: health640,
     srcSet: `${health360} 360w, ${health640} 640w, ${health928} 928w`,
     placeholder: "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAQBQCdASoYAB4APulepU2pJSOiMAwBIB0JZQDGfBBdfb0OJ053fx6SsWiddqdQTSUAAP7taQ1i0g/j8f3sRmSalnBhb6u/su4nrHBHWbmWQRRHHaPLtdPPSLppl0/tUj4i9Txpt1SGSSqCDiUSh/6oN7oikrzL8wY1pzY5cRnuPpPXBmYCyNUSqTSOAAAA",
@@ -117,6 +124,7 @@ export const images = {
     width: 1200,
     height: 896,
     focus: "55% 60%",
+    scene: "solar",
     src: solar640,
     srcSet: `${solar360} 360w, ${solar640} 640w, ${solar960} 960w, ${solar1200} 1200w`,
     placeholder: "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAABwBACdASoYABIAPu1gq02ppSQiMBgMATAdiWUAwzQQ1EBGF6RUeAaDhYlSAAD+Zr7FHGyCnjDP7/vHJfrYb8L8htNs6r1Yieh3275mBS90Mir79lY+rzWCEF43NWUegRoZHK/HNErobiX5ZD0Bo1ggh6qcNubUWsTgAA==",
@@ -126,6 +134,7 @@ export const images = {
     width: 1024,
     height: 1024,
     focus: "50% 60%",
+    scene: "startup",
     src: startup640,
     srcSet: `${startup360} 360w, ${startup640} 640w, ${startup960} 960w, ${startup1024} 1024w`,
     placeholder: "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAAAwBQCdASoYABgAPu1eqU6ppKOiMBgMATAdiWMAwrMYAIWxQP/nYQbUOrLV9a+qPx9EAAD8YMgawfyhNwcRbBNzhzomRubTciYlXJt7C/drf/RUETjFW585RRXoBj5b6rTz+bVI+UAUMLFSTHFCo9xDtkfQeC2G0GhsKBAVzWIf0Uh0uzGEMx1ZuAsBw6NZtI8xByUXIVOZOmcZXKZyojQAAAA=",
@@ -135,6 +144,7 @@ export const images = {
     width: 928,
     height: 1152,
     focus: "40% 60%",
+    scene: "law",
     src: law640,
     srcSet: `${law360} 360w, ${law640} 640w, ${law928} 928w`,
     placeholder: "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAACwBQCdASoYAB4APu1eqk4ppKQiMBgMATAdiWMAqPQQnnfs0rJhWp8mAwI7/VXUXnrTU4QS4rAA/qN4KRaLEadpSMtQLLaD1itqXpo0hj5QxXRPxnN78ufB8kjmWmqa2djK7O3Hjd4mnG3A7jPPc4UvaQ+9038aJuzTyXy8TRbqxmI2PXbAz0yTx9JUgYC5cFKalcTDoAZf2HuvPi8CwF83RAA=",
@@ -144,6 +154,7 @@ export const images = {
     width: 1376,
     height: 768,
     focus: "50% 55%",
+    scene: "lecture",
     src: lecture640,
     srcSet: `${lecture360} 360w, ${lecture640} 640w, ${lecture960} 960w, ${lecture1376} 1376w`,
     placeholder: "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JQBdmUABWWpU5LW5Dd8NA4AD+2fa2WYKvofI6B4QqC6Owe2Jt+qpHjR5X2kzFHeLZ1hQN3jEwSDJcs3aLmxE9bgUAAA==",
@@ -153,6 +164,7 @@ export const images = {
     width: 470,
     height: 500,
     focus: "50% 50%",
+    scene: "library",
     src: lamp470,
     srcSet: `${lamp360} 360w, ${lamp470} 470w`,
     placeholder: "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAACQBQCdASoYABoAPu1sqlEppiOiqAqpMB2JZACdMzL8IBx3p/d5hqg7zIhC+RbbfrN638WXAAD+MoR8n762Qs/7W2ueOvj5+5u1dHWN2cCI0mJrf69ueSCEUtKqVabVexddykt7jlsan9J7hnX/HTseRBEiTUzAeJG4nMGqRLFUCrGCQR5gCH7V48ysPpwyGqdMjKayAA+gVEQcgAA=",
@@ -162,6 +174,7 @@ export const images = {
     width: 598,
     height: 750,
     focus: "50% 50%",
+    scene: "courtyard",
     src: canopy598,
     srcSet: `${canopy360} 360w, ${canopy598} 598w`,
     placeholder: "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAABQBgCdASoYAB4APuFep02opSOiMAwBEBwJYgC1G1j1OEZnPYs8w0rn3SN58/kUMGRTMqa0dvK68hMfAAD+4G6YyBsrSRCIpRAWMcHGrW84dRxa2y587/Vt1DNsKuwKbahcJm/AiZHf7/+e7vRFV1DShd/ppXdqAD9OKAYKLcRZWQBUm81JI038XqPQwUd3ejH0phyW7VDJIKZmXX06ImTdHLXLTBDgoW1AxQA3QDtc8yn+xNZt2EuAAAA=",
@@ -171,6 +184,7 @@ export const images = {
     width: 470,
     height: 680,
     focus: "50% 50%",
+    scene: "courtyard",
     src: arches470,
     srcSet: `${arches360} 360w, ${arches470} 470w`,
     placeholder: "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAACQBQCdASoYACMAPu1gqU8ppSOiNVQIATAdiWIAqSeKAKzLXyxLNsvuJMvsXkkWaeYqxansAAD8DIAKD7RlIREiQxK+xrNkd0lJFBDzwq6cMV61t9VHA2VbkxJSLhUBBsTleQduvBktv3Ceno27kOA0/SPDTn5BPG3yafWIXWZCdDR4vcTWfvvOOdlEhAo92vmksLW2TWMJUTFQld2r3a0zTKFBuPgYfM50YD43DWu9paeDOAI4gAAA",
@@ -180,6 +194,7 @@ export const images = {
     width: 700,
     height: 610,
     focus: "50% 50%",
+    scene: "studio",
     src: models640,
     srcSet: `${models360} 360w, ${models640} 640w, ${models700} 700w`,
     placeholder: "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABQBQCdASoYABUAPu1uq1EppiOiqAqpMB2JYwCxHtDBrVtP+0hwH2kSCZRmzF6MkgtonrAAy0nMu14gIRjKokgFFIPOdx2zgUaqgvtdLakus1Y/f0BSL/iB2BKNMtgaUyIj7GHMs1YabagimqBF9FcV1vG9xBGUPyUIXsiuzYYDj97ThfU0OCoRtuGQrK2vSOe4tAAA",
@@ -189,24 +204,27 @@ export const images = {
     width: 560,
     height: 560,
     focus: "50% 50%",
+    scene: "studio",
     src: drawings560,
     srcSet: `${drawings360} 360w, ${drawings560} 560w`,
     placeholder: "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAAAwBQCdASoYABgAPu1oqk8ppiOiKA1RMB2JQBOmZygy0eD7pqxpWl/uBZ3EKs5fEHF1AAD8KsYl1pCfJaYei82NJZobixPe3E6u1apQxCEGYPSE5I0+p6ltFQu3cD7XPVYx1E50h7m49v+CboQKKQ2AYfwAJ74nXN9ZOs9bqb10yBaRiq1r7KZpYvS8hf+5+GqBMH26OAAAAA==",
   },
   network: {
-    alt: "Neural network sketched on a glass whiteboard",
-    width: 450,
-    height: 540,
+    alt: "Neural network sketched on a whiteboard above two screens of code",
+    width: 544,
+    height: 730,
     focus: "50% 50%",
-    src: network450,
-    srcSet: `${network360} 360w, ${network450} 450w`,
-    placeholder: "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADQBACdASoYAB0APtleo02oJaMiN/qoAQAbCWMAv+wh2p/AJS6hqCsvTbdv5RqwIAD+8qjn67kmoXx7CnS96pY5B5XwiVstUUp6/XCOY/P/QNrGzpPwwlaERw4LBNg3Hif5EFuhTyMT1TZwPwQAAA==",
+    scene: "computing",
+    src: network544,
+    srcSet: `${network360} 360w, ${network544} 544w`,
+    placeholder: "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBQCdASoYACAAPulep02pJSOiN/VYASAdCWUAwzRD/4T9pDYqPUfM1g9OfnHlTLsAAP70nJ8u5+TPwYXE2n78LDoUHxJRQj8sbpR7zP0t2CRfJgAt4lTzQlyF07aWUSxEKVD8HPFPJytEvMba/mwB1WnH0hkNheWVh5/0AAA=",
   },
   keyboard: {
     alt: "Notebook, mug and keyboard under a desk lamp",
     width: 600,
     height: 560,
     focus: "50% 50%",
+    scene: "computing",
     src: keyboard600,
     srcSet: `${keyboard360} 360w, ${keyboard600} 600w`,
     placeholder: "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADwBACdASoYABYAPu1urlIppiQiqAgBMB2JQBibAYSa4udpBL9XM3f/QD1Ay1BcGYAA/vKw17wRTiMnrMM/P4IKgJxUu/kmwrTVv2/cC7YdtvgrgbGsqd83xoCrG22020/yjr1FrmQrEs+KBaJkzsUCTTvRDrodSqOlVL8AAAA=",
@@ -216,6 +234,7 @@ export const images = {
     width: 520,
     height: 560,
     focus: "50% 50%",
+    scene: "health",
     src: microscope520,
     srcSet: `${microscope360} 360w, ${microscope520} 520w`,
     placeholder: "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAADQBACdASoYABoAPu1qrVEppaQiqAqpMB2JZQDE2BEGJ3Koe6zwQJn8oFmYiVYYAAD+Z8rS47/uClMTgjNUJO/eTbptasfLgDMBVvldsuqEN8wgoTKFlxi1fiH2/nad6ZF1G89kL7aGrIpwomwqp7RgiKCaUx7exodteAKbYw/SP90dpcGScnN3oNG9zkg/6UUFEKJBdH4+79KXCoBNh+8wTQ5VPsl/zDFteiIpMfetQb+AAAA=",
@@ -225,6 +244,7 @@ export const images = {
     width: 620,
     height: 450,
     focus: "50% 50%",
+    scene: "solar",
     src: instruments620,
     srcSet: `${instruments360} 360w, ${instruments620} 620w`,
     placeholder: "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADQBACdASoYABEAPu1sr1CppiQiqAqpMB2JZQC90BI03tKg7sLjT8SfBtBUO5gsAAD+GdI0DH5X1GFv+N99e52YqgSUT5ten4k1l/gQacmTvvcQGsPDOliV2jAAZs3Ztdp9lZgRaB4faVONLWGUKFG4AAA=",
@@ -234,6 +254,7 @@ export const images = {
     width: 600,
     height: 450,
     focus: "50% 50%",
+    scene: "startup",
     src: wireframes600,
     srcSet: `${wireframes360} 360w, ${wireframes600} 600w`,
     placeholder: "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAQBQCdASoYABIAPu1irVAppSQisBgIATAdiWUAsOwRZL/jwJDY+q7BxmOP2DStC7oAAP7R6NfMsspFW87eeCysH//BzDNede+vROqVqClbVHn0rifWGfTrq2sX2sxc4T9+Wq3cwEwPD/OKirxgg/rq5xa6e+mEDCEW4qlZd/yGqonNwiIjlB3AAAA=",
@@ -243,6 +264,7 @@ export const images = {
     width: 480,
     height: 500,
     focus: "50% 50%",
+    scene: "law",
     src: gavel480,
     srcSet: `${gavel360} 360w, ${gavel480} 480w`,
     placeholder: "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAwBQCdASoYABkAPu1srVCppiQiqAqpMB2JYwCdAA354KOutyR0fC4OtJ4Asm4U1n55gAD+2fX1GliUskUwnA7Jc4y2zIICqV+zOVaOifYG+vjnUq79xqrleEcsD8RP8myXgkSiCqJqwc6k0uXjzD8iSftn5Iorkh6UER/Mv/RdxM8hXZZwAA==",
@@ -252,6 +274,7 @@ export const images = {
     width: 600,
     height: 600,
     focus: "50% 50%",
+    scene: "lecture",
     src: stage600,
     srcSet: `${stage360} 360w, ${stage600} 600w`,
     placeholder: "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAADQBQCdASoYABgAPu1ur1KppiQiqAgBMB2JZACdMoPLEcABuH1LqDX8z8TQxKEN1L/Bdl5PNICwAP65/2HQZ+HcPu+rnrgWB/WZT7MQQUG3jnfRq9EiK2XbAEDyoYP/LH8x3N1AcXxWdeYiiNHPeQ5F6x6t2VXiNjzUSbYSltLehZyJUdvEe9QK6t5n0W3jh3vrhyAA",
