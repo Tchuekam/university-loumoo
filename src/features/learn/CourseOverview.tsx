@@ -91,7 +91,7 @@ export default function CourseOverview({ course }: { course: LibraryCourse }) {
       </section>
       <section className={detail.block}>
         <h2 className="title">Sources</h2>
-        <p className="secondary">The chapters were written for this course and checked against these sources.</p>
+        <p className="secondary">The chapters were written for this course. Use these sources to check a point or to read further.</p>
         <SourceList sources={syllabus.sources} />
       </section>
 

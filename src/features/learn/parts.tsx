@@ -81,7 +81,7 @@ export function SourceList({ sources }: { sources: Source[] }) {
             {s.title}
           </a>
           <span className="meta">
-            {s.by} · {s.use === 'adapted' ? 'Adapted under ' : 'Consulted · '}
+            {s.by} · {s.use === 'adapted' ? 'Adapted under ' : 'Cited · '}
             {s.licence}
           </span>
         </li>
