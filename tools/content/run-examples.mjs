@@ -63,7 +63,7 @@ function nodeOutput(file, cwd) {
   const { stdout, stderr, status, signal } = run(process.execPath, [file], cwd);
   if (signal) return { text: `${stdout}(stopped: ${signal})\n`, failed: true };
   if (status === 0) return { text: stdout, failed: false };
-  const error = /^(?:Uncaught )?[A-Z]\w*(?:Error|Exception)(?: \[\w+\])?: .*$/m.exec(stderr)?.[0];
+  const error = /^(?:Uncaught )?(?:[A-Z]\w*)?(?:Error|Exception)(?: \[\w+\])?: .*$/m.exec(stderr)?.[0];
   return { text: `${stdout}${error ?? stderr.trim().split('\n').slice(-3).join('\n')}\n`, failed: true };
 }
 
@@ -141,7 +141,7 @@ async function check(file) {
     const got = outcome.text;
     if (expected === null) {
       // With no printed output to compare, the example only has to succeed.
-      if (outcome.failed || /^[A-Z]\w*(Error|Exception)\b/m.test(got)) report(number, 'raised an error', got);
+      if (outcome.failed || /^(?:[A-Z]\w*)?(?:Error|Exception)\b/m.test(got)) report(number, 'raised an error', got);
       continue;
     }
     if (got.trimEnd() !== expected.trimEnd()) report(number, 'output differs', got, expected);
