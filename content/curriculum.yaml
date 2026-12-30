@@ -81,7 +81,7 @@ marketing:
   - { id: international-expansion, title: International Market Expansion, level: 3, status: planned }
 
 media:
-  - { id: storytelling, title: Storytelling, level: 1, status: planned }
+  - { id: storytelling, title: Storytelling, level: 1, status: published }
   - { id: content-creation, title: Content Creation, level: 1, status: planned }
   - { id: photography, title: Photography, level: 1, status: planned }
   - { id: filmmaking, title: Filmmaking, level: 2, status: planned }

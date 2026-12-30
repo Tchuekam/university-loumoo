@@ -799,6 +799,129 @@
   text-anchor: middle;
 }
 
+/* Story shapes: a curve, then what happens at each numbered point. */
+.dg-axis {
+  margin: 0;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--ink-3);
+}
+
+.dg-along {
+  text-align: right;
+}
+
+.dg-arc {
+  display: block;
+  width: 100%;
+  max-width: 30rem;
+  margin: var(--s-2) auto;
+}
+
+.dg-base {
+  stroke: var(--line);
+  stroke-width: 2;
+}
+
+.dg-curve {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2.5;
+}
+
+.dg-arc circle {
+  fill: var(--accent);
+}
+
+.dg-arc text {
+  fill: var(--on-accent);
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 700;
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+
+.dg-beats {
+  counter-reset: beat;
+  display: grid;
+  gap: var(--s-2);
+  margin-top: var(--s-4);
+}
+
+.dg-beats > li {
+  position: relative;
+  display: grid;
+  gap: 0.2rem;
+  padding: var(--s-3) var(--s-4) var(--s-3) 2.75rem;
+  border-radius: var(--r-s);
+  background: var(--raised);
+  counter-increment: beat;
+}
+
+.dg-beats > li::before {
+  content: counter(beat);
+  position: absolute;
+  top: var(--s-3);
+  left: var(--s-3);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.dg-beats span {
+  font-size: var(--text-xs);
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+
+/* Storyboards: schematic frames two across on a phone. */
+.dg-board {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
+  gap: var(--s-4) var(--s-3);
+}
+
+.dg-board > li {
+  display: grid;
+  align-content: start;
+  gap: 0.2rem;
+}
+
+.dg-frame {
+  width: 100%;
+  margin-bottom: var(--s-1);
+  border: 1px solid var(--line);
+  border-radius: var(--r-s);
+  background: var(--raised);
+  fill: var(--ink-3);
+}
+
+.dg-ground {
+  fill: none;
+  stroke: var(--ink-3);
+  stroke-width: 1.5;
+}
+
+.dg-near {
+  fill: var(--ink-2);
+}
+
+.dg-eye {
+  fill: var(--raised);
+}
+
+.dg-board span {
+  font-size: var(--text-xs);
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+
+.dg-board .dg-sound {
+  font-style: italic;
+  color: var(--ink-3);
+}
+
 @media print {
   .chapter pre.code {
     background: #f4f4f4;

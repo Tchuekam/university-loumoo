@@ -5,6 +5,9 @@
 
 type Step = string | { label: string; detail?: string };
 type TreeNode = string | { label: string; detail?: string; children?: TreeNode[] };
+type Beat = { label: string; level: number; detail?: string };
+export type Shot = 'wide' | 'full' | 'medium' | 'two' | 'over-shoulder' | 'close' | 'detail';
+type Frame = { shot: Shot; action: string; sound?: string };
 
 export type DiagramSpec = { caption: string; title?: string } & (
   | { type: 'flow'; steps: Step[] }
@@ -18,6 +21,8 @@ export type DiagramSpec = { caption: string; title?: string } & (
   | { type: 'funnel'; stages: Step[] }
   | { type: 'network'; layers: number[]; labels: string[] }
   | { type: 'trace'; turns: { who: string; say?: string; call?: string; result?: string }[] }
+  | { type: 'arc'; axis: string; along?: string; beats: Beat[] }
+  | { type: 'storyboard'; frames: Frame[] }
 );
 
 export const escapeHtml = (text: string) =>
@@ -64,6 +69,76 @@ function network(layers: number[], labels: string[]): string {
   const text = labels.map((label, l) => `<text x="${x(l)}" y="${height - 8}">${escapeHtml(label)}</text>`).join('');
   const described = layers.map((count, l) => `${count} ${labels[l] ?? 'units'}`).join(', ');
   return `<svg class="dg-net" viewBox="0 0 ${width} ${height}" role="img" aria-label="A network with ${escapeHtml(described)}"><g class="dg-links">${lines}</g><g class="dg-units">${nodes}</g>${text}</svg>`;
+}
+
+/** A story's shape: how high something (tension, fortune) runs at each beat. */
+function arc(axis: string, along: string, beats: Beat[]): string {
+  if (!axis) throw new Error('An arc needs a name for its vertical axis');
+  if (!(beats?.length >= 3 && beats.length <= 9)) throw new Error('An arc needs between three and nine beats');
+  for (const beat of beats) {
+    if (!beat.label) throw new Error('Each arc beat needs a label');
+    if (!(typeof beat.level === 'number' && beat.level >= 0 && beat.level <= 10)) throw new Error(`An arc level runs from 0 to 10: ${beat.label}`);
+  }
+  const width = 300;
+  const height = 160;
+  const x = (i: number) => Math.round(16 + (i * (width - 32)) / (beats.length - 1));
+  const y = (level: number) => Math.round(14 + ((10 - level) * (height - 30)) / 10);
+  // Level tangents at every beat, so the curve never rises above or dips below the values given.
+  const curve = beats.slice(1).map((beat, i) => {
+    const middle = Math.round((x(i) + x(i + 1)) / 2);
+    return `C${middle} ${y(beats[i]!.level)} ${middle} ${y(beat.level)} ${x(i + 1)} ${y(beat.level)}`;
+  });
+  const dots = beats
+    .map((beat, i) => `<circle cx="${x(i)}" cy="${y(beat.level)}" r="10"/><text x="${x(i)}" y="${y(beat.level)}">${i + 1}</text>`)
+    .join('');
+  const key = beats.map(
+    (beat) =>
+      `<b>${inline(beat.label)}</b><span class="visually-hidden">, ${inline(axis.toLowerCase())} ${beat.level} out of 10.</span>${beat.detail ? `<span>${inline(beat.detail)}</span>` : ''}`,
+  );
+  return `<p class="dg-axis" aria-hidden="true">↑ ${inline(axis)}</p><svg class="dg-arc" viewBox="0 0 ${width} ${height}" aria-hidden="true"><path class="dg-base" d="M6 ${height - 2}H${width - 6}"/><path class="dg-curve" d="M${x(0)} ${y(beats[0]!.level)}${curve.join('')}"/>${dots}</svg><p class="dg-axis dg-along" aria-hidden="true">${inline(along)} →</p>${list('ol', key, 'dg-beats')}`;
+}
+
+/** Schematic frames, 160 by 90, so that each shot size can be seen and not only named. */
+const SHOTS: Record<Shot, { name: string; art: string }> = {
+  wide: {
+    name: 'Wide shot',
+    art: '<path class="dg-ground" d="M0 68H160M98 68V42h38v26M106 50h8M120 50h8"/><circle cx="46" cy="50" r="4"/><path d="M41 68v-8a5 6 0 0 1 10 0v8z"/>',
+  },
+  full: {
+    name: 'Full shot',
+    art: '<path class="dg-ground" d="M0 84H160"/><circle cx="80" cy="18" r="9"/><path d="M66 56V42c0-9 6-13 14-13s14 4 14 13v14h-6v28h-6V60h-4v24h-6V56z"/>',
+  },
+  medium: {
+    name: 'Medium shot',
+    art: '<circle cx="80" cy="32" r="15"/><path d="M50 90c0-27 12-39 30-39s30 12 30 39z"/>',
+  },
+  two: {
+    name: 'Two shot',
+    art: '<circle cx="52" cy="35" r="12"/><path d="M28 90c0-25 9-38 24-38s24 13 24 38z"/><circle cx="108" cy="35" r="12"/><path d="M84 90c0-25 9-38 24-38s24 13 24 38z"/>',
+  },
+  'over-shoulder': {
+    name: 'Over the shoulder',
+    art: '<circle cx="106" cy="36" r="12"/><path d="M82 90c0-27 9-38 24-38s24 11 24 38z"/><path class="dg-near" d="M0 90c3-20 10-27 20-30a22 22 0 1 1 26-1c14 3 22 12 24 31z"/>',
+  },
+  close: {
+    name: 'Close-up',
+    art: '<circle cx="80" cy="42" r="31"/><path d="M26 90c8-13 30-17 54-17s46 4 54 17z"/><circle class="dg-eye" cx="69" cy="38" r="3.5"/><circle class="dg-eye" cx="91" cy="38" r="3.5"/>',
+  },
+  detail: {
+    name: 'Detail shot',
+    art: '<path d="M104 20l20 12v24l-20 12-20-12V32z"/><circle class="dg-eye" cx="104" cy="44" r="10"/><path class="dg-near" d="M-4 74l62-26c8-3 14 8 7 13l-20 12 36-8c9-1 11 11 2 14L20 98H-4z"/>',
+  },
+};
+
+function storyboard(frames: Frame[]): string {
+  if (!(frames?.length >= 2)) throw new Error('A storyboard needs at least two frames');
+  const cells = frames.map((frame, i) => {
+    const shot = SHOTS[frame.shot];
+    if (!shot) throw new Error(`Unknown shot: ${frame.shot}`);
+    if (!frame.action) throw new Error('Each storyboard frame needs an action');
+    return `<svg class="dg-frame" viewBox="0 0 160 90" aria-hidden="true">${shot.art}</svg><b>${i + 1}. ${shot.name}</b><span>${inline(frame.action)}</span>${frame.sound ? `<span class="dg-sound">Sound: ${inline(frame.sound)}</span>` : ''}`;
+  });
+  return list('ol', cells, 'dg-board');
 }
 
 function body(spec: DiagramSpec): string {
@@ -115,6 +190,10 @@ function body(spec: DiagramSpec): string {
     case 'network':
       if (spec.layers.length !== spec.labels.length) throw new Error('A network needs one label per layer');
       return network(spec.layers, spec.labels);
+    case 'arc':
+      return arc(spec.axis, spec.along ?? 'Story time', spec.beats);
+    case 'storyboard':
+      return storyboard(spec.frames);
     case 'trace':
       // A run as it happens: speech in prose, tool calls and results in monospace.
       return list(
