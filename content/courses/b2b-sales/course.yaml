@@ -251,7 +251,7 @@ resources:
     kind: Video
     note: The first part gives a founder's account of the sales funnel and of early sales to organisations.
   - title: Principles of Marketing, chapter 4, business markets and purchasing behaviour
-    url: https://openstax.org/books/principles-marketing/pages/chapter-4
+    url: https://openstax.org/books/principles-marketing/pages/4-1-the-business-to-business-b2b-market
     by: OpenStax, Rice University
     kind: Book
     note: A free, openly licensed account of buying centres, buying situations and the business buying process.
@@ -447,8 +447,8 @@ sources:
     accessed: "2026-12-30"
   - id: walmart-pg-paper
     title: Supply-chain partnership between P&G and Wal-Mart
-    by: Michael Grean and Michael J. Shaw, copy hosted on Scribd
-    url: https://www.scribd.com/document/497263990/Walmart-With-P-G
+    by: Michael Grean and Michael J. Shaw
+    url: https://econbiz.de/Record/supply-chain-partnership-between-p-g-and-wal-mart-grean-michael/10001748618
     licence: Copyright the authors
     use: consulted
     accessed: "2026-12-30"

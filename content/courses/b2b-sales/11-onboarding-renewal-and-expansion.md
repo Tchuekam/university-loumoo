@@ -225,7 +225,7 @@ Some software companies report very high figures. Snowflake, an American data co
 ## Partnership as a way of serving
 
 > [!CASE] Procter & Gamble and Walmart
-> In the late 1980s Procter & Gamble, a maker of household goods, set up a team dedicated to serving Walmart, the American retailer. Rather than waiting for orders and arguing over price, the two shared information on sales and stock and worked on replenishing shelves continuously, with joint targets. Accounts of the partnership, including one co-written by a Procter & Gamble manager, describe shared sales and stock data, a joint scorecard and a relationship run by people from several functions on each side rather than by a salesperson and a buyer alone.
+> In the late 1980s Procter & Gamble, a maker of household goods, set up a team dedicated to serving Walmart, the American retailer. Rather than waiting for orders and arguing over price, the two shared information on sales and stock and worked on replenishing shelves continuously, with joint targets. Accounts of the partnership, including one co-written by a Procter & Gamble manager, describe shared sales and stock data, joint work on replenishment and a relationship run by people from several functions on each side rather than by a salesperson and a buyer alone.
 >
 > A clinic and a small supplier are not two giants, but the pattern scales down: share the information each side needs, agree what success looks like and solve problems together rather than blaming each other.
 
