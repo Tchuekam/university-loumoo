@@ -22,7 +22,7 @@ terms:
 sources:
   - pon-checklist
   - mit-ocw
-  - loc-prologue
+  - nara-prologue
   - monticello
   - galinsky-2008
 quiz:
