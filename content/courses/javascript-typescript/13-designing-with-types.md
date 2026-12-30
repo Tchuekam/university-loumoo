@@ -30,19 +30,19 @@ sources:
 quiz:
   - q: What tells the members of a discriminated union apart?
     options:
-      - The order in which they are written.
       - A shared property with a different literal value in each.
+      - The order in which they are written.
       - Their names in the source file.
       - The number of properties they have.
-    answer: 1
+    answer: 0
     why: Testing that property narrows the union to one member.
   - q: A new status is added to a union, but one switch does not handle it. How can the checker find out?
     options:
       - It cannot; only tests can.
-      - By running the program.
       - By assigning the remaining value to a variable of type never in the default branch.
+      - By running the program.
       - By marking the union readonly.
-    answer: 2
+    answer: 1
     why: The unhandled case is not assignable to never, so the checker reports it.
   - q: "What does <T extends { amount: number }> require of the type argument?"
     options:
@@ -72,17 +72,17 @@ quiz:
     options:
       - To make them faster.
       - To store them as strings.
-      - So that passing one where the other is expected is reported, although both are numbers.
       - To hide them from the debugger.
-    answer: 2
+      - So that passing one where the other is expected is reported, although both are numbers.
+    answer: 3
     why: Structural typing would otherwise treat them as interchangeable.
   - q: Where should data be validated in a typed program?
     options:
-      - At the boundaries, where it enters from users, files or networks.
       - In every function that receives it.
+      - At the boundaries, where it enters from users, files or networks.
       - Nowhere; the types guarantee it.
       - Only in the tests.
-    answer: 0
+    answer: 1
     why: Once checked and typed at the edge, the rest of the program can rely on it.
 ---
 
@@ -439,13 +439,13 @@ Create branded values in one place, where the number is first read from storage,
 
 ## Designing signatures
 
-A function's types are its contract, so make them say what the function needs and no more. Accept `readonly` arrays, so that callers know their data will not change and can pass read-only lists. Return precise types rather than `object` or `any`. When a function has more than two or three parameters, or several of the same type, take one object instead: `transfer({ from, to, amount })` cannot silently swap the two accounts, while `transfer(a, b, 500)` can.
+A function's types are its contract, so make them say what the function needs and no more. Accept `readonly` arrays, so that callers know their data will not change and can pass read-only lists. Return precise types rather than `object` or `any`. If a function needs many parameters, or several of the same type, pass a single object instead: `transfer({ from, to, amount })` cannot silently swap the two accounts, while `transfer(a, b, 500)` can.
 
 Keep types as simple as the problem. TypeScript can express remarkably intricate relationships, but a type that takes a paragraph to explain will be worked around with `any` by the next person. Name the types that describe the domain, such as `Payment`, `Month` or `MemberId`, and reuse them; the names become the vocabulary of the program. When the checker and your intention disagree, first suspect the design, then the type, and only last reach for an assertion.
 
 ## Encoding rules in types
 
-Some rules can be stated in the type itself. A list that must never be empty, such as the order in which members receive the pot, can be written as a tuple with at least one element. Its first element is then certain to exist:
+Some rules can be stated in the type itself. A list that must never be empty, such as the rota that says who receives the pot next, can be written as a tuple with at least one element. Its first element is then certain to exist:
 
 ```typescript
 type NonEmpty<T> = readonly [T, ...T[]];

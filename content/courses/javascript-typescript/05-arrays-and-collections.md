@@ -34,58 +34,58 @@ quiz:
   - q: What does `[25000, 5000, 100000].sort()` produce?
     options:
       - "[5000, 25000, 100000]"
-      - "[100000, 25000, 5000]"
       - "[100000, 5000, 25000]"
+      - "[100000, 25000, 5000]"
       - An error, because numbers cannot be sorted
-    answer: 1
+    answer: 2
     why: Without a comparator, elements are converted to strings and compared character by character.
   - q: Which method changes the array it is called on?
     options:
       - map
       - toSorted
-      - slice
       - splice
-    answer: 3
+      - slice
+    answer: 2
     why: splice removes and inserts in place. toSpliced is its copying counterpart.
   - q: What does reduce do on an empty array with no initial value?
     options:
-      - Raises a TypeError.
       - Returns 0.
+      - Raises a TypeError.
       - Returns undefined.
       - Returns an empty array.
-    answer: 0
+    answer: 1
     why: There is no first element to start from, so always supply an initial value for sums.
   - q: When is a Map preferable to a plain object?
     options:
-      - When there are only two keys.
-      - When the data will be written as JSON directly.
       - When keys are arbitrary, such as names typed by users, or not strings.
+      - When the data will be written as JSON directly.
+      - When there are only two keys.
       - When order does not matter at all.
-    answer: 2
+    answer: 0
     why: A Map has no inherited keys, accepts any key type and reports its size.
   - q: What is a stable sort?
     options:
-      - One that never throws errors.
       - One that keeps equal elements in their original order.
+      - One that never throws errors.
       - One that runs in constant time.
       - One that works only on numbers.
-    answer: 1
+    answer: 0
     why: Stability lets you sort by one key and then another without losing the first ordering.
   - q: What does a generator function do when called?
     options:
-      - Runs completely and returns an array.
+      - Returns an iterator that runs the body piece by piece as values are asked for.
       - Returns nothing.
       - Starts a new thread.
-      - Returns an iterator that runs the body piece by piece as values are asked for.
-    answer: 3
+      - Runs completely and returns an array.
+    answer: 0
     why: Each call to next runs up to the following yield and pauses there.
   - q: Which expression gives the members who paid in March but not in April?
     options:
-      - march.difference(april)
+      - march.intersection(april)
       - march.union(april)
       - april.difference(march)
-      - march.intersection(april)
-    answer: 0
+      - march.difference(april)
+    answer: 3
     why: difference keeps the elements of the first set that are not in the second.
 ---
 

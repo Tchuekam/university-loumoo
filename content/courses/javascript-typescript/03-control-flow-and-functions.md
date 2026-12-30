@@ -39,19 +39,19 @@ quiz:
     why: This is called falling through. It is occasionally intended and often a bug.
   - q: What is the difference between for...of and for...in on an array?
     options:
-      - There is no difference.
-      - for...in is faster and preferred.
       - for...of visits the values; for...in visits property names, including any that are not indexes.
+      - for...in is faster and preferred.
+      - There is no difference.
       - for...of works only on strings.
-    answer: 2
+    answer: 0
     why: for...in walks property names, which is meant for objects, not for reading a list in order.
   - q: When is a default parameter value used?
     options:
-      - When the argument is missing or undefined.
+      - Every time the function is called.
       - When the argument is any falsy value.
       - When the argument is null.
-      - Every time the function is called.
-    answer: 0
+      - When the argument is missing or undefined.
+    answer: 3
     why: Passing null is passing a value, so the default does not apply.
   - q: What is a closure?
     options:
@@ -64,26 +64,26 @@ quiz:
   - q: A loop using var creates three functions that each return the loop variable. What do they return after the loop?
     options:
       - 0, 1 and 2
-      - 3, 3 and 3
-      - undefined three times
       - 2, 2 and 2
-    answer: 1
+      - undefined three times
+      - 3, 3 and 3
+    answer: 3
     why: var makes one variable for the whole function, so all three see its final value. let makes a new one each time round.
   - q: Which function is pure?
     options:
       - One that adds a payment to a global total.
-      - One that prints a receipt.
       - One that returns the pot for a given number of members and contribution.
+      - One that prints a receipt.
       - One that reads the current time to decide a late fee.
-    answer: 2
+    answer: 1
     why: A pure function's result depends only on its arguments and it changes nothing outside itself.
   - q: Why can a closure cause memory to grow?
     options:
-      - Every closure copies all the program's data.
       - Variables it captures cannot be freed while the function can still be reached.
+      - Every closure copies all the program's data.
       - Closures are compiled again on every call.
       - The engine never frees memory.
-    answer: 1
+    answer: 0
     why: As long as something holds the function, the variables it captured must be kept.
 ---
 

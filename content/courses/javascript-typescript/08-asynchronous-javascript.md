@@ -32,18 +32,18 @@ quiz:
   - q: What runs first after the current code finishes?
     options:
       - A setTimeout callback with a delay of zero.
-      - Waiting promise callbacks.
-      - A click handler.
       - Whichever was scheduled last.
-    answer: 1
+      - A click handler.
+      - Waiting promise callbacks.
+    answer: 3
     why: The microtask queue is emptied before the event loop takes the next task.
   - q: What does an async function return?
     options:
       - Its return value directly.
       - Nothing.
-      - A callback.
       - A promise for its return value.
-    answer: 3
+      - A callback.
+    answer: 2
     why: Even a plain number is wrapped in a promise, and a thrown error becomes a rejection.
   - q: Two independent requests take a second each. How long do they take if awaited one after the other, and together with Promise.all?
     options:
@@ -57,9 +57,9 @@ quiz:
     options:
       - Promise.all
       - Promise.race
-      - Promise.allSettled
       - Promise.any
-    answer: 2
+      - Promise.allSettled
+    answer: 3
     why: It never rejects early, so it suits tasks whose failures should not cancel the others.
   - q: Why does names.forEach with an async callback not wait for the work to finish?
     options:
@@ -71,19 +71,19 @@ quiz:
     why: Use for...of with await to go one at a time, or Promise.all with map to go together.
   - q: What does Node do by default, since version 15, with a rejected promise that nothing handles?
     options:
-      - Ignores it silently.
-      - Retries the operation.
       - Treats it as an uncaught error and ends the process.
+      - Retries the operation.
+      - Ignores it silently.
       - Converts it into a warning only.
-    answer: 2
+    answer: 0
     why: The default changed from a warning to throwing, so failures cannot pass unnoticed.
   - q: Two deposits each read the balance, wait, then write the old value plus their amount. What can happen?
     options:
       - The balance is always correct.
       - The program deadlocks.
-      - Both deposits are rejected.
       - One deposit overwrites the other and is lost.
-    answer: 3
+      - Both deposits are rejected.
+    answer: 2
     why: Each works from the same stale value, so the later write discards the earlier one.
 ---
 

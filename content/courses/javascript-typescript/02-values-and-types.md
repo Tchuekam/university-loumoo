@@ -40,51 +40,51 @@ quiz:
     why: It is a mistake from the first implementation that cannot be fixed without breaking existing pages.
   - q: Why is `0.1 + 0.2 === 0.3` false?
     options:
-      - Numbers are stored in binary, and none of the three decimals is held exactly.
       - The === operator does not work with decimals.
+      - Numbers are stored in binary, and none of the three decimals is held exactly.
       - JavaScript rounds every result to one decimal place.
       - The addition is done on strings.
-    answer: 0
+    answer: 1
     why: The sum of the two approximations differs from the approximation of 0.3 in the last binary digit.
   - q: A server sends an identifier of 9007199254740993 as a JSON number. What is the safest fix?
     options:
       - Round it with Math.round.
       - Multiply it by 1.0.
-      - Store it in a var instead of a const.
       - Have the server send it as a string.
-    answer: 3
+      - Store it in a var instead of a const.
+    answer: 2
     why: The number is beyond the safe range, so it is already inexact once parsed. A string keeps every digit.
   - q: Which of these values is truthy?
     options:
       - '""'
-      - '"0"'
       - "0"
+      - '"0"'
       - "NaN"
-    answer: 1
+    answer: 2
     why: Any non-empty string is truthy, including the string containing the character zero.
   - q: What does `'25000' + 500` produce?
     options:
-      - "25500"
-      - '"25500"'
       - '"25000500"'
+      - '"25500"'
+      - "25500"
       - A TypeError
-    answer: 2
+    answer: 0
     why: When either side of + is a string, the other is converted to a string and the two are joined.
   - q: A late fee is set to 0. Which expression keeps it rather than replacing it with 500?
     options:
-      - "fee ?? 500"
-      - "fee || 500"
       - "fee && 500"
+      - "fee || 500"
+      - "fee ?? 500"
       - "!fee || 500"
-    answer: 0
+    answer: 2
     why: The ?? operator falls back only for null and undefined, while || also replaces 0 and the empty string.
   - q: What does `NaN === NaN` evaluate to?
     options:
       - "true"
       - "undefined"
-      - An error
       - "false"
-    answer: 3
+      - An error
+    answer: 2
     why: NaN is defined as unequal to everything, including itself. Use Number.isNaN to test for it.
 ---
 
@@ -180,7 +180,7 @@ console.log((1.005).toFixed(2));
 1.00
 ```
 
-`Math.round` moves a half upwards, towards positive infinity, so -2.5 becomes -2. `Math.floor` always goes down and `Math.trunc` simply discards the fraction. The method `toFixed` is for display: it returns a string, not a number, and it rounds the value actually stored. The last line shows 1.005 rounding to 1.00, because the nearest double to 1.005 is very slightly below it. Where exact decimal rounding matters, as with interest or tax in a currency that has cents, work in whole numbers of the smallest unit or use a decimal arithmetic library.
+`Math.round` moves a half upwards, towards positive infinity, so -2.5 becomes -2. `Math.floor` always goes down and `Math.trunc` simply discards the fraction. The method `toFixed` is for display: it returns a string, not a number, and it rounds the value actually stored. The last line shows 1.005 rounding to 1.00, because the nearest double to 1.005 is very slightly below it. Where exact decimal rounding matters, as with interest or tax in a currency that has cents, keep integer amounts of the smallest unit or use a decimal arithmetic library.
 
 ## Large integers and BigInt
 

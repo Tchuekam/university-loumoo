@@ -34,58 +34,58 @@ quiz:
   - q: Which method should be used to read data without changing anything?
     options:
       - POST
-      - DELETE
-      - PATCH
       - GET
-    answer: 3
+      - PATCH
+      - DELETE
+    answer: 1
     why: GET requests are meant to be safe, so they can be repeated, cached and bookmarked.
   - q: A server replies 404. What does fetch do by default?
     options:
-      - Resolves with a response whose ok property is false.
+      - Returns null.
       - Rejects the promise.
       - Retries the request.
-      - Returns null.
-    answer: 0
+      - Resolves with a response whose ok property is false.
+    answer: 3
     why: fetch only rejects when no response arrives at all.
   - q: What does the status 422 usually mean?
     options:
       - The request succeeded and something was created.
-      - The server understood the request but the data in it was unacceptable.
       - The user is not signed in.
+      - The server understood the request but the data in it was unacceptable.
       - The server is down.
-    answer: 1
+    answer: 2
     why: 401 covers missing sign-in and 5xx codes cover server failures.
   - q: Why send an idempotency key with a payment?
     options:
       - To make the request faster.
-      - To encrypt the amount.
       - So that a retried request is recognised and not recorded twice.
+      - To encrypt the amount.
       - To bypass CORS.
-    answer: 2
+    answer: 1
     why: The server stores the key and returns the first result for any repeat.
   - q: What does the same-origin policy stop?
     options:
       - Pages from loading images from other sites.
-      - Users from visiting two sites.
-      - Servers from receiving requests from other sites.
       - A page's scripts from reading responses from another origin unless that origin allows it.
-    answer: 3
+      - Servers from receiving requests from other sites.
+      - Users from visiting two sites.
+    answer: 1
     why: CORS headers are how the other origin grants permission.
   - q: What kind of value can localStorage hold?
     options:
-      - Strings only.
+      - Files of any size.
       - Any object, including functions.
       - Numbers only.
-      - Files of any size.
-    answer: 0
+      - Strings only.
+    answer: 3
     why: Convert other values with JSON and remember that storage is limited.
   - q: In the British Airways attack described here, how were card details stolen?
     options:
       - By breaking the encryption of the payment provider.
-      - By adding a few lines to a script the website already loaded, which copied what customers typed.
-      - By guessing customers' passwords.
       - By intercepting the airline's post.
-    answer: 1
+      - By guessing customers' passwords.
+      - By adding a few lines to a script the website already loaded, which copied what customers typed.
+    answer: 3
     why: The altered script ran on the real site, so nothing looked wrong to customers.
 ---
 

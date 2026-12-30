@@ -79,6 +79,7 @@ The test measures size and shape. Whether a chapter teaches well is for a reader
    ```bash
    npm run content:check -- <id>
    python3 -I tools/content/run-examples.py <id>   # courses with Python examples
+   node tools/content/run-examples.mjs <id>        # courses with JavaScript or TypeScript examples
    node tools/content/balance-answers.ts <id>      # before publishing only
    ```
    Run the last one after the final edit to the questions, because editing a question changes the outcome.

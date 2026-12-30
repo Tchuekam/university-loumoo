@@ -33,11 +33,11 @@ sources:
 quiz:
   - q: What is the relationship between JavaScript and ECMAScript?
     options:
-      - ECMAScript is a newer language that replaced JavaScript.
       - ECMAScript is the standard that defines the language people call JavaScript.
+      - ECMAScript is a newer language that replaced JavaScript.
       - ECMAScript is the engine inside the Chrome browser.
       - ECMAScript is a library for building web pages.
-    answer: 1
+    answer: 0
     why: The language is specified in ECMA-262. JavaScript is the common name for implementations of it.
   - q: A script calls a function to read a file from disk. Where does that ability come from?
     options:
@@ -51,41 +51,41 @@ quiz:
     options:
       - The committee preferred shorter names.
       - The name was trademarked.
-      - Shipping it broke websites that relied on an older library's own method of that name.
       - It did not work in Node.js.
-    answer: 2
+      - Shipping it broke websites that relied on an older library's own method of that name.
+    answer: 3
     why: A widely used library had added its own flatten, and a new built-in of that name broke pages that depended on it.
   - q: What does `const` guarantee?
     options:
-      - The value can never change in any way.
+      - The name cannot be assigned a different value.
       - The variable is visible everywhere in the program.
       - The value is stored permanently on disk.
-      - The name cannot be assigned a different value.
-    answer: 3
+      - The value can never change in any way.
+    answer: 0
     why: The binding is fixed. An object held by a const can still have its properties changed.
   - q: What happens when a let variable is read on the line before its declaration in the same block?
     options:
-      - It reads as undefined.
       - An error is raised because the name is in its temporal dead zone.
+      - It reads as undefined.
       - The declaration is skipped.
       - The value zero is used.
-    answer: 1
+    answer: 0
     why: let and const names exist from the start of the block but cannot be used until the declaration has run.
   - q: A function writes return on one line and an object on the next. What does it return?
     options:
       - The object.
       - A syntax error stops the program.
-      - undefined, because a semicolon is inserted after return.
       - null.
-    answer: 2
+      - undefined, because a semicolon is inserted after return.
+    answer: 3
     why: A line break directly after return ends the statement, so the object below is never returned.
   - q: A file has a missing closing bracket near its end. What happens when you run it?
     options:
       - The lines before the mistake run, then the program stops.
       - The engine adds the bracket and continues.
-      - Only the line with the mistake is skipped.
       - Nothing in the file runs, because it cannot be parsed.
-    answer: 3
+      - Only the line with the mistake is skipped.
+    answer: 2
     why: The whole file is parsed before any of it runs, so a syntax error anywhere prevents all of it from running.
 ---
 

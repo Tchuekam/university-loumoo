@@ -44,18 +44,18 @@ quiz:
   - q: Two strings look identical but compare as unequal. What is a likely cause?
     options:
       - One was typed with a different font.
-      - JavaScript compares strings at random.
       - One uses a single accented character and the other a letter followed by a combining accent.
+      - JavaScript compares strings at random.
       - The strings are stored in different variables.
-    answer: 2
+    answer: 1
     why: Unicode allows both forms. Normalising both strings makes them comparable.
   - q: Why can `/^(a+)+$/` freeze a program on a long string of a's ending in "!"?
     options:
-      - The engine tries a very large number of ways to split the a's before failing.
       - The exclamation mark is illegal in regular expressions.
+      - The engine tries a very large number of ways to split the a's before failing.
       - The pattern allocates one gigabyte of memory at once.
       - Anchors force the engine to restart the program.
-    answer: 0
+    answer: 1
     why: Nested repetition gives exponentially many ways to match, and a backtracking engine tries them all.
   - q: What does `new Date(2026, 0, 15).getMonth()` return?
     options:
@@ -67,27 +67,27 @@ quiz:
     why: Months in the Date object are numbered from 0, so January is 0.
   - q: In a time zone one hour ahead of UTC, what instant is new Date('2026-03-01')?
     options:
-      - Midnight local time on 1 March.
       - Midnight UTC on 1 March, which is 01.00 local time.
+      - Midnight local time on 1 March.
       - Noon local time on 1 March.
       - An invalid date.
-    answer: 1
+    answer: 0
     why: A date-only string is read as UTC, while a date and time without an offset is read as local time.
   - q: What happens to a Date object when it is turned into JSON and parsed back?
     options:
-      - It remains a Date.
-      - It is removed.
       - It becomes a string.
+      - It is removed.
+      - It remains a Date.
       - It becomes a number of seconds.
-    answer: 2
+    answer: 0
     why: JSON has no date type. You must convert the string back yourself.
   - q: Which tool correctly formats 300000 CFA francs for a French-speaking reader in Cameroon?
     options:
       - "amount.toFixed(2) + ' F'"
-      - "String(amount).padStart(6, ' ')"
-      - "A regular expression that inserts commas"
       - "Intl.NumberFormat with the locale fr-CM and currency XAF"
-    answer: 3
+      - "A regular expression that inserts commas"
+      - "String(amount).padStart(6, ' ')"
+    answer: 1
     why: The Intl objects apply the conventions of a locale, including separators and the currency's usual form.
 ---
 

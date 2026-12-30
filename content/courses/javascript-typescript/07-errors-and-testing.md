@@ -40,25 +40,25 @@ quiz:
     options:
       - Only when an error is thrown.
       - Only when no error is thrown.
-      - However the try block ends, including by return or by an error.
       - Only if there is no catch block.
-    answer: 2
+      - However the try block ends, including by return or by an error.
+    answer: 3
     why: It is the place for tidying up that must happen in every case.
   - q: Why throw an Error object rather than a string?
     options:
-      - Strings cannot be thrown.
       - An Error carries a name, a message and a stack trace.
+      - Strings cannot be thrown.
       - Errors run faster.
       - Strings are converted to numbers.
-    answer: 1
+    answer: 0
     why: The stack trace and type make the fault far easier to locate and to handle selectively.
   - q: What is the purpose of the cause option?
     options:
       - To stop the error from being caught.
-      - To retry the operation.
-      - To choose the error's name.
       - To keep the underlying error when raising a more meaningful one.
-    answer: 3
+      - To choose the error's name.
+      - To retry the operation.
+    answer: 1
     why: Readers of the log see both what the program was doing and what actually failed.
   - q: Why is an empty catch block usually a mistake?
     options:
@@ -71,18 +71,18 @@ quiz:
   - q: What is the best first step in debugging?
     options:
       - Rewrite the function.
-      - Add error handling around it.
       - Find a reliable way to make the fault happen.
+      - Add error handling around it.
       - Delete the last change without reading it.
-    answer: 2
+    answer: 1
     why: Without a way to reproduce the fault you cannot tell whether any change has fixed it.
   - q: What caused the 2012 leap-day outage of Windows Azure described in this chapter?
     options:
-      - A certificate end date was computed by adding one to the year, giving a day that does not exist.
+      - A power cut in one region.
       - The servers' clocks ran out of numbers.
       - A regular expression backtracked.
-      - A power cut in one region.
-    answer: 0
+      - A certificate end date was computed by adding one to the year, giving a day that does not exist.
+    answer: 3
     why: 29 February 2013 is not a date, so creating the certificate failed.
 ---
 
@@ -90,11 +90,11 @@ Every program meets conditions it did not expect: a missing value, a file that i
 
 ## Errors in JavaScript
 
-When the engine cannot carry on, it creates an **error** object and **throws** it. The object has a `name`, a `message` and a **stack trace**, the chain of function calls that led there. Unless something catches it, the program stops and prints it. The built-in types tell you what kind of problem occurred:
+When the engine cannot carry on, it creates an **error** object and **throws** it. The object has a `name`, a `message` and a **stack trace**, which lists the calls that were in progress. Unless something catches it, the program stops and prints it. The built-in types tell you what kind of problem occurred:
 
 | Error | Raised when | Typical cause |
 |---|---|---|
-| `TypeError` | A value is used in a way its type does not allow | Reading a property of `undefined` |
+| `TypeError` | An operation that the value's type does not support | Reading a property of `undefined` |
 | `ReferenceError` | A name does not exist | A misspelt variable |
 | `RangeError` | A value is outside the allowed range | Endless recursion |
 | `SyntaxError` | Text cannot be parsed | Invalid code or JSON |
@@ -443,7 +443,7 @@ Save it as `ledger.test.js` and run `node --test`, which finds files with names 
 
 ## What to test
 
-Test behaviour that matters, through the same interface the rest of the program uses, not the private details, so that you can change the inside freely. Choose inputs where mistakes hide: zero, one and many; the empty list; negative and very large numbers; text with accents and spaces; the last day of a month, the end of February and the turn of the year. A table of cases keeps them readable:
+Test behaviour that matters, through the same interface the rest of the program uses, not the private details, so that you can change the inside freely. Choose inputs where mistakes hide: zero, one and many; the empty list; negative and very large numbers; text with accents and spaces; the last day of a month, a leap day and the new year. A table of cases keeps them readable:
 
 ```javascript
 import assert from 'node:assert/strict';

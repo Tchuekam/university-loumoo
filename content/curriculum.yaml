@@ -24,7 +24,7 @@ computing:
 software:
   - { id: programming-fundamentals, title: Programming Fundamentals, level: 1, status: published }
   - { id: professional-python, title: Professional Python, level: 2, status: planned }
-  - { id: javascript-typescript, title: JavaScript and TypeScript, level: 1, status: planned }
+  - { id: javascript-typescript, title: JavaScript and TypeScript, level: 1, status: published }
   - { id: full-stack-web, title: Full-Stack Web Development, level: 2, status: planned }
   - { id: mobile-development, title: Mobile Application Development, level: 2, status: planned }
   - { id: apis-backend, title: APIs and Backend Engineering, level: 2, status: planned }

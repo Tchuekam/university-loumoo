@@ -35,27 +35,27 @@ sources:
 quiz:
   - q: How many times is a module's code run when three other modules import it?
     options:
-      - Once.
-      - Three times.
       - Once per imported name.
+      - Three times.
+      - Once.
       - Never, until a function is called.
-    answer: 0
+    answer: 2
     why: A module is evaluated on first import and the same instance is shared afterwards.
   - q: What can an importing module do with an imported binding declared with let?
     options:
       - Reassign it.
-      - Read it and see later changes made by the exporting module, but not reassign it.
-      - Copy it once; later changes are not seen.
       - Delete it.
-    answer: 1
+      - Copy it once; later changes are not seen.
+      - Read it and see later changes made by the exporting module, but not reassign it.
+    answer: 3
     why: Imports are live, read-only views of the exporter's variables.
   - q: What versions does the range ^2.3.1 accept?
     options:
       - Only 2.3.1.
-      - Any version from 2.3.1 upwards, including 3.0.0.
-      - 2.3.1 and later patch releases of 2.3 only.
       - 2.3.1 and later versions below 3.0.0.
-    answer: 3
+      - 2.3.1 and later patch releases of 2.3 only.
+      - Any version from 2.3.1 upwards, including 3.0.0.
+    answer: 1
     why: The caret allows changes that do not alter the left-most non-zero number.
   - q: Why use npm ci on a build server?
     options:
@@ -69,25 +69,25 @@ quiz:
     options:
       - That small packages cannot be published.
       - That npm was not reachable from Europe.
-      - That a tiny dependency deep in the tree can break thousands of builds.
       - That lockfiles are unnecessary.
-    answer: 2
+      - That a tiny dependency deep in the tree can break thousands of builds.
+    answer: 3
     why: Projects depended on it indirectly without knowing they did.
   - q: How did attackers take over popular packages in September 2025?
     options:
       - By guessing the registry's administrator password.
-      - By exploiting a bug in Node.
-      - By changing developers' lockfiles directly.
       - By sending a maintainer a convincing email that led to a fake sign-in page.
-    answer: 3
+      - By changing developers' lockfiles directly.
+      - By exploiting a bug in Node.
+    answer: 1
     why: With the maintainer's account, they could publish malicious versions under trusted names.
   - q: What does a linter do?
     options:
-      - Finds likely mistakes and style problems by analysing the code without running it.
+      - Runs the tests faster.
       - Combines files for the browser.
       - Encrypts the source code.
-      - Runs the tests faster.
-    answer: 0
+      - Finds likely mistakes and style problems by analysing the code without running it.
+    answer: 3
     why: It catches problems such as unused variables or unhandled promises early.
 ---
 

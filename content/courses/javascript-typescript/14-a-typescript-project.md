@@ -30,19 +30,19 @@ sources:
 quiz:
   - q: What does Node do with the types in a .ts file?
     options:
-      - It checks them and refuses to run code with errors.
-      - It converts them into run-time checks.
       - It removes them without checking them.
+      - It converts them into run-time checks.
+      - It checks them and refuses to run code with errors.
       - It requires a separate compiler to remove them first.
-    answer: 2
+    answer: 0
     why: Run the checker separately, for example with tsc --noEmit.
   - q: Which of these cannot be used when Node strips types?
     options:
       - An interface.
-      - An enum.
       - A type annotation on a parameter.
+      - An enum.
       - A generic function.
-    answer: 1
+    answer: 2
     why: An enum creates code at run time, so it cannot simply be erased.
   - q: How should a module that only needs a type import it?
     options:
@@ -54,35 +54,35 @@ quiz:
     why: The import is then removed with the types, and nothing is loaded at run time.
   - q: A bundler builds a TypeScript project successfully. What does that show about type errors?
     options:
-      - There are none.
+      - Nothing, because many bundlers remove types without checking them.
       - Only the tests can contain errors.
       - The bundler has fixed them.
-      - Nothing, because many bundlers remove types without checking them.
-    answer: 3
+      - There are none.
+    answer: 0
     why: Run a type check as a separate step.
   - q: Why run checks in continuous integration as well as on your own computer?
     options:
-      - The server is faster.
       - It runs them on every change, from a clean copy, for everyone, without relying on memory.
+      - The server is faster.
       - Local checks are not permitted.
       - It replaces the need for tests.
-    answer: 1
+    answer: 0
     why: A clean environment also catches files that were never committed or dependencies not recorded.
   - q: What do allowJs and checkJs make possible during a migration?
     options:
-      - Running JavaScript without Node.
-      - Converting all files to TypeScript automatically.
       - Checking existing JavaScript files, using JSDoc comments for types, alongside TypeScript ones.
+      - Converting all files to TypeScript automatically.
+      - Running JavaScript without Node.
       - Turning off strict checking everywhere.
-    answer: 2
+    answer: 0
     why: The project can gain checking file by file without a single large rewrite.
   - q: What did the TypeScript team do to make type checking much faster in version 7?
     options:
-      - Rewrote the compiler in Go as native code.
-      - Removed most checks.
       - Required more powerful computers.
+      - Removed most checks.
+      - Rewrote the compiler in Go as native code.
       - Cached results in the browser.
-    answer: 0
+    answer: 2
     why: The checks are intended to match version 6, run by a native, parallel program.
 ---
 
@@ -131,16 +131,17 @@ The options below suit a project whose TypeScript files are run directly by Node
 }
 ```
 
-| Option | Effect |
-|---|---|
-| `strict` | The thorough checks of chapter 12, on by default since TypeScript 6 |
-| `target`, `module` | Assume a current runtime and Node's module rules |
-| `types` | Load only the listed global type packages; by default none since version 6 |
-| `noEmit` | Check only; Node runs the source |
-| `erasableSyntaxOnly` | Reject features Node cannot strip |
-| `verbatimModuleSyntax` | Require `import type` for type-only imports |
-| `rewriteRelativeImportExtensions` | Allow `.ts` in import paths, rewriting them if code is emitted |
-| `noUncheckedIndexedAccess` | Treat elements found by index or key as possibly missing |
+| Option | Value | Effect |
+|---|---|---|
+| `strict` | `true` | The thorough checks of chapter 12, on by default since TypeScript 6 |
+| `target` | `"esnext"` | Assume a current runtime |
+| `module` | `"nodenext"` | Follow Node's module rules |
+| `types` | `["node"]` | Load only the listed global type packages; since version 6 none load by default |
+| `noEmit` | `true` | Check only, because Node runs the source |
+| `erasableSyntaxOnly` | `true` | Reject features Node cannot strip |
+| `verbatimModuleSyntax` | `true` | Require `import type` for type-only imports |
+| `rewriteRelativeImportExtensions` | `true` | Allow `.ts` in import paths, rewriting them if code is emitted |
+| `noUncheckedIndexedAccess` | `true` | Treat elements found by index or key as possibly missing |
 
 TypeScript 6, released in March 2026, changed several defaults, including turning strict checking on and loading no global types unless listed, and deprecated a number of old options that version 7 removed. Projects created earlier often need their configuration updated when they upgrade, so read the release notes rather than silencing errors.
 
@@ -269,7 +270,7 @@ A linter adds checks that the compiler does not make. With TypeScript-aware rule
 
 ## Reviewing changes
 
-Automated checks cannot judge whether a change is right, only whether it breaks what they know about. A short review by another person covers the rest: does the change do what was asked, are the new cases tested, do the names say what they mean, is anything checked too late or not at all? In a typed codebase, a good question for every change is where its new data comes from and whether it is validated there. Keep changes small enough to read in one sitting; large ones are approved without being read.
+Automated checks cannot judge whether a change is right, only whether it breaks what they know about. A short, focused review by another person covers much of the rest: does the change do what was asked, are the new cases tested, do the names say what they mean, is anything checked too late or not at all? In a typed codebase, a good question for every change is where its new data comes from and whether it is validated there. Keep changes small enough to read in one sitting; large ones are approved without being read.
 
 Not every script needs all of this. A one-off calculation of twenty lines can stay in a single JavaScript file. The tools earn their cost as soon as code will be read, changed or depended on by someone else, including yourself in six months.
 
@@ -397,13 +398,13 @@ console.log(lateFee(9));
 The checker reads these comments, and editors use them for completion. Then convert files to `.ts` one at a time, starting with the core of the domain, which others depend on, and leaving screens for later. Where a type is not yet known, use `unknown` and narrow it rather than `any`, or mark the line with `// @ts-expect-error` and a reason, so that it is reported once the problem is fixed. Turn on stricter options one at a time, fixing what each reports. Keep the program working and tested at every step, and merge in small pieces so that reviewers can follow.
 
 > [!CASE] The checker rewrites itself
-> The TypeScript compiler was long written in TypeScript itself and ran as JavaScript. On large codebases, checking could take minutes, and editors felt slow. The team ported it to Go, producing a native program that checks in parallel, and released it as TypeScript 7 in July 2026, with the same checking behaviour as version 6 intended. In its own measurements, a full check of the large Visual Studio Code codebase fell from about 126 seconds to about 11.
+> The TypeScript compiler was long written in TypeScript itself and ran as JavaScript. On large codebases, checking could take minutes, and editors felt slow. The team ported it to Go, producing a native program that checks in parallel, and released it as TypeScript 7 in July 2026, with type checking designed to match version 6. In its own measurements, a full check of the large Visual Studio Code codebase fell from about 126 seconds to about 11.
 >
 > The team did not redesign the language at the same time: the goal was the same answers, faster. That discipline, changing one thing while holding behaviour constant and testing it thoroughly, is what makes a large migration manageable, whether of a compiler or of a small application.
 
 ## A checklist for a new project
 
-Before the first feature, confirm that the checker is strict and covers both source and tests, that `check` runs types and tests with one command, that continuous integration runs it on every change, that the lockfile is committed, that secrets are kept out of the repository and that the README says how to start. Each takes minutes at the start and hours to add once a project has grown around their absence.
+Before writing the first feature, confirm that the checker is strict and covers both source and tests, that `check` runs types and tests with one command, that continuous integration runs it on every change, that the lockfile is committed, that secrets are kept out of the repository and that the README says how to start. Each takes a few minutes at the start and many hours to add once a project has grown around their absence.
 
 ## Exercises
 

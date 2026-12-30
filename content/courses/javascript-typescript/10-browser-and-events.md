@@ -32,58 +32,58 @@ quiz:
   - q: Which property inserts a string as plain text, so that tags in it are not interpreted?
     options:
       - innerHTML
-      - textContent
-      - outerHTML
       - insertAdjacentHTML
-    answer: 1
+      - outerHTML
+      - textContent
+    answer: 3
     why: textContent creates a text node, whatever characters the string contains.
   - q: What does querySelector return when nothing matches?
     options:
-      - "null"
-      - An empty array
       - An error
+      - An empty array
+      - "null"
       - An empty element
-    answer: 0
+    answer: 2
     why: Check for null before using the result, or use optional chaining.
   - q: A click happens on a button inside a list. In what order do listeners on the button, the list and the body run, without capture?
     options:
       - Body, list, button.
       - List, button, body.
-      - Only the button's listener runs.
       - Button, list, body.
-    answer: 3
+      - Only the button's listener runs.
+    answer: 2
     why: The event is dispatched at the target and then bubbles up through its ancestors.
   - q: What does event.preventDefault() do in a submit handler?
     options:
       - Stops the event from bubbling.
       - Removes the form.
-      - Stops the browser from sending the form and reloading the page.
       - Disables validation.
-    answer: 2
+      - Stops the browser from sending the form and reloading the page.
+    answer: 3
     why: The script can then handle the data itself. stopPropagation is what stops bubbling.
   - q: Why is delegation useful for a list whose items are added later?
     options:
-      - Events on new items reach the listener on the list without attaching anything to them.
-      - It makes clicks faster to perform.
       - It prevents the items from being removed.
+      - It makes clicks faster to perform.
+      - Events on new items reach the listener on the list without attaching anything to them.
       - It works without JavaScript.
-    answer: 0
+    answer: 2
     why: Events bubble from the new items to the existing ancestor.
   - q: What made the Samy worm spread?
     options:
       - A virus sent as an email attachment.
-      - A script planted in a profile ran in every visitor's browser and copied itself to theirs.
-      - A guessed password for the site's servers.
       - A fault in a home router.
-    answer: 1
+      - A guessed password for the site's servers.
+      - A script planted in a profile ran in every visitor's browser and copied itself to theirs.
+    answer: 3
     why: Visitors' own signed-in browsers performed the actions.
   - q: Why use a button element rather than a clickable div?
     options:
-      - It is shorter to type.
-      - It is the only element that can be styled.
       - It can be reached and pressed with the keyboard and is announced as a button.
+      - It is the only element that can be styled.
+      - It is shorter to type.
       - A div cannot receive clicks.
-    answer: 2
+    answer: 0
     why: Native elements bring keyboard behaviour and meaning that would otherwise have to be rebuilt.
 ---
 

@@ -34,10 +34,10 @@ quiz:
   - q: After `const b = a;` where a is an object, what is true?
     options:
       - b is an independent copy of a.
-      - b and a refer to the same object.
-      - b is frozen.
       - b contains only the property names.
-    answer: 1
+      - b is frozen.
+      - b and a refer to the same object.
+    answer: 3
     why: Assignment copies the reference. A change made through either name is visible through both.
   - q: An object is copied with spread syntax. What happens to an array inside it?
     options:
@@ -50,26 +50,26 @@ quiz:
   - q: A method is stored in a variable and then called on its own, in a module. What is this inside it?
     options:
       - The object it came from.
-      - The global object.
-      - The function itself.
       - undefined.
-    answer: 3
+      - The function itself.
+      - The global object.
+    answer: 1
     why: this is decided by how a function is called. A plain call has no object, and in strict mode this is undefined.
   - q: Where does JavaScript look for a property that an object does not have itself?
     options:
-      - In the object's prototype, then that object's prototype, until null.
+      - Nowhere; the result is an error.
       - In every variable in the program.
       - In the class file on disk.
-      - Nowhere; the result is an error.
-    answer: 0
+      - In the object's prototype, then that object's prototype, until null.
+    answer: 3
     why: This chain of delegation is how methods are shared, including those of classes.
   - q: What is a private field?
     options:
-      - A property hidden from the debugger.
       - A property that only code inside the class can access.
+      - A property hidden from the debugger.
       - A property that cannot be changed.
       - A property stored on the server.
-    answer: 1
+    answer: 0
     why: Its name begins with # and using it outside the class is a syntax error.
   - q: What makes a recursive merge of untrusted JSON dangerous?
     options:
@@ -83,9 +83,9 @@ quiz:
     options:
       - The whole structure, however deeply nested.
       - Only functions.
-      - Nothing in strict mode.
       - Only the object's own top-level properties.
-    answer: 3
+      - Nothing in strict mode.
+    answer: 2
     why: Nested objects remain changeable unless they are frozen too.
 ---
 

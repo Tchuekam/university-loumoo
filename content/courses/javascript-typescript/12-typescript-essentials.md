@@ -33,58 +33,58 @@ quiz:
   - q: What happens to type annotations when TypeScript code runs?
     options:
       - They are checked again at run time.
-      - They are turned into comments that slow the program.
       - They are removed, leaving plain JavaScript.
+      - They are turned into comments that slow the program.
       - They are stored in a database.
-    answer: 2
+    answer: 1
     why: Types exist only for checking; they have no effect on the running program.
   - q: In `let total = 0;`, what type does total have?
     options:
-      - number, by inference
       - any
+      - number, by inference
       - unknown
       - 0 only
-    answer: 0
+    answer: 1
     why: The initial value tells the checker the type, so no annotation is needed.
   - q: Which type allows only the words paid, late and excused?
     options:
       - string
-      - "'paid' | 'late' | 'excused'"
       - "string[]"
+      - "'paid' | 'late' | 'excused'"
       - any
-    answer: 1
+    answer: 2
     why: A union of literal types rejects any other string, including misspellings.
   - q: A value of type number | undefined must be added to 500. What does strict checking require?
     options:
       - Nothing; undefined counts as zero.
       - Converting it to a string first.
-      - Declaring it as any.
       - Handling the undefined case first, for example with ??.
-    answer: 3
+      - Declaring it as any.
+    answer: 2
     why: Adding to undefined would give NaN, so the checker insists the case is dealt with.
   - q: How do unknown and any differ?
     options:
       - unknown accepts fewer values.
-      - unknown must be narrowed before use; any switches checking off.
       - any must be narrowed before use.
+      - unknown must be narrowed before use; any switches checking off.
       - There is no difference.
-    answer: 1
+    answer: 2
     why: unknown is the safe type for data whose shape has not been verified.
   - q: Which of these can TypeScript not guarantee?
     options:
       - That a function is called with the right number of arguments.
       - That a misspelt property name is noticed.
-      - That data received from a server actually has the declared shape.
       - That a possibly missing value is handled.
-    answer: 2
+      - That data received from a server actually has the declared shape.
+    answer: 3
     why: Types describe the program's assumptions; data from outside must be checked while it runs.
   - q: What did the study by Gao, Bird and Barr estimate?
     options:
-      - That static types could have caught about 15 per cent of the public bugs they studied.
-      - That types remove all bugs.
       - That typed code is 15 times faster.
+      - That types remove all bugs.
+      - That static types could have caught about 15 per cent of the public bugs they studied.
       - That 15 per cent of developers use types.
-    answer: 0
+    answer: 2
     why: A substantial share of bugs, though far from all, are of kinds a type checker finds.
 ---
 
