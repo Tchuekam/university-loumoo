@@ -91,6 +91,34 @@ resources:
     note: A detailed case study of orchestration, delegation, evaluation and production problems.
 
 sources:
+  - id: rag
+    title: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks
+    by: "P. Lewis and colleagues, NeurIPS 2020"
+    url: https://arxiv.org/abs/2005.11401
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: bm25
+    title: "The Probabilistic Relevance Framework: BM25 and Beyond"
+    by: "S. Robertson and H. Zaragoza, Foundations and Trends in Information Retrieval 3(4), 2009"
+    url: https://doi.org/10.1561/1500000019
+    licence: "see publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rrf
+    title: Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods
+    by: "G. Cormack, C. Clarke and S. Büttcher, SIGIR 2009"
+    url: https://doi.org/10.1145/1571941.1572114
+    licence: "see publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: generative-agents
+    title: "Generative Agents: Interactive Simulacra of Human Behavior"
+    by: "J. S. Park and colleagues, UIST 2023"
+    url: https://arxiv.org/abs/2304.03442
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
   - id: mcp-python-sdk
     title: Model Context Protocol Python SDK, version 2
     by: Model Context Protocol project
