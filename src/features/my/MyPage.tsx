@@ -3,6 +3,7 @@ import { useMemo, useState, type CSSProperties } from 'react';
 import { Link } from 'react-router';
 import { openSheet } from '../../app/sheets';
 import { Button, ButtonLink, IconButton } from '../../components/Button';
+import { ItemImage } from '../../components/Art';
 import { Photo } from '../../components/Photo';
 import { showToast } from '../../components/toast';
 import { ProgressBar, Row, RowList, SectionHeader, TextLink } from '../../components/ui';
@@ -21,7 +22,7 @@ import { buildNotifications } from '../../data/notifications';
 import { courseProgress, nextSession, sessionsOn, type Session } from '../../data/selectors';
 import { actions, useStore } from '../../data/store';
 import { announcements, assignments, classSlots, demoStudent } from '../../data/student';
-import type { Course, EventItem } from '../../data/types';
+import type { Course, EventItem, StudioCourse } from '../../data/types';
 import { useDocumentTitle, useMediaQuery, useNow } from '../../lib/hooks';
 import styles from './MyPage.module.css';
 import { AssignmentRow, AssignmentSheet, SessionList } from './shared';
@@ -237,7 +238,7 @@ function whenLabel(session: Session, now: Date): string {
 }
 
 function NextUp({ session, now }: { session: Session | undefined; now: Date }) {
-  const course = session && getCourse(session.slot.courseId);
+  const course = session && (getCourse(session.slot.courseId) as StudioCourse | undefined);
   if (!session || !course) return null;
   const { slot } = session;
   return (
@@ -264,11 +265,13 @@ function CourseCard({ course }: { course: Course }) {
   const progress = courseProgress(course, completed);
   return (
     <Link to={`/my/courses/${course.id}`} viewTransition className={styles.course}>
-      <Photo id={course.image} ratio={4 / 3} sizes="(min-width: 64rem) 16rem, 46vw" alt="" className={styles.coursePhoto} />
+      <ItemImage item={course} ratio={4 / 3} sizes="(min-width: 64rem) 16rem, 46vw" className={styles.coursePhoto} />
       <span className={styles.courseTitle}>{course.title}</span>
       <ProgressBar value={progress.percent} label={`${course.title} progress`} />
       <span className="meta">
-        {progress.done === progress.total ? 'All lessons done' : `${progress.done} of ${progress.total} lessons`}
+        {progress.done === progress.total
+          ? `All ${course.format === 'library' ? 'chapters' : 'lessons'} done`
+          : `${progress.done} of ${progress.total} ${course.format === 'library' ? 'chapters' : 'lessons'}`}
       </span>
     </Link>
   );

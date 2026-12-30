@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { catalog, getCourse } from '../src/data/catalog';
 import { daysBetween, upcomingIntakes } from '../src/data/dates';
 import { courseProgress, distribute, dueDate, dueLabel, gradeSummary, nextSession, searchCatalog, teachingWeek } from '../src/data/selectors';
-import type { ClassSlot, TermRecord } from '../src/data/types';
+import type { ClassSlot, TermRecord, StudioCourse } from '../src/data/types';
 
 const slot = (weekday: ClassSlot['weekday'], start: string, end: string): ClassSlot => ({
   courseId: 'algorithms',
@@ -17,7 +17,7 @@ const slot = (weekday: ClassSlot['weekday'], start: string, end: string): ClassS
 const wednesday = new Date(2026, 11, 30, 12, 0);
 
 describe('courseProgress', () => {
-  const course = getCourse('algorithms')!;
+  const course = getCourse('algorithms') as StudioCourse;
 
   it('starts at the first lesson', () => {
     const progress = courseProgress(course, []);

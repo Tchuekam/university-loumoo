@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { catalog, courses, getItem, itemPath, programs, schools } from '../src/data/catalog';
 import { images } from '../src/data/images.gen';
+import { courseUnits } from '../src/data/selectors';
 import { announcements, assignments, certificates, classSlots, demoStudent, initialCompletedLessons, initialEnrolment } from '../src/data/student';
 
 /** Sample data is hand written, so check that every reference resolves. */
@@ -32,11 +33,11 @@ describe('catalogue integrity', () => {
     }
   });
 
-  it('gives every course lessons with unique ids', () => {
+  it('gives every course lessons or chapters with unique ids', () => {
     for (const course of courses) {
-      const lessons = course.modules.flatMap((m) => m.lessons.map((l) => l.id));
-      expect(lessons.length).toBeGreaterThan(0);
-      expect(new Set(lessons).size, course.id).toBe(lessons.length);
+      const units = courseUnits(course).map((u) => u.id);
+      expect(units.length).toBeGreaterThan(0);
+      expect(new Set(units).size, course.id).toBe(units.length);
     }
   });
 
@@ -53,7 +54,7 @@ describe('sample student integrity', () => {
     for (const id of initialEnrolment) expect(courses.some((c) => c.id === id)).toBe(true);
     for (const [courseId, lessonIds] of Object.entries(initialCompletedLessons)) {
       const course = courses.find((c) => c.id === courseId)!;
-      const known = new Set(course.modules.flatMap((m) => m.lessons.map((l) => l.id)));
+      const known = new Set(courseUnits(course).map((u) => u.id));
       for (const lesson of lessonIds) expect(known.has(lesson), `${courseId}: ${lesson}`).toBe(true);
     }
     for (const slot of classSlots) expect(courses.some((c) => c.id === slot.courseId)).toBe(true);

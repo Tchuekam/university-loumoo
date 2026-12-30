@@ -1,0 +1,111 @@
+.quiz {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--s-5);
+}
+
+.quiz > ol {
+  display: grid;
+  gap: var(--s-8);
+  width: 100%;
+}
+
+.quiz fieldset {
+  display: grid;
+  gap: var(--s-2);
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.quiz legend {
+  display: flex;
+  gap: var(--s-3);
+  width: 100%;
+  margin-bottom: var(--s-3);
+  padding: 0;
+  font-size: var(--text-l);
+  font-weight: 640;
+  line-height: 1.4;
+}
+
+.index {
+  flex: none;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  min-height: 3.25rem;
+  padding: var(--s-3) var(--s-4);
+  border: 1px solid var(--line);
+  border-radius: var(--r-s);
+  line-height: 1.45;
+  cursor: pointer;
+  transition:
+    border-color var(--dur-1),
+    background var(--dur-1);
+}
+
+.option input {
+  flex: none;
+  width: 1.125rem;
+  height: 1.125rem;
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+.option span {
+  flex: 1;
+}
+
+.option[data-chosen] {
+  border-color: var(--ink);
+}
+
+fieldset:disabled .option {
+  cursor: default;
+}
+
+.option[data-mark='right'] {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.option[data-mark='right'] svg {
+  color: var(--accent);
+}
+
+.option[data-mark='wrong'] {
+  border-color: var(--danger);
+  background: var(--danger-soft);
+}
+
+.option[data-mark='wrong'] svg {
+  color: var(--danger);
+}
+
+.why {
+  margin-top: var(--s-3);
+  padding-left: var(--s-4);
+  border-left: 2px solid var(--line);
+  font-size: var(--text-s);
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+
+.result:not(:empty) {
+  width: 100%;
+  padding: var(--s-4) var(--s-5);
+  border-radius: var(--r-m);
+  background: var(--paper-2);
+}
+
+.quiz code {
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+}

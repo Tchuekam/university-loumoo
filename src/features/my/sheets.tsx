@@ -3,7 +3,7 @@ import { Link } from 'react-router';
 import { Sheet } from '../../components/Sheet';
 import { showToast } from '../../components/toast';
 import type { Notification, NotificationKind } from '../../data/notifications';
-import type { Course } from '../../data/types';
+import type { Course, StudioCourse } from '../../data/types';
 import { blockedInPreview } from '../../components/preview';
 import { downloadText } from '../../lib/files';
 import styles from './sheets.module.css';
@@ -74,7 +74,10 @@ export function MaterialsSheet({ open, onClose, courses }: { open: boolean; onCl
   return (
     <Sheet open={open} onClose={onClose} title="Learning materials">
       {courses.length === 0 && <p className="secondary">Materials appear here once you enroll in a course.</p>}
-      {courses.map((course) => (
+      {courses.some((c) => c.format === 'library') && (
+        <p className="secondary">Long-form courses keep their exercises, reading and sources inside each chapter.</p>
+      )}
+      {courses.filter((c): c is StudioCourse => c.format !== 'library').map((course) => (
         <section key={course.id} className={styles.group}>
           <h3 className={styles.groupTitle}>{course.title}</h3>
           <MaterialList course={course} />
@@ -84,7 +87,7 @@ export function MaterialsSheet({ open, onClose, courses }: { open: boolean; onCl
   );
 }
 
-export function MaterialList({ course }: { course: Course }) {
+export function MaterialList({ course }: { course: StudioCourse }) {
   return (
     <ul className={styles.list}>
       {course.materials.map((material) => (

@@ -1,0 +1,128 @@
+# The full curriculum plan. Students see a course only when it is "published",
+# and it may be published only when its folder in content/courses/ passes the
+# checks in tests/content.test.ts: at least ten full chapters with exercises,
+# knowledge checks, a project, a final assessment and sources.
+# "draft" means being written; "planned" means not yet started.
+#
+# Levels: 1 introductory, 2 intermediate, 3 advanced.
+# Overlapping topics from the brief are merged and noted with "covers".
+
+computing:
+  - { id: ai-fundamentals, title: Artificial Intelligence Fundamentals, level: 1, status: planned }
+  - { id: machine-learning, title: Machine Learning Foundations, level: 2, status: planned }
+  - { id: deep-learning, title: Deep Learning, level: 3, status: planned, after: [machine-learning] }
+  - { id: large-language-models, title: Large Language Models, level: 2, status: planned }
+  - { id: prompt-engineering, title: Prompt Engineering, level: 1, status: planned }
+  - { id: ai-engineering, title: AI Engineering, level: 2, status: planned, after: [large-language-models] }
+  - { id: rag-knowledge-systems, title: Retrieval and Knowledge Systems, level: 2, status: planned }
+  - { id: ai-agents, title: AI Agents and Agentic Systems, level: 3, status: draft, after: [programming-fundamentals, large-language-models] }
+  - { id: ai-automation, title: AI Automation, level: 2, status: planned }
+  - { id: data-engineering, title: Data Engineering, level: 2, status: planned }
+  - { id: ai-infrastructure, title: AI Infrastructure, level: 3, status: planned }
+  - { id: model-deployment, title: Model Deployment and Evaluation, level: 3, status: planned }
+
+software:
+  - { id: programming-fundamentals, title: Programming Fundamentals, level: 1, status: planned }
+  - { id: professional-python, title: Professional Python, level: 2, status: planned }
+  - { id: javascript-typescript, title: JavaScript and TypeScript, level: 1, status: planned }
+  - { id: full-stack-web, title: Full-Stack Web Development, level: 2, status: planned }
+  - { id: mobile-development, title: Mobile Application Development, level: 2, status: planned }
+  - { id: apis-backend, title: APIs and Backend Engineering, level: 2, status: planned }
+  - { id: database-engineering, title: Database Engineering, level: 2, status: planned }
+  - { id: software-testing, title: Testing and Software Quality, level: 2, status: planned }
+  - { id: software-architecture, title: Software Architecture, level: 3, status: planned }
+  - { id: distributed-systems, title: Distributed Systems, level: 3, status: planned }
+  - { id: advanced-applications, title: Advanced Application Development, level: 3, status: planned }
+
+infrastructure:
+  - { id: linux-administration, title: Linux and Server Administration, level: 1, status: planned }
+  - { id: networking, title: Computer Networking, level: 1, status: planned }
+  - { id: cybersecurity-fundamentals, title: Cybersecurity Fundamentals, level: 1, status: planned }
+  - { id: cloud-computing, title: Cloud Computing, level: 2, status: planned }
+  - { id: devops, title: DevOps, level: 2, status: planned }
+  - { id: application-security, title: Application Security, level: 2, status: planned }
+  - { id: infrastructure-engineering, title: Infrastructure Engineering, level: 3, status: planned }
+  - { id: production-deployment, title: Production Deployment, level: 2, status: planned }
+  - { id: reliability-engineering, title: Reliability Engineering and Operations, level: 3, status: planned, covers: [Technical Operations] }
+
+business:
+  - { id: entrepreneurship, title: Entrepreneurship, level: 1, status: planned }
+  - { id: startup-creation, title: Startup Creation, level: 2, status: planned, after: [entrepreneurship] }
+  - { id: digital-business-models, title: Digital Business Models, level: 2, status: planned }
+  - { id: african-digital-economy, title: The African Digital Economy, level: 1, status: planned }
+  - { id: business-strategy, title: Business Strategy, level: 2, status: planned }
+  - { id: business-operations, title: Business Operations, level: 2, status: planned }
+  - { id: financial-management, title: Financial Management, level: 2, status: planned }
+  - { id: business-automation, title: Business Automation, level: 2, status: planned }
+  - { id: product-commercialization, title: Product Commercialization, level: 2, status: planned }
+  - { id: business-scaling, title: Scaling a Business, level: 3, status: planned }
+
+sales:
+  - { id: b2b-sales, title: B2B Sales, level: 2, status: planned }
+  - { id: prospecting, title: Prospecting, level: 1, status: planned }
+  - { id: negotiation, title: Negotiation, level: 2, status: planned, covers: [Negotiation Psychology] }
+  - { id: closing, title: Closing, level: 2, status: planned }
+  - { id: customer-acquisition, title: Customer Acquisition, level: 2, status: planned }
+  - { id: account-management, title: Account Management, level: 2, status: planned }
+  - { id: business-development, title: Business Development, level: 2, status: planned }
+  - { id: partnership-strategy, title: Partnership Strategy, level: 3, status: planned }
+  - { id: sales-systems-crm, title: Sales Systems and CRM, level: 2, status: planned }
+
+marketing:
+  - { id: digital-marketing, title: Digital Marketing, level: 1, status: planned }
+  - { id: branding, title: Branding, level: 1, status: planned }
+  - { id: buyer-psychology, title: Buyer and Customer Psychology, level: 1, status: planned, covers: [Sales Psychology] }
+  - { id: seo, title: Search Engine Optimization, level: 2, status: planned }
+  - { id: social-media-marketing, title: Social Media Marketing, level: 1, status: planned }
+  - { id: performance-marketing, title: Performance Marketing, level: 2, status: planned }
+  - { id: conversion-optimization, title: Conversion Optimization, level: 2, status: planned }
+  - { id: marketing-analytics, title: Marketing Analytics, level: 2, status: planned }
+  - { id: growth-strategy, title: Growth Strategy, level: 3, status: planned }
+  - { id: international-expansion, title: International Market Expansion, level: 3, status: planned }
+
+media:
+  - { id: storytelling, title: Storytelling, level: 1, status: planned }
+  - { id: content-creation, title: Content Creation, level: 1, status: planned }
+  - { id: photography, title: Photography, level: 1, status: planned }
+  - { id: filmmaking, title: Filmmaking, level: 2, status: planned }
+  - { id: cinematography, title: Cinematography, level: 2, status: planned }
+  - { id: video-editing, title: Video Editing, level: 2, status: planned }
+  - { id: ai-media-production, title: AI-Assisted Media Production, level: 2, status: planned }
+  - { id: personal-branding, title: Personal Branding, level: 1, status: planned }
+  - { id: creative-direction, title: Creative Direction, level: 3, status: planned }
+  - { id: digital-distribution, title: Digital Distribution, level: 2, status: planned }
+
+design:
+  - { id: ux-research, title: UX Research, level: 1, status: planned }
+  - { id: ui-design, title: UI Design, level: 1, status: planned }
+  - { id: visual-communication, title: Visual Communication, level: 1, status: planned }
+  - { id: interaction-design, title: Interaction Design, level: 2, status: planned }
+  - { id: design-systems, title: Design Systems, level: 3, status: planned }
+  - { id: prototyping, title: Prototyping, level: 2, status: planned }
+  - { id: user-psychology, title: User Psychology, level: 2, status: planned }
+  - { id: product-management, title: Product Management, level: 2, status: planned }
+  - { id: product-strategy, title: Product Strategy, level: 3, status: planned, after: [product-management] }
+  - { id: digital-product-development, title: Digital Product Development, level: 2, status: planned }
+
+finance:
+  - { id: accounting-fundamentals, title: Accounting Fundamentals, level: 1, status: planned }
+  - { id: business-economics, title: Business Economics, level: 1, status: planned }
+  - { id: investment-fundamentals, title: Investment Fundamentals, level: 1, status: planned }
+  - { id: financial-analysis, title: Financial Analysis, level: 2, status: planned, after: [accounting-fundamentals] }
+  - { id: corporate-finance, title: Corporate Finance, level: 2, status: planned }
+  - { id: financial-modeling, title: Financial Modeling, level: 2, status: planned }
+  - { id: valuation, title: Valuation, level: 3, status: planned }
+  - { id: capital-allocation, title: Capital Allocation, level: 3, status: planned }
+  - { id: risk-management, title: Risk Management, level: 2, status: planned }
+  - { id: financial-decisions, title: Financial Decision-Making, level: 2, status: planned }
+
+leadership:
+  - { id: leadership, title: Leadership, level: 1, status: planned }
+  - { id: communication, title: Communication, level: 1, status: planned }
+  - { id: strategic-thinking, title: Strategic Thinking, level: 2, status: planned }
+  - { id: decision-making, title: Decision-Making, level: 2, status: planned }
+  - { id: team-management, title: Team Management, level: 2, status: planned }
+  - { id: productivity, title: Productivity, level: 1, status: planned }
+  - { id: personal-discipline, title: Personal Discipline, level: 1, status: planned }
+  - { id: physical-training, title: Physical Training and Strength, level: 1, status: planned, covers: [Strength Development] }
+  - { id: nutrition, title: Nutrition Fundamentals, level: 1, status: planned }

@@ -4,11 +4,12 @@ import { Link, useSearchParams } from 'react-router';
 import { Button, ButtonLink } from '../../components/Button';
 import { Wordmark } from '../../components/Logo';
 import { sandboxed } from '../../components/preview';
+import { ItemImage } from '../../components/Art';
 import { Masonry, type MasonryEntry } from '../../components/Masonry';
 import { Photo } from '../../components/Photo';
 import { NoteCard, PinCard, PosterPin, pinWeight } from '../../components/PinCard';
 import { SectionHeader } from '../../components/ui';
-import { courses, events, getItem, opportunities, programs, schools, stories } from '../../data/catalog';
+import { courses, events, getItem, itemPath, openSchools, opportunities, programs, stories } from '../../data/catalog';
 import { addDays, formatMonthShort, upcomingIntakes } from '../../data/dates';
 import { useStore } from '../../data/store';
 import type { CatalogItem } from '../../data/types';
@@ -43,7 +44,7 @@ const spreads = [
 
 const notes: Record<string, { title: string; body: string; to: string; action: string }> = {
   'note:studio': {
-    title: 'Every course has a studio hour.',
+    title: 'Studio courses meet every week.',
     body: 'A small group, a practicing mentor and something you made that week.',
     to: '/?topic=courses',
     action: 'Browse courses',
@@ -100,6 +101,7 @@ export function DiscoverPage() {
         {topic === 'all' ? (
           <>
             <Masonry entries={toEntries(spreads[0]!, now, true, 2)} />
+            <LibraryRail onAll={() => choose('courses', 'to-feed')} />
             <SchoolsRail />
             <Masonry entries={toEntries(spreads[1]!, now, true)} />
             <ComingUp now={now} />
@@ -155,7 +157,7 @@ function Hero({ now, onExplore }: { now: Date; onExplore: () => void }) {
           Learn what moves the world forward.
         </h1>
         <p className={styles.standfirst}>
-          Six schools, studio-based courses and one advisor from your first week to graduation.
+          {numberWord(openSchools.length)} schools, studio and self-paced courses, and one advisor from your first week to graduation.
         </p>
         <div className={styles.heroActions}>
           <Button onClick={onExplore} className={styles.heroPrimary}>
@@ -170,15 +172,50 @@ function Hero({ now, onExplore }: { now: Date; onExplore: () => void }) {
   );
 }
 
+const words = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve', 'Thirteen', 'Fourteen'];
+const numberWord = (n: number) => words[n] ?? String(n);
+
+/** Long-form courses a student can start today. */
+function LibraryRail({ onAll }: { onAll: () => void }) {
+  const library = courses.filter((c) => c.format === 'library');
+  if (library.length === 0) return null;
+  return (
+    <section className={styles.section} aria-labelledby="library-title">
+      <SectionHeader
+        id="library-title"
+        title="Study at your own pace"
+        action={
+          <button type="button" className={styles.all} onClick={onAll}>
+            All courses
+          </button>
+        }
+      />
+      <ul className={styles.library}>
+        {library.map((course, index) => (
+          <li key={course.id} className="rise" style={{ '--delay': `${Math.min(index, 6) * 40}ms` } as CSSProperties}>
+            <Link to={itemPath(course)} viewTransition className={styles.libraryCourse}>
+              <ItemImage item={course} ratio={4 / 5} sizes="10rem" className={styles.cover} />
+              <span className={styles.libraryTitle}>{course.title}</span>
+              <span className="meta">
+                {course.chapterIds.length} chapters · {course.level}
+              </span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
 function SchoolsRail() {
   return (
     <section className={styles.section} aria-labelledby="schools-title">
       <SectionHeader id="schools-title" title="Find your school" />
       <ul className={styles.schools}>
-        {schools.map((school, index) => (
-          <li key={school.id} className="rise" style={{ '--delay': `${index * 40}ms` } as CSSProperties}>
+        {openSchools.map((school, index) => (
+          <li key={school.id} className="rise" style={{ '--delay': `${Math.min(index, 8) * 40}ms` } as CSSProperties}>
             <Link to={`/schools/${school.id}`} viewTransition className={styles.school}>
-              <Photo id={school.image} ratio={4 / 5} sizes="(min-width: 64rem) 12rem, 8rem" alt="" className={styles.arch} />
+              <ItemImage item={school} ratio={4 / 5} sizes="(min-width: 64rem) 12rem, 8rem" className={styles.arch} />
               <span>{school.short}</span>
             </Link>
           </li>

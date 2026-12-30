@@ -3,8 +3,22 @@
  * catalog.ts / student.ts can be replaced by an API without touching screens.
  */
 import type { ImageId } from './images.gen';
+import type { CourseCard } from './library-types';
 
-export type SchoolId = 'computing' | 'design' | 'health' | 'engineering' | 'business' | 'law';
+export type SchoolId =
+  | 'computing'
+  | 'software'
+  | 'infrastructure'
+  | 'business'
+  | 'sales'
+  | 'marketing'
+  | 'media'
+  | 'design'
+  | 'finance'
+  | 'leadership'
+  | 'health'
+  | 'engineering'
+  | 'law';
 
 export type Kind = 'program' | 'course' | 'event' | 'story' | 'opportunity' | 'school';
 
@@ -51,13 +65,18 @@ export interface Material {
   content: string;
 }
 
-export interface Course extends ItemBase {
+interface CourseBase extends ItemBase {
   kind: 'course';
-  image: ImageId;
   school: SchoolId;
   code: string;
   weeks: number;
   level: 'Introductory' | 'Intermediate' | 'Advanced';
+}
+
+/** A timetabled course with classes, an instructor and short lessons. */
+export interface StudioCourse extends CourseBase {
+  format?: undefined;
+  image: ImageId;
   hoursPerWeek: number;
   credits: number;
   instructor: string;
@@ -65,6 +84,13 @@ export interface Course extends ItemBase {
   modules: Module[];
   materials: Material[];
 }
+
+/** A self-paced course of long chapters, compiled from content/. */
+export interface LibraryCourse extends CourseBase, Omit<CourseCard, 'school' | 'level' | 'weeks' | 'code' | 'title' | 'summary' | 'id'> {
+  format: 'library';
+}
+
+export type Course = StudioCourse | LibraryCourse;
 
 export interface EventItem extends ItemBase {
   kind: 'event';
@@ -97,7 +123,8 @@ export interface Opportunity extends ItemBase {
 export interface School extends ItemBase {
   kind: 'school';
   id: SchoolId;
-  image: ImageId;
+  /** Schools without a photograph are drawn (see Art). */
+  image?: ImageId;
   short: string;
   body: string[];
 }

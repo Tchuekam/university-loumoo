@@ -2,25 +2,29 @@
  * Sample catalogue for LOUMOO University. All names, dates and offers are
  * illustrative: replace this file with the real catalogue (or an API client).
  */
+import libraryCards from 'virtual:library';
 import type {
   CatalogItem,
   Course,
+  LibraryCourse,
   EventItem,
   Lesson,
   Opportunity,
   Program,
   School,
+  SchoolId,
   Story,
+  StudioCourse,
 } from './types';
 
 export const schools: School[] = [
   {
     kind: 'school',
     id: 'computing',
-    title: 'School of Computing',
-    short: 'Computing',
+    title: 'School of Artificial Intelligence and Computing',
+    short: 'AI & Computing',
     image: 'computing',
-    summary: 'Software, data and intelligent systems, learned by building real things.',
+    summary: 'Models, data and intelligent systems, understood well enough to build them responsibly.',
     body: [
       'Computing at LOUMOO is taught through projects that ship. From the first semester, students write code that other people use, read and criticize.',
       'Small studio groups meet every week with a practicing engineer, so theory is always close to the problem it solves.',
@@ -28,14 +32,104 @@ export const schools: School[] = [
   },
   {
     kind: 'school',
+    id: 'software',
+    title: 'School of Software Engineering',
+    short: 'Software',
+    image: 'keyboard',
+    summary: 'Programs that are correct, readable and ready for other people to change.',
+    body: [
+      'Software engineering starts with small programs written carefully and grows into systems that teams can maintain for years.',
+      'Courses move from programming fundamentals to testing, architecture and distributed systems, with code to run at every step.',
+    ],
+  },
+  {
+    kind: 'school',
+    id: 'infrastructure',
+    title: 'School of Digital Infrastructure',
+    short: 'Infrastructure',
+    summary: 'Servers, networks and security: the ground every digital service stands on.',
+    body: [
+      'Infrastructure is learned by building it, breaking it and recovering it on purpose.',
+      'Courses cover systems administration, networking, the cloud and security, with a steady emphasis on what happens when things fail.',
+    ],
+  },
+  {
+    kind: 'school',
+    id: 'business',
+    title: 'School of Business and Entrepreneurship',
+    short: 'Business',
+    image: 'wireframes',
+    summary: 'Founders and operators who learn by starting something.',
+    body: [
+      'Teams launch a small venture in first year and run it, with real customers and real books, until graduation.',
+      'Finance, marketing and law are taught at the moment the venture needs them.',
+    ],
+  },
+  {
+    kind: 'school',
+    id: 'sales',
+    title: 'School of Sales and Commercial Strategy',
+    short: 'Sales',
+    summary: 'How organizations find, win and keep customers honestly.',
+    body: [
+      'Commercial work is a discipline with methods, evidence and ethics of its own.',
+      'Courses cover prospecting, discovery, negotiation and account management, practiced on realistic scenarios.',
+    ],
+  },
+  {
+    kind: 'school',
+    id: 'marketing',
+    title: 'School of Marketing and Growth',
+    short: 'Marketing',
+    summary: 'Understand people, make a clear promise and measure whether it was kept.',
+    body: [
+      'Marketing joins research, creative work and measurement.',
+      'Courses cover strategy, search, content, paid media and analytics, with the arithmetic that shows whether a campaign paid for itself.',
+    ],
+  },
+  {
+    kind: 'school',
+    id: 'media',
+    title: 'School of Content and Media',
+    short: 'Media',
+    summary: 'Stories in words, pictures and sound, made with craft and intent.',
+    body: [
+      'Good media work starts from an audience and a purpose, then chooses the form.',
+      'Courses cover narrative, photography, film, editing and distribution, built around finished pieces.',
+    ],
+  },
+  {
+    kind: 'school',
     id: 'design',
-    title: 'School of Design & Architecture',
-    short: 'Design',
+    title: 'School of Product, Design and Architecture',
+    short: 'Product & Design',
     image: 'models',
     summary: 'Studios where drawings become models and models become places.',
     body: [
       'The studio is the classroom. You draw, build, test and defend your work in front of peers and visiting designers.',
       'Climate, craft and community shape every brief, from a market stall to a whole neighborhood.',
+    ],
+  },
+  {
+    kind: 'school',
+    id: 'finance',
+    title: 'School of Finance',
+    short: 'Finance',
+    summary: 'Read the numbers, question them and decide with them.',
+    body: [
+      'Finance is the language organizations use to describe what they own, owe and expect.',
+      'Courses build from accounting to analysis, valuation and capital allocation, using worked figures throughout.',
+    ],
+  },
+  {
+    kind: 'school',
+    id: 'leadership',
+    title: 'School of Leadership and Personal Development',
+    short: 'Leadership',
+    summary: 'Lead people, think clearly and look after the body that does the work.',
+    body: [
+      'Leadership, communication and judgment can be studied and practiced like any other craft.',
+      'Courses draw on research in psychology and management, and on physical training and nutrition for sustained performance.',
     ],
   },
   {
@@ -60,18 +154,6 @@ export const schools: School[] = [
     body: [
       'Our rooftop array, workshop and grid simulator let students measure real systems instead of only modelling them.',
       'Every year ends with a build: something that is installed, tested and documented for the next cohort.',
-    ],
-  },
-  {
-    kind: 'school',
-    id: 'business',
-    title: 'School of Business',
-    short: 'Business',
-    image: 'wireframes',
-    summary: 'Founders and operators who learn by starting something.',
-    body: [
-      'Teams launch a small venture in first year and run it, with real customers and real books, until graduation.',
-      'Finance, marketing and law are taught at the moment the venture needs them.',
     ],
   },
   {
@@ -222,7 +304,7 @@ function lesson(id: string, title: string, minutes: number, idea: string, points
   return { id, title, minutes, idea, points, practice };
 }
 
-export const courses: Course[] = [
+const studioCourses: StudioCourse[] = [
   {
     kind: 'course',
     id: 'algorithms',
@@ -516,6 +598,16 @@ export const courses: Course[] = [
   },
 ];
 
+/** Long-form courses compiled from content/: see tools/content. */
+const libraryCourses: LibraryCourse[] = libraryCards.map((card) => ({
+  ...card,
+  kind: 'course',
+  format: 'library',
+  school: card.school as SchoolId,
+}));
+
+export const courses: Course[] = [...libraryCourses, ...studioCourses];
+
 export const events: EventItem[] = [
   {
     kind: 'event',
@@ -720,6 +812,9 @@ export function itemPath(item: CatalogItem): string {
   return `/${section}/${item.id}`;
 }
 
-export function lessonCount(course: Course): number {
+/** Schools appear once they have something to study. */
+export const openSchools = schools.filter((s) => programs.some((p) => p.school === s.id) || courses.some((c) => c.school === s.id));
+
+export function lessonCount(course: StudioCourse): number {
   return course.modules.reduce((n, m) => n + m.lessons.length, 0);
 }

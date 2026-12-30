@@ -30,6 +30,14 @@ export interface Appointment {
   topic: string;
 }
 
+/** Latest attempt at a chapter check or final assessment, keyed "course/chapter". */
+export interface QuizResult {
+  score: number;
+  total: number;
+  attempts: number;
+  at: string;
+}
+
 export type ThemeChoice = 'system' | 'light' | 'dark';
 
 export interface Preferences {
@@ -46,6 +54,7 @@ export interface State {
   saved: string[];
   enrolled: string[];
   completed: Record<string, string[]>;
+  quiz: Record<string, QuizResult>;
   submissions: Record<string, Submission>;
   registrations: string[];
   applications: Application[];
@@ -65,6 +74,7 @@ export function createInitialState(): State {
     saved: [],
     enrolled: [...initialEnrolment],
     completed: structuredClone(initialCompletedLessons),
+    quiz: {},
     submissions: {},
     registrations: [],
     applications: [],
@@ -184,6 +194,11 @@ export const actions = {
       const done = s.completed[courseId] ?? [];
       return done.includes(lessonId) ? s : { ...s, completed: { ...s.completed, [courseId]: [...done, lessonId] } };
     }),
+  recordQuiz: (key: string, score: number, total: number) =>
+    setState((s) => ({
+      ...s,
+      quiz: { ...s.quiz, [key]: { score, total, attempts: (s.quiz[key]?.attempts ?? 0) + 1, at: new Date().toISOString() } },
+    })),
   submitAssignment: (assignmentId: string, submission: Omit<Submission, 'submittedAt'>) =>
     setState((s) => ({
       ...s,

@@ -1,9 +1,10 @@
 import { CalendarPlus, Check, Export } from '@phosphor-icons/react';
-import { useState, type CSSProperties, type ReactNode } from 'react';
+import { lazy, Suspense, useState, type CSSProperties, type ReactNode } from 'react';
 import { useParams } from 'react-router';
 import { openSheet } from '../../app/sheets';
 import { NotFound } from '../../app/ErrorPage';
 import { Button, ButtonLink, IconButton } from '../../components/Button';
+import { Art, ItemImage } from '../../components/Art';
 import { Masonry } from '../../components/Masonry';
 import { Photo } from '../../components/Photo';
 import { PinCard, pinWeight } from '../../components/PinCard';
@@ -16,13 +17,15 @@ import { catalog, courses, getCourse, getItem, getSchool, itemPath, lessonCount,
 import { addDays, atTime, formatFullDate, formatLongDate, upcomingIntakes } from '../../data/dates';
 import { actions, useStore, visibleApplications } from '../../data/store';
 import { demoStudent } from '../../data/student';
-import type { CatalogItem, Course, EventItem, Kind, Opportunity, Program, School, Story } from '../../data/types';
+import type { CatalogItem, Course, EventItem, Kind, Opportunity, Program, School, Story, StudioCourse } from '../../data/types';
 import { images } from '../../data/images.gen';
 import { downloadCalendar } from '../../lib/files';
 import { blockedInPreview } from '../../components/preview';
 import { useDocumentTitle, useNow } from '../../lib/hooks';
 import { ApplySheet } from './ApplySheet';
 import styles from './DetailPage.module.css';
+
+const CourseOverview = lazy(() => import('../learn/CourseOverview'));
 
 export function DetailPage({ kind }: { kind: Kind }) {
   const { id } = useParams();
@@ -59,19 +62,25 @@ function Detail({ item }: { item: CatalogItem }) {
   return (
     <article className={styles.detail}>
       <div className={styles.layout}>
-        {item.image ? (
-          <div className={styles.media}>
-            <div className={styles.frame} style={{ viewTransitionName: shared } as CSSProperties}>
-              <Photo id={item.image} priority sizes="(min-width: 64rem) 36rem, 100vw" className={styles.photo} />
-            </div>
-            <BackButton fallback="/" tone="overlay" className={styles.back} />
-            {tools}
-          </div>
-        ) : (
+        {item.kind === 'opportunity' ? (
           <div className={styles.banner}>
             <BackButton fallback="/" tone="overlay" className={styles.back} />
             {tools}
-            <p className={styles.bannerValue}>{(item as Opportunity).value}</p>
+            <p className={styles.bannerValue}>{item.value}</p>
+          </div>
+        ) : (
+          <div className={styles.media}>
+            <div className={styles.frame} style={{ viewTransitionName: shared } as CSSProperties}>
+              {item.image ? (
+                <Photo id={item.image} priority sizes="(min-width: 64rem) 36rem, 100vw" className={styles.photo} />
+              ) : item.kind === 'course' && item.format === 'library' ? (
+                <Art school={item.school} motif={item.motif} mark={item.code} className={styles.photo} />
+              ) : item.kind === 'school' ? (
+                <Art school={item.id} className={styles.photo} />
+              ) : null}
+            </div>
+            <BackButton fallback="/" tone="overlay" className={styles.back} />
+            {tools}
           </div>
         )}
 
@@ -166,7 +175,13 @@ function Body({ item, now }: { item: CatalogItem; now: Date }) {
     case 'program':
       return <ProgramBody program={item} now={now} />;
     case 'course':
-      return <CourseBody course={item} />;
+      return item.format === 'library' ? (
+        <Suspense fallback={<p className={`secondary ${styles.block}`}>Loading the syllabus…</p>}>
+          <CourseOverview course={item} />
+        </Suspense>
+      ) : (
+        <CourseBody course={item} />
+      );
     case 'event':
       return <EventBody event={item} now={now} />;
     case 'story':
@@ -229,9 +244,9 @@ function ProgramBody({ program, now }: { program: Program; now: Date }) {
             <Row
               key={course.id}
               to={itemPath(course)}
-              icon={<Photo id={course.image} ratio={1} sizes="3rem" alt="" className={styles.rowThumb} />}
+              icon={<ItemImage item={course} ratio={1} sizes="3rem" className={styles.rowThumb} />}
               title={course.title}
-              detail={`${course.weeks} weeks · ${course.level}`}
+              detail={courseLength(course)}
             />
           ))}
         </RowList>
@@ -241,7 +256,11 @@ function ProgramBody({ program, now }: { program: Program; now: Date }) {
   );
 }
 
-function CourseBody({ course }: { course: Course }) {
+function courseLength(course: Course): string {
+  return course.format === 'library' ? `${course.chapterIds.length} chapters · ${course.level}` : `${course.weeks} weeks · ${course.level}`;
+}
+
+function CourseBody({ course }: { course: StudioCourse }) {
   const signedIn = useStore((s) => s.signedIn);
   const enrolled = useStore((s) => s.enrolled).includes(course.id);
   const [confirming, setConfirming] = useState(false);
@@ -457,9 +476,9 @@ function SchoolBody({ school }: { school: School }) {
             <Row
               key={entry.id}
               to={itemPath(entry)}
-              icon={<Photo id={entry.image} ratio={1} sizes="3rem" alt="" className={styles.rowThumb} />}
+              icon={<ItemImage item={entry} ratio={1} sizes="3rem" className={styles.rowThumb} />}
               title={entry.title}
-              detail={entry.kind === 'program' ? `${entry.award} · ${entry.years} years` : `Course · ${entry.weeks} weeks`}
+              detail={entry.kind === 'program' ? `${entry.award} · ${entry.years} years` : courseLength(entry)}
             />
           ))}
         </RowList>

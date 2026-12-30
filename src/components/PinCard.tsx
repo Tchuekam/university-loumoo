@@ -6,7 +6,7 @@ import { addDays, formatDayMonthShort, formatMonth, formatMonthShort, formatWeek
 import { images } from '../data/images.gen';
 import type { CatalogItem, EventItem, Opportunity } from '../data/types';
 import { cx } from '../lib/cx';
-import { Photo } from './Photo';
+import { ItemImage } from './Art';
 import { SaveButton } from './SaveButton';
 import styles from './PinCard.module.css';
 import { markShared, useSharedName } from './transition';
@@ -15,7 +15,8 @@ export const PIN_SIZES = '(min-width: 64rem) 18rem, (min-width: 45rem) 31vw, 46v
 
 /** Keeps tall crops from dominating and wide ones from disappearing. */
 export function pinRatio(item: CatalogItem): number {
-  if (!item.image) return 1;
+  // Drawn covers come in a few shapes, so a column of them does not look stamped out.
+  if (!item.image) return [0.8, 1, 0.76][item.id.length % 3]!;
   const asset = images[item.image];
   return Math.min(1.34, Math.max(0.74, asset.width / asset.height));
 }
@@ -29,7 +30,7 @@ export function metaLine(item: CatalogItem, now: Date): string {
     case 'program':
       return `${item.award} · ${item.years} years`;
     case 'course':
-      return `${item.weeks} weeks · ${item.level}`;
+      return item.format === 'library' ? `${item.chapterIds.length} chapters · ${item.level}` : `${item.weeks} weeks · ${item.level}`;
     case 'story':
       return `${item.category} · ${item.minutes} min read`;
     case 'event': {
@@ -74,7 +75,7 @@ function ImagePin({ item, now, priority, showKind }: PinProps) {
     <article className={styles.pin}>
       <Link to={path} viewTransition className={styles.link} onClick={() => markShared(path)}>
         <span className={styles.media} style={{ viewTransitionName: shared } as CSSProperties}>
-          {item.image && <Photo id={item.image} ratio={pinRatio(item)} sizes={PIN_SIZES} priority={priority} alt="" />}
+          <ItemImage item={item} ratio={pinRatio(item)} sizes={PIN_SIZES} priority={priority} />
           {eventDate && (
             <span className={styles.date} aria-hidden>
               <b>{eventDate.getDate()}</b>

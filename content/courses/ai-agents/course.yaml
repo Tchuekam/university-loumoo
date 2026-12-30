@@ -1,0 +1,111 @@
+code: AI 340
+title: AI Agents and Agentic Systems
+school: computing
+discipline: Artificial Intelligence
+level: Advanced
+motif: loop
+summary: Design, build, test and secure systems in which a language model chooses its own steps and acts through tools.
+
+description:
+  - An agent is a language model that uses tools in a loop, reading the result of each action before choosing the next. That small change turns a text generator into software that can search, edit files, call services and finish multistep work, and it brings failure modes that ordinary software does not have.
+  - This course builds agents from first principles in Python before relying on any framework. It covers the loop itself, planning patterns, tool design, context and memory, retrieval, multi-agent coordination, reliability, evaluation, security and operation in production. Each chapter pairs explanation with code, diagrams, a case drawn from published engineering work and exercises that can be run.
+
+prerequisites:
+  - Comfortable writing Python, including functions, dictionaries, classes, exceptions and calls to a web service.
+  - A working picture of what a large language model does and how a request to a model API is structured.
+  - Basic command-line use. No machine-learning mathematics is required.
+
+outcomes:
+  - Decide whether a task needs one model call, a fixed workflow or an agent, and defend the choice with evidence.
+  - Implement an agent loop with tool calling, stop conditions and spending limits, without a framework.
+  - Design tools a model can use correctly, with validation and error messages that help it recover.
+  - Keep long tasks coherent and affordable through context engineering and memory.
+  - Ground an agent's answers in retrieved sources and make those sources checkable.
+  - Coordinate several agents only where the measured gain justifies the added cost and failure modes.
+  - Evaluate agents with test sets, graders and traces, and report their reliability honestly.
+  - Threat-model an agent against prompt injection and excessive permissions, and deploy it with checkpoints, approvals and monitoring.
+
+project:
+  title: A research assistant you can trust
+  hours: 12
+  brief: |
+    Build an agent that answers research questions about a body of documents you choose: course notes, a public
+    documentation set or a collection of openly licensed reports. It must search the documents with tools it decides
+    to call, answer with citations that a reader can check, and say plainly when the documents do not contain the
+    answer.
+
+    Treat it as a product, not a demo. Set a step and cost budget, log every run, evaluate it on at least twenty
+    questions that include unanswerable ones and at least one document containing a planted instruction, and write up
+    what you measured, what failed and what you changed.
+  deliverables:
+    - Source code with a short README that lets someone else run the agent.
+    - The evaluation set, the grading method and a results table from before and after one improvement.
+    - Three annotated traces, including one failure.
+    - A one-page threat model listing what the agent can read, what it can change and how you limited both.
+  rubric:
+    - criterion: Agent design and code
+      weight: 30
+      excellent: A small, readable loop with well-described tools, explicit stop conditions and errors the model can act on.
+    - criterion: Grounding and citations
+      weight: 20
+      excellent: Claims trace to passages that support them, and unanswerable questions are declined rather than guessed.
+    - criterion: Evaluation
+      weight: 30
+      excellent: A test set that probes real failure modes, repeatable grading, honest numbers with their uncertainty and a measured improvement.
+    - criterion: Safety
+      weight: 20
+      excellent: Least-privilege tools, the planted instruction handled without harm and a threat model that names remaining risks.
+
+exam: []
+
+resources:
+  - title: Building effective agents
+    url: https://www.anthropic.com/engineering/building-effective-agents
+    by: Anthropic
+    kind: Reading
+    note: A short, practical account of workflow patterns and when to use agents.
+  - title: Effective context engineering for AI agents
+    url: https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents
+    by: Anthropic
+    kind: Reading
+    note: How to keep the information a model sees small and useful during long tasks.
+  - title: Writing effective tools for agents
+    url: https://www.anthropic.com/engineering/writing-tools-for-agents
+    by: Anthropic
+    kind: Reading
+    note: Tool design informed by testing with agents, with concrete before-and-after advice.
+  - title: How we built our multi-agent research system
+    url: https://www.anthropic.com/engineering/multi-agent-research-system
+    by: Anthropic
+    kind: Reading
+    note: A detailed case study of orchestration, delegation, evaluation and production problems.
+
+sources:
+  - id: anthropic-agents
+    title: Building effective AI agents
+    by: Anthropic (E. S. and B. Zhang), December 2024
+    url: https://www.anthropic.com/engineering/building-effective-agents
+    licence: all rights reserved
+    use: consulted
+    accessed: "2026-12-30"
+  - id: anthropic-context
+    title: Effective context engineering for AI agents
+    by: Anthropic Applied AI team, September 2025
+    url: https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents
+    licence: all rights reserved
+    use: consulted
+    accessed: "2026-12-30"
+  - id: anthropic-tools
+    title: Writing effective tools for AI agents
+    by: Anthropic, September 2025
+    url: https://www.anthropic.com/engineering/writing-tools-for-agents
+    licence: all rights reserved
+    use: consulted
+    accessed: "2026-12-30"
+  - id: anthropic-research
+    title: How we built our multi-agent research system
+    by: Anthropic (J. Hadfield, B. Zhang and colleagues), June 2025
+    url: https://www.anthropic.com/engineering/multi-agent-research-system
+    licence: all rights reserved
+    use: consulted
+    accessed: "2026-12-30"

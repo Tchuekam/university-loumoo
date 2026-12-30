@@ -1,10 +1,10 @@
 import { Coins, MagnifyingGlass, X } from '@phosphor-icons/react';
+import { ItemImage } from '../../components/Art';
 import { useMemo, useRef } from 'react';
 import { Link, useSearchParams } from 'react-router';
-import { Photo } from '../../components/Photo';
 import { metaLine } from '../../components/PinCard';
 import { BackButton } from '../../components/ui';
-import { catalog, itemPath, schools } from '../../data/catalog';
+import { catalog, itemPath, openSchools } from '../../data/catalog';
 import { searchCatalog } from '../../data/selectors';
 import { actions, useStore } from '../../data/store';
 import type { CatalogItem, Kind } from '../../data/types';
@@ -20,7 +20,7 @@ const groupNames: Record<Kind, string> = {
   school: 'Schools',
 };
 
-const suggestions = ['Computer science', 'Design', 'Scholarship', 'Open Day', 'Solar', 'Law'];
+const suggestions = ['Computer science', 'AI agents', 'Design', 'Scholarship', 'Open Day', 'Solar'];
 
 export function SearchPage() {
   useDocumentTitle('Search');
@@ -106,10 +106,10 @@ export function SearchPage() {
               Browse by school
             </h2>
             <ul className={styles.schools}>
-              {schools.map((school) => (
+              {openSchools.map((school) => (
                 <li key={school.id}>
                   <Link to={itemPath(school)} viewTransition>
-                    <Photo id={school.image} ratio={4 / 3} sizes="(min-width: 45rem) 14rem, 45vw" alt="" />
+                    <ItemImage item={school} ratio={4 / 3} sizes="(min-width: 45rem) 14rem, 45vw" />
                     <span>{school.short}</span>
                   </Link>
                 </li>
@@ -160,12 +160,12 @@ function Chips({ terms, onPick }: { terms: string[]; onPick: (term: string) => v
 function Result({ item, now, onOpen }: { item: CatalogItem; now: Date; onOpen: () => void }) {
   return (
     <Link to={itemPath(item)} viewTransition className={styles.result} onClick={onOpen}>
-      {item.image ? (
-        <Photo id={item.image} ratio={1} sizes="4rem" alt="" className={styles.thumb} />
-      ) : (
+      {item.kind === 'opportunity' ? (
         <span className={styles.icon}>
           <Coins size={26} aria-hidden />
         </span>
+      ) : (
+        <ItemImage item={item} ratio={1} sizes="4rem" className={styles.thumb} />
       )}
       <span className={styles.text}>
         <span className={styles.name}>{item.title}</span>

@@ -38,6 +38,7 @@
   /* Type */
   --font-display: 'Newsreader Variable', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
   --font-ui: 'Schibsted Grotesk Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace;
 
   --text-xs: 0.8125rem; /* 13px: the smallest text we use */
   --text-s: 0.9375rem; /* 15px */

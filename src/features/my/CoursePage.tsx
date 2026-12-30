@@ -12,8 +12,9 @@ import { formatWeekday, startOfDay, addDays } from '../../data/dates';
 import { courseProgress } from '../../data/selectors';
 import { actions, useStore } from '../../data/store';
 import { assignments, classSlots } from '../../data/student';
-import type { Course } from '../../data/types';
+import type { Course, StudioCourse } from '../../data/types';
 import { useDocumentTitle, useNow } from '../../lib/hooks';
+import { LibraryWorkspace } from '../learn/LibraryWorkspace';
 import styles from './CoursePage.module.css';
 import { AssignmentRow, AssignmentSheet } from './shared';
 import { MaterialList } from './sheets';
@@ -31,13 +32,17 @@ function Enrolled({ course }: { course: Course }) {
   if (left) return <Navigate to="/my" replace />;
   // Not a member: show the public course page instead.
   if (!signedIn || !enrolled) return <Navigate to={itemPath(course)} replace />;
-  return <Workspace course={course} onLeft={() => setLeft(true)} />;
+  return course.format === 'library' ? (
+    <LibraryWorkspace course={course} onLeft={() => setLeft(true)} />
+  ) : (
+    <Workspace course={course} onLeft={() => setLeft(true)} />
+  );
 }
 
 /** Any Monday, used only to turn a weekday number into its name. */
 const monday = startOfDay(new Date(2024, 0, 1));
 
-function Workspace({ course, onLeft }: { course: Course; onLeft: () => void }) {
+function Workspace({ course, onLeft }: { course: StudioCourse; onLeft: () => void }) {
   useDocumentTitle(course.title);
   const now = useNow(60_000);
   const completed = useStore((s) => s.completed)[course.id];

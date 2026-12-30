@@ -6,13 +6,14 @@ import { BackButton, ProgressBar } from '../../components/ui';
 import { getCourse, itemPath } from '../../data/catalog';
 import { courseProgress } from '../../data/selectors';
 import { actions, useStore } from '../../data/store';
-import type { Course, Lesson } from '../../data/types';
+import type { Lesson, StudioCourse } from '../../data/types';
 import { useDocumentTitle } from '../../lib/hooks';
 import styles from './LessonPage.module.css';
 
 export function LessonPage() {
   const { courseId, lessonId } = useParams();
-  const course = getCourse(courseId);
+  const found = getCourse(courseId);
+  const course = found?.format === 'library' ? undefined : found;
   const lesson = course?.modules.flatMap((m) => m.lessons).find((l) => l.id === lessonId);
   const signedIn = useStore((s) => s.signedIn);
   const enrolled = useStore((s) => s.enrolled);
@@ -22,7 +23,7 @@ export function LessonPage() {
   return <Reader key={lesson.id} course={course} lesson={lesson} />;
 }
 
-function Reader({ course, lesson }: { course: Course; lesson: Lesson }) {
+function Reader({ course, lesson }: { course: StudioCourse; lesson: Lesson }) {
   useDocumentTitle(lesson.title);
   const completed = useStore((s) => s.completed)[course.id];
   const progress = courseProgress(course, completed);

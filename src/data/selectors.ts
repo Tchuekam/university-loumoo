@@ -1,25 +1,37 @@
 /** Pure functions over catalogue and student data. Covered by tests/. */
 import { addDays, atTime, daysBetween, startOfDay } from './dates';
-import type { CatalogItem, ClassSlot, Course, Grade, Kind, Lesson, TermRecord } from './types';
+import type { CatalogItem, ClassSlot, Course, Grade, Kind, TermRecord } from './types';
 
 /* Course progress --------------------------------------------------------- */
+
+export interface Unit {
+  id: string;
+  title: string;
+}
 
 export interface Progress {
   done: number;
   total: number;
   percent: number;
-  next: Lesson | undefined;
+  next: Unit | undefined;
+}
+
+/** What a student works through: lessons in a studio course, chapters in a long-form one. */
+export function courseUnits(course: Course): Unit[] {
+  return course.format === 'library'
+    ? course.chapterIds.map((id, i) => ({ id, title: course.topics[i] ?? id }))
+    : course.modules.flatMap((m) => m.lessons);
 }
 
 export function courseProgress(course: Course, completed: readonly string[] | undefined): Progress {
-  const lessons = course.modules.flatMap((m) => m.lessons);
+  const units = courseUnits(course);
   const set = new Set(completed);
-  const done = lessons.filter((l) => set.has(l.id)).length;
+  const done = units.filter((u) => set.has(u.id)).length;
   return {
     done,
-    total: lessons.length,
-    percent: lessons.length === 0 ? 0 : Math.round((done / lessons.length) * 100),
-    next: lessons.find((l) => !set.has(l.id)),
+    total: units.length,
+    percent: units.length === 0 ? 0 : Math.round((done / units.length) * 100),
+    next: units.find((u) => !set.has(u.id)),
   };
 }
 
@@ -137,8 +149,9 @@ const kindWords: Record<Kind, string> = {
 
 function score(item: CatalogItem, terms: string[]): number {
   const title = normalise(item.title);
+  const taught = item.kind === 'course' && item.format === 'library' ? [item.discipline, ...item.topics] : [];
   const extra = normalise(
-    [item.summary, item.school ?? '', kindWords[item.kind], item.kind === 'opportunity' ? item.type : ''].join(' '),
+    [item.summary, item.school ?? '', kindWords[item.kind], item.kind === 'opportunity' ? item.type : '', ...taught].join(' '),
   );
   let total = 0;
   for (const term of terms) {
