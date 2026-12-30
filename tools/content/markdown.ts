@@ -132,11 +132,17 @@ export function renderMarkdown(source: string, chapter: number): Rendered {
       },
       table(token) {
         count.tables += 1;
-        const cell = (content: Tokens.TableCell, tag: 'th' | 'td') =>
-          `<${tag}${tag === 'th' ? ' scope="col"' : ''}>${this.parser.parseInline(content.tokens)}</${tag}>`;
-        const head = token.header.map((c) => cell(c, 'th')).join('');
-        const rows = token.rows.map((row) => `<tr>${row.map((c) => cell(c, 'td')).join('')}</tr>`).join('');
-        return `<div class="table-wrap" tabindex="0" role="region" aria-label="Table ${count.tables}"><table><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div>\n`;
+        // Three or more columns stack into one block per row on a narrow screen. Each cell then
+        // carries its column's name, and the roles keep the table readable to assistive technology
+        // whatever the layout.
+        const inline = (content: Tokens.TableCell) => this.parser.parseInline(content.tokens);
+        const labels = token.header.map((c) => inline(c).replace(/<[^>]+>/g, '').replace(/"/g, '&quot;'));
+        const head = token.header.map((c) => `<th scope="col" role="columnheader">${inline(c)}</th>`).join('');
+        const rows = token.rows
+          .map((row) => `<tr role="row">${row.map((c, i) => `<td role="cell" data-label="${labels[i]}">${inline(c)}</td>`).join('')}</tr>`)
+          .join('');
+        const stack = token.header.length >= 3 ? ' data-stack' : '';
+        return `<div class="table-wrap" tabindex="0" role="region" aria-label="Table ${count.tables}"><table role="table"${stack}><thead role="rowgroup"><tr role="row">${head}</tr></thead><tbody role="rowgroup">${rows}</tbody></table></div>\n`;
       },
       link({ href, tokens }) {
         const inner = this.parser.parseInline(tokens);

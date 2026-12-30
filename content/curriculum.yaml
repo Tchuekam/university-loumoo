@@ -15,7 +15,7 @@ computing:
   - { id: prompt-engineering, title: Prompt Engineering, level: 1, status: planned }
   - { id: ai-engineering, title: AI Engineering, level: 2, status: planned, after: [large-language-models] }
   - { id: rag-knowledge-systems, title: Retrieval and Knowledge Systems, level: 2, status: planned }
-  - { id: ai-agents, title: AI Agents and Agentic Systems, level: 3, status: draft, after: [programming-fundamentals, large-language-models] }
+  - { id: ai-agents, title: AI Agents and Agentic Systems, level: 3, status: published, after: [programming-fundamentals, large-language-models] }
   - { id: ai-automation, title: AI Automation, level: 2, status: planned }
   - { id: data-engineering, title: Data Engineering, level: 2, status: planned }
   - { id: ai-infrastructure, title: AI Infrastructure, level: 3, status: planned }

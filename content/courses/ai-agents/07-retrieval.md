@@ -154,10 +154,14 @@ The identifier matters as much as the text: it is what an answer will cite. Keep
 Keyword search finds passages that share words with the question. **BM25** is the ranking function that has served as the standard for decades, described in depth by Robertson and Zaragoza. For a query \(q\) and a passage \(d\) it adds up, over the query's words,
 
 $$
-\mathrm{score}(q,d) = \sum_{t \in q} \mathrm{IDF}(t) \cdot \frac{f_{t,d}\,(k_1+1)}{f_{t,d} + k_1 \left(1 - b + b \frac{|d|}{\mathrm{avgdl}}\right)}
+\mathrm{score}(q,d) = \sum_{t \in q} \mathrm{IDF}(t) \, \frac{f_{t,d}\,(k_1+1)}{f_{t,d} + k_1 L_d}
 $$
 
-Here \(f_{t,d}\) is how often word \(t\) occurs in the passage, \(|d|\) is the passage length and \(\mathrm{avgdl}\) the average length. \(\mathrm{IDF}(t)\) is larger for words found in few passages, so "plagiarism" counts for more than "the". The fraction rewards repeated occurrences with diminishing returns, and the length term stops long passages from winning merely by containing more words. Common settings are \(k_1\) between 1.2 and 2 and \(b\) about 0.75.
+$$
+L_d = 1 - b + b \, \frac{|d|}{\mathrm{avgdl}}
+$$
+
+Here \(f_{t,d}\) is how often word \(t\) occurs in the passage, \(|d|\) is the passage length and \(\mathrm{avgdl}\) the average length. \(\mathrm{IDF}(t)\) is larger for words found in few passages, so "plagiarism" counts for more than "the". The fraction rewards repeated occurrences with diminishing returns, and the length factor \(L_d\) stops long passages from winning merely by containing more words. Common settings are \(k_1\) between 1.2 and 2 and \(b\) about 0.75.
 
 ```python
 import math

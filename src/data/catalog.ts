@@ -205,7 +205,7 @@ export const programs: Program[] = [
     ],
     highlights: ['Real datasets from partner organisations', 'Model evaluation and fairness from year one', 'A public capstone presentation'],
     careers: ['Data analyst', 'Machine learning engineer', 'Product analyst', 'Researcher'],
-    courseIds: ['machine-learning', 'algorithms'],
+    courseIds: ['machine-learning', 'algorithms', 'ai-agents'],
   },
   {
     kind: 'program',

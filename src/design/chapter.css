@@ -212,6 +212,7 @@
 
 .table-wrap {
   overflow-x: auto;
+  container-type: inline-size;
 }
 
 .chapter table:not([class]),
@@ -238,6 +239,54 @@
   padding: var(--s-3) var(--s-4) var(--s-3) 0;
   border-bottom: 1px solid var(--line);
   vertical-align: top;
+}
+
+/* On a narrow screen a table of three or more columns reads as one block per row. */
+@container (max-width: 32rem) {
+  .chapter table[data-stack],
+  .chapter table[data-stack] tbody,
+  .chapter table[data-stack] tr,
+  .chapter table[data-stack] td {
+    display: block;
+  }
+
+  .chapter table[data-stack] thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .chapter table[data-stack] tr {
+    padding: var(--s-4) 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .chapter table[data-stack] tbody tr:first-child {
+    border-top: 1.5px solid var(--ink);
+  }
+
+  .chapter table[data-stack] td {
+    min-width: 0;
+    padding: var(--s-1) 0;
+    border: 0;
+  }
+
+  .chapter table[data-stack] td:first-child {
+    font-size: var(--text-m);
+    font-weight: 700;
+  }
+
+  .chapter table[data-stack] td:not(:first-child)::before {
+    display: block;
+    color: var(--ink-3);
+    font-size: var(--text-xs);
+    font-weight: 700;
+    content: attr(data-label);
+    /* Where supported, keep the visible label out of speech: the header already names the cell. */
+    content: attr(data-label) / '';
+  }
 }
 
 /* Callouts ----------------------------------------------------------------- */

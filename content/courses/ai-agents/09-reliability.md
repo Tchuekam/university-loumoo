@@ -154,7 +154,11 @@ The messages name the fault and, where possible, the offending item, because the
 Retry only what might succeed on another attempt: timeouts, lost connections and responses that say the service is overloaded or rate-limited. Wait longer each time, up to a cap, and choose the actual delay at random within that window. Randomness matters: when a service recovers, a thousand clients that all waited exactly four seconds would strike it together. The strategy known as **full jitter** draws the delay uniformly between zero and the exponential limit.
 
 $$
-\mathrm{delay}_n = \mathrm{random}\left(0,\ \min(\mathrm{cap},\ \mathrm{base} \cdot 2^{n})\right)
+L_n = \min(\mathrm{cap},\ \mathrm{base} \cdot 2^{n})
+$$
+
+$$
+\mathrm{delay}_n = \mathrm{random}(0,\ L_n)
 $$
 
 ```python

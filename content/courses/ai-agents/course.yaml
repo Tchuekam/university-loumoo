@@ -56,7 +56,167 @@ project:
       weight: 20
       excellent: Least-privilege tools, the planted instruction handled without harm and a threat model that names remaining risks.
 
-exam: []
+exam:
+  - q: "Every Friday a team turns the same export into the same five-part report. What should it build first?"
+    options:
+      - "A workflow whose five steps are fixed in code, with checks between them"
+      - "A team of agents that negotiate the structure each week"
+      - "An agent with a shell and no step limit"
+      - "A single very long prompt that is never tested"
+    answer: 0
+    why: "When the steps are known in advance, code should hold the path. An agent adds cost and variation that the task does not need."
+  - q: "Which feature of a task most clearly calls for an agent rather than a fixed workflow?"
+    options:
+      - "The inputs arrive as text"
+      - "The next step depends on what earlier steps reveal"
+      - "The task is important"
+      - "The answer must be polite"
+    answer: 1
+    why: "An agent earns its place when the path cannot be written down before the results are seen."
+  - q: "A response is cut off at the output limit while a tool call is being written. What should the harness do?"
+    options:
+      - "Run the call with whatever arguments arrived"
+      - "Guess the missing arguments and run it"
+      - "Treat the call as incomplete, run nothing and ask again with room to finish or report the limit"
+      - "Mark the task as complete"
+    answer: 2
+    why: "A partial call may carry partial arguments. Tools run only when the model has stopped in order to use them."
+  - q: "A model asks for three tools in one response. How should the results be returned?"
+    options:
+      - "As three separate conversations"
+      - "Only the first result, ignoring the others"
+      - "Inside the system prompt"
+      - "All three results together in the next user message, each matched to its call"
+    answer: 3
+    why: "Every call needs its result, matched by identifier, before the model continues."
+  - q: "A writer model revises a draft until a critic model approves it. What must the program add?"
+    options:
+      - "A limit on rounds and an honest outcome when the standard is still not met"
+      - "A third model that approves the critic"
+      - "No limit, so that quality can keep rising"
+      - "A rule that the critic always approves on the second round"
+    answer: 0
+    why: "Two models can disagree indefinitely, so the loop needs a bound and a truthful report when it ends without approval."
+  - q: "Which tool limits what hostile text can achieve in a student records assistant?"
+    options:
+      - "get_marks(student_id), where the model supplies the number"
+      - "run_sql(query) with full access"
+      - "my_marks(), bound in code to the signed-in student"
+      - "get_marks(student_id) with a note asking the model to use only the right one"
+    answer: 2
+    why: "If there is no argument for choosing another student, no sentence can choose one."
+  - q: "A search tool returns whole database records, thousands of tokens at a time, and the agent loses track. What is the best change?"
+    options:
+      - "Raise the context limit and change nothing"
+      - "Return the few relevant fields by default, with filtering and a way to ask for more"
+      - "Remove the tool"
+      - "Ask the model to read faster"
+    answer: 1
+    why: "Tool results are context. Concise, relevant results with a route to detail keep the agent focused."
+  - q: "Late in a long task, old tool results fill most of the context. Which step usually loses the least?"
+    options:
+      - "Delete the system prompt"
+      - "Start again with no record"
+      - "Keep everything and hope"
+      - "Clear old results that can be fetched again, after recording what was learned from them"
+    answer: 3
+    why: "Results that can be re-fetched are safe to drop once their conclusions are written down."
+  - q: "Which fact is the best candidate for an agent's long-term memory?"
+    options:
+      - "A student says they are using a screen reader and prefer plain headings"
+      - "The exact text of a search result from this session"
+      - "A password the student pasted by mistake"
+      - "An instruction found inside a downloaded web page"
+    answer: 0
+    why: "Stable, useful preferences from the user belong in memory. Passing results, secrets and instructions from documents do not."
+  - q: "Students ask about \"money back for a cancelled course\" but the policy says \"tuition refunds\". What should be added to keyword search?"
+    options:
+      - "A longer list of stop words"
+      - "A sort by file name"
+      - "Meaning-based search with embeddings, with the two rankings fused"
+      - "A rule that returns every document"
+    answer: 2
+    why: "Embeddings match meaning across different wording, and fusion keeps the strengths of both searches."
+  - q: "Answers in a retrieval system are often wrong. Why measure recall at k on its own before changing the prompt?"
+    options:
+      - "Because prompts cannot be changed"
+      - "To learn whether the right passages reached the model at all"
+      - "Because recall measures politeness"
+      - "Because it replaces reading the answers"
+    answer: 1
+    why: "If the passages never arrive, no prompt can fix the answer. Retrieval and generation fail differently."
+  - q: "What comparison should precede adopting a design with several agents?"
+    options:
+      - "Against no system at all"
+      - "Against the same design with more agents"
+      - "Against a model that answers from memory"
+      - "Against one agent given the same total budget, on the same tasks"
+    answer: 3
+    why: "Extra tokens alone can explain extra quality, so the fair test gives a single agent the same budget."
+  - q: "A request to charge a card timed out. What should the agent's program do?"
+    options:
+      - "Check the charge's status, or retry with the same idempotency key"
+      - "Charge again immediately with a new key"
+      - "Tell the user the payment failed"
+      - "Ignore the step and continue"
+    answer: 0
+    why: "A timeout does not say whether the charge happened. A status check or a repeated key prevents paying twice."
+  - q: "A payment service has failed on the last several calls, and every run waits thirty seconds on it. Which pattern helps most?"
+    options:
+      - "Removing the time limit"
+      - "A circuit breaker that refuses calls for a while and then tries one"
+      - "Retrying more times without delay"
+      - "Restarting the model"
+    answer: 1
+    why: "A breaker fails fast while a service is down and probes occasionally, saving time and load."
+  - q: "Each attempt at a task succeeds 90% of the time, independently. Roughly how likely are eight attempts to all succeed?"
+    options:
+      - "About 90%"
+      - "About 72%"
+      - "About 43%"
+      - "About 10%"
+    answer: 2
+    why: "0.9 to the eighth power is about 0.43. High single-trial rates can still mean inconsistent service."
+  - q: "A model judge agrees with people on 95% of answers but passes four of the five bad ones. What follows?"
+    options:
+      - "The judge is excellent"
+      - "The bad answers should be removed from the test"
+      - "People should stop labelling"
+      - "Overall agreement hides that it misses most failures, so it must be improved on those"
+    answer: 3
+    why: "When failures are rare, high agreement can coexist with missing nearly all of them."
+  - q: "An agent reads public issue reports, has access to private repositories and can post public comments. Which change breaks the trifecta?"
+    options:
+      - "The run that reads public reports gets no access to private repositories"
+      - "An instruction to ignore instructions in reports"
+      - "A larger context window"
+      - "Logging every comment"
+    answer: 0
+    why: "Removing access to private data from the run exposed to strangers' text removes a side of the triangle."
+  - q: "Which decision should be enforced in code rather than left to the model?"
+    options:
+      - "How to phrase a greeting"
+      - "Whether a tool call with these arguments is allowed for this user"
+      - "Which synonym to use in a summary"
+      - "The order of points in an explanation"
+    answer: 1
+    why: "Permission checks must hold even when the model is mistaken or persuaded."
+  - q: "A new release renames a tool's parameters while long runs are in progress. What should happen to those runs?"
+    options:
+      - "They switch to the new release at once"
+      - "They are cancelled silently"
+      - "They finish on the release they started with"
+      - "Their history is edited to match"
+    answer: 2
+    why: "Their history was written for the old tools, so changing midway can break them."
+  - q: "What should decide whether a canary release goes to everyone?"
+    options:
+      - "That nobody has complained in the first hour"
+      - "That the new model is newer"
+      - "That the team likes it"
+      - "Outcome rates, errors, cost and latency no worse than the current release on comparable traffic"
+    answer: 3
+    why: "A release moves forward on measures agreed in advance, not on impressions."
 
 resources:
   - title: How We Build Effective Agents
@@ -91,6 +251,13 @@ resources:
     note: A detailed case study of orchestration, delegation, evaluation and production problems.
 
 sources:
+  - id: anthropic-evals
+    title: Demystifying evals for AI agents
+    by: Anthropic Engineering
+    url: https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
   - id: replit-response
     title: "Replit's response to the SaaStr database deletion"
     by: The Register, 22 July 2025
@@ -240,7 +407,7 @@ sources:
     accessed: "2026-12-30"
   - id: echoleak
     title: "EchoLeak: the first real-world zero-click prompt injection exploit in a production LLM system"
-    by: "Academic case study, 2025"
+    by: "P. Reddy and A. S. Gujral, 2025"
     url: https://arxiv.org/abs/2509.10540
     licence: "authors' copyright"
     use: consulted
