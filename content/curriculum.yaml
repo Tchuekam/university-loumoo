@@ -58,7 +58,7 @@ business:
   - { id: business-scaling, title: Scaling a Business, level: 3, status: planned }
 
 sales:
-  - { id: b2b-sales, title: B2B Sales, level: 2, status: planned }
+  - { id: b2b-sales, title: B2B Sales, level: 2, status: published }
   - { id: prospecting, title: Prospecting, level: 1, status: planned }
   - { id: negotiation, title: Negotiation, level: 2, status: planned, covers: [Negotiation Psychology] }
   - { id: closing, title: Closing, level: 2, status: planned }
