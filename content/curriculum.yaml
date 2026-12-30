@@ -46,7 +46,7 @@ infrastructure:
   - { id: reliability-engineering, title: Reliability Engineering and Operations, level: 3, status: planned, covers: [Technical Operations] }
 
 business:
-  - { id: entrepreneurship, title: Entrepreneurship, level: 1, status: planned }
+  - { id: entrepreneurship, title: Entrepreneurship, level: 1, status: published }
   - { id: startup-creation, title: Startup Creation, level: 2, status: planned, after: [entrepreneurship] }
   - { id: digital-business-models, title: Digital Business Models, level: 2, status: planned }
   - { id: african-digital-economy, title: The African Digital Economy, level: 1, status: planned }
