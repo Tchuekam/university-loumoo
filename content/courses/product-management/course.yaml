@@ -1,0 +1,575 @@
+code: PRD 201
+title: Product Management
+school: design
+discipline: Product Management
+level: Intermediate
+motif: blocks
+summary: Find out what is worth building, choose it with evidence, and bring it safely to the people who need it.
+
+description:
+  - Product management is the work of deciding what a team should build and why, and of checking afterwards whether it made a difference. This course follows one invented product from a manager's first week to a public launch, a seat reservation service for a coach company on the road between Douala and Yaoundé, whose passengers queue on Fridays while coaches leave half empty midweek.
+  - You learn to research users, frame problems, set a strategy, choose measures with guardrails and test risky assumptions before building. You then turn decisions into requirements, deliver with designers and engineers, release in stages, run experiments, bring stakeholders with you and protect the privacy and access of the people the product serves. The exercises and the final project use a problem of your own.
+
+prerequisites:
+  - No programming is needed. The short examples in Python are explained, and reading them is enough.
+  - Familiarity with using digital services, and curiosity about how they are made.
+  - The Entrepreneurship course is useful background for the chapters on research and testing, though not required.
+
+outcomes:
+  - Research users through interviews, observation and records, and state findings apart from interpretations.
+  - Frame problems and opportunities, compare solutions, including ones without software, and choose with stated evidence.
+  - Set a strategy and measures that reflect customer value, with guardrails against harmful shortcuts.
+  - Test the riskiest assumptions with prototypes, manual trials, usability tests and controlled experiments.
+  - Prioritise work, write testable requirements and plan delivery with designers and engineers.
+  - Launch in stages with limits for pausing, communicate with stakeholders and make decisions visible.
+  - Protect personal data, design for accessibility and refuse manipulative patterns.
+
+project:
+  title: From problem to first release
+  hours: 30
+  brief: |
+    Choose a real problem you can observe and study without harm, such as booking, paying, queuing or finding
+    information in a school, a clinic, a market, a transport service or a small business you know. Get permission
+    before observing or interviewing, and keep personal details out of your notes unless they are needed.
+
+    Research it with at least five people or five hours of observation. State the problem and an outcome, map
+    opportunities and solutions, and choose one with your evidence set out. Test the riskiest assumption with the
+    cheapest method that can answer it, having written your success criterion first. Then plan the first slice:
+    priorities, a roadmap, acceptance criteria for the unhappy paths, a staged rollout with limits and a short
+    harm review.
+
+    Hand in a short product file and a one-page decision document that asks a named decision maker to approve or
+    stop the next step. Building software is not required.
+  deliverables:
+    - Research notes and findings, with observations kept apart from interpretations.
+    - A problem statement, an opportunity solution tree and a one-page strategy with what you will not do.
+    - Measures with at least one guardrail, and the record of your test, including its success criterion and result.
+    - A prioritised roadmap and acceptance criteria for the first slice, including failures.
+    - A rollout plan with limits and fallback, a privacy and accessibility review and a one-page decision document.
+  rubric:
+    - criterion: Research and problem framing
+      weight: 20
+      excellent: Findings come from real observation and interviews, and the problem names who, when, the obstacle and the cost.
+    - criterion: Strategy and measurement
+      weight: 15
+      excellent: The strategy makes clear choices and exclusions, and measures reflect customer value with working guardrails.
+    - criterion: Evidence from testing
+      weight: 20
+      excellent: The riskiest assumption is tested with a fitting method against a criterion set in advance, and the result is read honestly.
+    - criterion: Prioritisation and requirements
+      weight: 20
+      excellent: Order reflects value, effort and dependencies, and criteria are testable and cover states and failures.
+    - criterion: Rollout and responsibility
+      weight: 15
+      excellent: Release is staged with limits and fallback, and privacy, accessibility and harms have actions and owners.
+    - criterion: Communication
+      weight: 10
+      excellent: The decision document is short, plain, sets out options and evidence and makes a clear request.
+
+exam:
+  - q: "A team ships a new feature on time, but nothing changes for users. What does this show?"
+    options:
+      - "Users are to blame"
+      - "The team should have shipped faster"
+      - "An output was delivered without the intended outcome"
+      - "The outcome was too specific"
+    answer: 2
+    why: "Outputs can be complete while the change they were meant to cause never happens."
+  - q: "Which is a viability risk?"
+    options:
+      - "Users cannot find the button"
+      - "The fee paid to a payment provider exceeds the margin on each sale"
+      - "Users do not want the service"
+      - "Engineers lack experience with the database"
+    answer: 1
+    why: "Viability concerns whether the solution works for the organisation."
+  - q: "Why is a workaround valuable to a researcher?"
+    options:
+      - "It shows users break rules"
+      - "It proves the current product is perfect"
+      - "It shows a need strong enough that people spend effort on it"
+      - "It saves the team from interviewing"
+    answer: 2
+    why: "Effort already spent is evidence that the need is real."
+  - q: "Which note is a finding rather than an implication?"
+    options:
+      - "We should build a shared seat list"
+      - "The team ought to hire a clerk"
+      - "Twice in an hour, passengers asked whether a coach was full and then left"
+      - "Passengers need an application"
+    answer: 2
+    why: "It states a pattern observed, without proposing what to do."
+  - q: "What sits at the top of an opportunity solution tree?"
+    options:
+      - "The newest solution"
+      - "The outcome the team wants"
+      - "The list of features"
+      - "The budget"
+    answer: 1
+    why: "Opportunities and solutions are arranged under the outcome they serve."
+  - q: "About 85 passengers leave the queue on an average Friday and a fare is 5,000 francs. What is the most that could be at stake in a day?"
+    options:
+      - "42,500 francs"
+      - "425,000 francs"
+      - "4,250,000 francs"
+      - "17,000 francs"
+    answer: 1
+    why: "85 multiplied by 5,000 is 425,000; the figure is an upper bound."
+  - q: "Which statement is part of a guiding policy rather than a goal?"
+    options:
+      - "Sell 10 percent more tickets"
+      - "Become the best company"
+      - "Make travel certain for frequent travellers using phones they already have"
+      - "Release by June"
+    answer: 2
+    why: "It describes the approach chosen to deal with the difficulty."
+  - q: "What should accompany the retirement of a feature that people depend on?"
+    options:
+      - "Notice, a way to keep or export their data and clear reasons"
+      - "A higher price"
+      - "A new logo"
+      - "Silence, to avoid complaints"
+    answer: 0
+    why: "How a product is ended is part of the decision."
+  - q: "Which is a leading measure for a subscription service?"
+    options:
+      - "Number of accounts ever created"
+      - "Last year's total revenue"
+      - "Profit after tax"
+      - "The share of new users who return in their first week"
+    answer: 3
+    why: "Early return behaviour suggests what later retention and revenue will be."
+  - q: "Why should a team pair a target with a guardrail?"
+    options:
+      - "To catch ways of meeting it that cause harm"
+      - "To make the target easier"
+      - "To avoid measuring"
+      - "To replace the target"
+    answer: 0
+    why: "Any measure can be met in damaging ways unless limits are watched."
+  - q: "What is the main advantage of a concierge test?"
+    options:
+      - "It needs no customers"
+      - "It shows whether people will pay and what delivering the service involves, before software exists"
+      - "It hides the manual work from users"
+      - "It proves the software will scale"
+    answer: 1
+    why: "Delivering by hand yields real payments and practical lessons cheaply."
+  - q: "A usability test finds that one of five participants cannot finish the task at all. How should it be treated?"
+    options:
+      - "Ignore it, since only one person failed"
+      - "As a serious problem, because it stops someone completing the task"
+      - "Replace the participant"
+      - "Count it as success"
+    answer: 1
+    why: "Severity matters as well as frequency."
+  - q: "Which statement about RICE is correct?"
+    options:
+      - "The score replaces the need to check dependencies"
+      - "A higher effort raises the score"
+      - "Confidence is added to the score"
+      - "A score divides reach times impact times confidence by effort"
+    answer: 3
+    why: "Effort is the divisor and dependencies must still be considered separately."
+  - q: "What is a sensible way to show work that is far in the future?"
+    options:
+      - "As dated promises with detailed features"
+      - "As a list of tasks with daily dates"
+      - "By leaving the whole roadmap out"
+      - "As outcomes in a later column, stated as not yet committed"
+    answer: 3
+    why: "Certainty falls with distance, and the roadmap should say so."
+  - q: "A user story cannot be estimated at all. What does INVEST suggest?"
+    options:
+      - "Approve it anyway"
+      - "Clarify or split it until the team can put bounds on it"
+      - "Give it the highest priority"
+      - "Remove all acceptance criteria"
+    answer: 1
+    why: "A good story is estimable and small."
+  - q: "Which is the best acceptance criterion for a late payment?"
+    options:
+      - "If payment arrives after the hold expires, the fare is refunded within one day and a message offers the next coach with seats"
+      - "The system must not be confused"
+      - "Payments are never late"
+      - "Late payments should be handled well"
+    answer: 0
+    why: "It names the trigger, the action and a time limit."
+  - q: "A team finishes two items a week and has eight in progress. What is the average cycle time if this is stable?"
+    options:
+      - "4 weeks"
+      - "2 weeks"
+      - "6 weeks"
+      - "16 weeks"
+    answer: 0
+    why: "By Little's law, eight divided by two is four weeks."
+  - q: "What is the interest on technical debt?"
+    options:
+      - "The money borrowed from a bank"
+      - "The salary of the engineers"
+      - "The extra effort that disorder or shortcuts add to later changes"
+      - "The licence fee"
+    answer: 2
+    why: "Changes take longer because of the debt, which is the cost of not yet repaying it."
+  - q: "What should be agreed before a staged rollout begins?"
+    options:
+      - "What would pause or reverse it and who decides"
+      - "That nothing will be measured"
+      - "Only the date of the public announcement"
+      - "That every user receives it at once"
+    answer: 0
+    why: "Agreed limits allow quick action."
+  - q: "A status page says the service is running, yet confirmation messages arrive an hour late. What does this show?"
+    options:
+      - "Monitoring is unnecessary"
+      - "Users are impatient"
+      - "Servers never fail"
+      - "Monitoring should measure what users experience, not only whether servers run"
+    answer: 3
+    why: "A healthy server can still deliver a broken experience."
+  - q: "A test with 200 reservations per group shows no clear difference between two reminder wordings. What is the best reading?"
+    options:
+      - "Testing never works"
+      - "The wordings are exactly equal"
+      - "The first wording is better"
+      - "The sample may be far too small to detect a modest difference, so nothing has been proved either way"
+    answer: 3
+    why: "Absence of a clear difference in a small sample is weak evidence of no effect."
+  - q: "Twenty metrics are checked after an experiment and one improves. Why be cautious?"
+    options:
+      - "With many metrics, one is likely to move by chance"
+      - "Metrics never move"
+      - "Improvements are always false"
+      - "Only revenue can be measured"
+    answer: 0
+    why: "Multiple comparisons raise the chance of a false find, so the primary metric is named in advance."
+  - q: "Which is the best first response to an agency manager who objects to reservations?"
+    options:
+      - "Overrule her with the director's support"
+      - "Launch without telling her"
+      - "Ask what would go wrong from her point of view and look for a design that meets that concern"
+      - "Send her the technical specification"
+    answer: 2
+    why: "Behind a position there is usually an interest that design can often serve."
+  - q: "In the working backwards method, what is written first?"
+    options:
+      - "The database design"
+      - "A press release and questions that explain what the customer gets and why it matters"
+      - "The job descriptions"
+      - "A sales forecast"
+    answer: 1
+    why: "A plain announcement tests whether the idea is clear and worthwhile."
+  - q: "Which booking design respects data minimisation and consent?"
+    options:
+      - "Keep all records forever in case they are useful"
+      - "Require an identity number and marketing consent to reserve"
+      - "Pre-tick the offers box"
+      - "Collect only what the journey needs, and ask separately, optionally, about offers"
+    answer: 3
+    why: "Purpose limits collection, and consent for marketing should be separate and free."
+  - q: "Which is an accessibility improvement for passengers with basic handsets?"
+    options:
+      - "Put instructions only in an image"
+      - "Shorten every time limit"
+      - "Short plain messages, key information first, with a way to speak to a person"
+      - "Require a smartphone application"
+    answer: 2
+    why: "Messages that work on any phone and a human route serve more people."
+
+resources:
+  - title: "Build a tower, build a team"
+    url: https://www.ted.com/talks/tom_wujec_build_a_tower_build_a_team
+    by: Tom Wujec, TED
+    kind: Video
+    note: A short talk on why teams that try and revise early beat teams that plan once.
+  - title: Customers are not the source of innovation
+    url: https://businessofsoftware.org/talks/customers-are-not-the-source-of-innovation/
+    by: Marty Cagan, Business of Software
+    kind: Video
+    note: A talk on why discovery should focus on problems rather than customers' proposed solutions.
+  - title: The Mom Test
+    url: https://momtestbook.com/
+    by: Rob Fitzpatrick
+    kind: Book
+    note: A practical guide to customer conversations that do not flatter your idea.
+  - title: Continuous Discovery Habits
+    url: https://www.producttalk.org/continuous-discovery-habits-book/
+    by: Teresa Torres
+    kind: Book
+    note: Weekly discovery habits for product teams, including opportunity solution trees.
+  - title: The Scrum Guide
+    url: https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-US.pdf
+    by: Ken Schwaber and Jeff Sutherland
+    kind: Reference
+    note: The short official definition of Scrum.
+  - title: Agile delivery, Service Manual
+    url: https://www.gov.uk/service-manual/agile-delivery/agile-government-services-introduction
+    by: GOV.UK
+    kind: Reference
+    note: How public digital services move from discovery to live, free to read.
+  - title: Stages of the new product development process
+    url: https://openstax.org/books/principles-marketing/pages/10-2-stages-of-the-new-product-development-process
+    by: OpenStax, Principles of Marketing
+    kind: Reading
+    note: A free textbook section that sets product development in a marketing frame.
+
+sources:
+  - id: svpg-risks
+    title: Product risk taxonomies
+    by: Marty Cagan, Silicon Valley Product Group
+    url: https://svpg.com/product-risk-taxonomies
+    licence: © SVPG
+    use: consulted
+    accessed: "2026-12-30"
+  - id: torres-cd
+    title: Continuous Discovery Habits
+    by: Teresa Torres, Product Talk
+    url: https://www.producttalk.org/continuous-discovery-habits-book/
+    licence: © Product Talk
+    use: consulted
+    accessed: "2026-12-30"
+  - id: torres-ost
+    title: "Opportunity solution trees: visualize your discovery to stay aligned and drive outcomes"
+    by: Teresa Torres, Product Talk
+    url: https://www.producttalk.org/opportunity-solution-trees/
+    licence: © Product Talk
+    use: consulted
+    accessed: "2026-12-30"
+  - id: gov-discovery
+    title: How the discovery phase works
+    by: Government Digital Service, GOV.UK Service Manual
+    url: https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works
+    licence: Open Government Licence v3.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: gov-alpha
+    title: How the alpha phase works
+    by: Government Digital Service, GOV.UK Service Manual
+    url: https://www.gov.uk/service-manual/agile-delivery/how-the-alpha-phase-works
+    licence: Open Government Licence v3.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: gov-beta
+    title: How the beta phase works
+    by: Government Digital Service, GOV.UK Service Manual
+    url: https://www.gov.uk/service-manual/agile-delivery/how-the-beta-phase-works
+    licence: Open Government Licence v3.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: hbr-jtbd
+    title: Know your customers' jobs to be done
+    by: Clayton Christensen, Taddy Hall, Karen Dillon and David Duncan, Harvard Business Review
+    url: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done
+    licence: © Harvard Business School Publishing
+    use: consulted
+    accessed: "2026-12-30"
+  - id: hbs-milkshake
+    title: Clay Christensen's milkshake marketing
+    by: HBS Working Knowledge
+    url: https://www.library.hbs.edu/working-knowledge/clay-christensens-milkshake-marketing
+    licence: © President and Fellows of Harvard College
+    use: consulted
+    accessed: "2026-12-30"
+  - id: hughes-lonie
+    title: "M-PESA: mobile money for the unbanked"
+    by: Nick Hughes and Susie Lonie, Innovations, MIT Press (2007)
+    url: https://ideas.repec.org/a/tpr/inntgg/v2y2007i1-2p63-81.html
+    licence: © MIT Press
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mckinsey-rumelt
+    title: The perils of bad strategy
+    by: Richard Rumelt, McKinsey Quarterly (2011)
+    url: https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-perils-of-bad-strategy
+    licence: © McKinsey & Company
+    use: consulted
+    accessed: "2026-12-30"
+  - id: google-reader
+    title: A second spring of cleaning
+    by: Urs Hölzle, Google
+    url: https://blog.google/topics/inside-google/a-second-spring-of-cleaning/
+    licence: © Google
+    use: consulted
+    accessed: "2026-12-30"
+  - id: amplitude-nsm
+    title: North Star Playbook
+    by: Amplitude
+    url: https://amplitude.com/books/north-star/about-north-star-framework
+    licence: © Amplitude
+    use: consulted
+    accessed: "2026-12-30"
+  - id: heart
+    title: "Measuring the user experience on a large scale: user-centered metrics for web applications"
+    by: Kerry Rodden, Hilary Hutchinson and Xin Fu, CHI 2010
+    url: https://research.google/pubs/pub36299/
+    licence: © ACM
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rework-okr
+    title: "Guide: set goals with OKRs"
+    by: Google re:Work
+    url: https://rework.withgoogle.com/en/guides/set-goals-with-okrs
+    licence: © Google
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cfpb-wells
+    title: Consumer Financial Protection Bureau fines Wells Fargo $100 million
+    by: Consumer Financial Protection Bureau
+    url: https://www.consumerfinance.gov/archive/newsroom/consumer-financial-protection-bureau-fines-wells-fargo-100-million-widespread-illegal-practice-secretly-opening-unauthorized-accounts/
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: nng-five
+    title: Why you only need to test with 5 users
+    by: Jakob Nielsen, Nielsen Norman Group
+    url: https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/
+    licence: © Nielsen Norman Group
+    use: consulted
+    accessed: "2026-12-30"
+  - id: wand-butterfly
+    title: "The butterfly did it: the aberrant vote for Buchanan in Palm Beach County, Florida"
+    by: Jonathan Wand and others, American Political Science Review (2001)
+    url: https://www.cambridge.org/core/journals/american-political-science-review/article/butterfly-did-it-the-aberrant-vote-for-buchanan-in-palm-beach-county-florida/90253BB8ADFD43F862FCBFA4F0BF00A3
+    licence: © American Political Science Association
+    use: consulted
+    accessed: "2026-12-30"
+  - id: intercom-rice
+    title: "RICE: simple prioritization for product managers"
+    by: Sean McBride, Intercom
+    url: https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/
+    licence: © Intercom
+    use: consulted
+    accessed: "2026-12-30"
+  - id: kano-wiki
+    title: Kano model
+    by: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Kano_model
+    licence: CC BY-SA 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: netflix-recs
+    title: "Netflix recommendations: beyond the 5 stars (part 1)"
+    by: Xavier Amatriain and Justin Basilico, Netflix Technology Blog (2012)
+    url: https://netflixtechblog.com/netflix-recommendations-beyond-the-5-stars-part-1-55838468f429
+    licence: © Netflix
+    use: consulted
+    accessed: "2026-12-30"
+  - id: invest-agile
+    title: INVEST
+    by: Agile Alliance glossary
+    url: https://agilealliance.org/glossary/invest
+    licence: © Agile Alliance
+    use: consulted
+    accessed: "2026-12-30"
+  - id: nasa-mco
+    title: Mars Climate Orbiter mishap investigation board phase I report
+    by: NASA
+    url: https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: wcag22
+    title: Web Content Accessibility Guidelines (WCAG) 2.2
+    by: World Wide Web Consortium
+    url: https://www.w3.org/TR/WCAG22/
+    licence: W3C Document License
+    use: consulted
+    accessed: "2026-12-30"
+  - id: scrum-guide
+    title: The Scrum Guide (2020)
+    by: Ken Schwaber and Jeff Sutherland
+    url: https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-US.pdf
+    licence: CC BY-SA 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: kanban-guide
+    title: The Kanban Guide (May 2025)
+    by: Kanban Guides
+    url: https://kanbanguides.org/the-kanban-guide/2025.5/pdf/kanban-guide.v2025.5.en.pdf
+    licence: CC BY-SA 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: fowler-debt
+    title: Technical debt
+    by: Martin Fowler
+    url: https://martinfowler.com/bliki/TechnicalDebt.html
+    licence: © Martin Fowler
+    use: consulted
+    accessed: "2026-12-30"
+  - id: gao-694
+    title: "Healthcare.gov: ineffective planning and oversight practices underscore the need for improved contract management (GAO-14-694)"
+    by: US Government Accountability Office
+    url: https://www.gao.gov/products/gao-14-694
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: gao-238
+    title: "Healthcare.gov: CMS has taken steps to address problems, but needs to further implement system development best practices (GAO-15-238)"
+    by: US Government Accountability Office
+    url: https://www.gao.gov/assets/gao-15-238.pdf
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: hodgson-toggles
+    title: Feature toggles (aka feature flags)
+    by: Pete Hodgson, martinfowler.com
+    url: https://martinfowler.com/articles/feature-toggles.html
+    licence: © Martin Fowler
+    use: consulted
+    accessed: "2026-12-30"
+  - id: crowdstrike-rca
+    title: "Channel File 291 incident: root cause analysis is available"
+    by: CrowdStrike
+    url: https://www.crowdstrike.com/en-us/blog/channel-file-291-rca-available/
+    licence: © CrowdStrike
+    use: consulted
+    accessed: "2026-12-30"
+  - id: msft-outage
+    title: Helping our customers through the CrowdStrike outage
+    by: Microsoft
+    url: https://blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage/
+    licence: © Microsoft
+    use: consulted
+    accessed: "2026-12-30"
+  - id: kohavi-thomke
+    title: The surprising power of online experiments
+    by: Ron Kohavi and Stefan Thomke, Harvard Business Review (2017)
+    url: https://exp-platform.com/hbr-the-surprising-power-of-online-experiments/
+    licence: © Harvard Business School Publishing
+    use: consulted
+    accessed: "2026-12-30"
+  - id: miller-ab
+    title: How not to run an A/B test
+    by: Evan Miller
+    url: https://www.evanmiller.org/how-not-to-run-an-ab-test.html
+    licence: © Evan Miller
+    use: consulted
+    accessed: "2026-12-30"
+  - id: vogels-backwards
+    title: Working backwards
+    by: Werner Vogels, All Things Distributed (2006)
+    url: https://www.allthingsdistributed.com/2006/11/working_backwards.html
+    licence: © Werner Vogels
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cm-law
+    title: Data protection laws in Cameroon
+    by: DLA Piper, Data Protection Laws of the World
+    url: https://www.dlapiperdataprotection.com/index.html?t=law&c=CM
+    licence: © DLA Piper
+    use: consulted
+    accessed: "2026-12-30"
+  - id: lex-cm
+    title: "Data protection law in Cameroon: key compliance rules"
+    by: LEX Africa
+    url: https://lexafrica.com/2025/10/cameroon-data-protection-law-compliance/
+    licence: © LEX Africa
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ftc-amazon
+    title: FTC secures historic $2.5 billion settlement against Amazon
+    by: Federal Trade Commission
+    url: https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-secures-historic-25-billion-settlement-against-amazon
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"

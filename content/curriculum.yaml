@@ -100,7 +100,7 @@ design:
   - { id: design-systems, title: Design Systems, level: 3, status: planned }
   - { id: prototyping, title: Prototyping, level: 2, status: planned }
   - { id: user-psychology, title: User Psychology, level: 2, status: planned }
-  - { id: product-management, title: Product Management, level: 2, status: planned }
+  - { id: product-management, title: Product Management, level: 2, status: published }
   - { id: product-strategy, title: Product Strategy, level: 3, status: planned, after: [product-management] }
   - { id: digital-product-development, title: Digital Product Development, level: 2, status: planned }
 
