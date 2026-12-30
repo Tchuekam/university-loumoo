@@ -21,7 +21,7 @@ export function StudentCard({ program, photo }: { program: string; photo: string
               <Mark size={22} inverted />
               Loumoo University
             </span>
-            <span>Student</span>
+            <span>Student · Sample</span>
           </div>
           <div className={styles.identity}>
             <Avatar name={demoStudent.name} photo={photo} size={64} />
