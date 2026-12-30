@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" data-theme="system">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>LOUMOO University</title>
+    <meta name="description" content="Discover programs, follow your courses and manage your student life at LOUMOO University." />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <script>
+      // Apply the saved appearance before first paint so dark mode never flashes.
+      try {
+        var saved = JSON.parse(localStorage.getItem('loumoo-university:v1') || '{}');
+        if (saved.prefs && saved.prefs.theme) document.documentElement.dataset.theme = saved.prefs.theme;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

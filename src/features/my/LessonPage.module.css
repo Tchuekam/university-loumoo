@@ -1,0 +1,134 @@
+.reader {
+  max-width: calc(40rem + var(--gutter) * 2);
+  margin: 0 auto;
+  padding: 0 var(--gutter) calc(var(--bottom-space) + 7rem);
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  gap: var(--s-4);
+  padding-top: calc(var(--s-4) + env(safe-area-inset-top, 0px));
+}
+
+.where {
+  display: grid;
+  flex: 1;
+  gap: var(--s-2);
+  min-width: 0;
+}
+
+.where p {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+  padding-top: var(--s-8);
+}
+
+.idea {
+  margin: var(--s-3) 0 var(--s-4);
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  line-height: 1.45;
+}
+
+.points {
+  display: grid;
+  gap: var(--s-4);
+  counter-reset: point;
+}
+
+.points li {
+  display: grid;
+  grid-template-columns: 2rem 1fr;
+  gap: var(--s-3);
+  font-size: var(--text-l);
+  line-height: 1.55;
+  color: var(--ink-2);
+  counter-increment: point;
+}
+
+.points li::before {
+  content: counter(point);
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: var(--paper-2);
+  font-size: var(--text-s);
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.practice {
+  display: grid;
+  gap: var(--s-2);
+  margin-top: var(--s-5);
+  padding: var(--s-5);
+  border-radius: var(--r-m);
+  background: var(--accent-soft);
+  font-size: var(--text-l);
+}
+
+.pager {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s-4);
+  margin-top: var(--s-6);
+  padding-top: var(--s-4);
+  border-top: 1px solid var(--line);
+}
+
+.pager a {
+  display: flex;
+  flex-direction: column;
+  font-weight: 640;
+  line-height: 1.35;
+}
+
+.forward {
+  align-items: flex-end;
+  text-align: right;
+}
+
+.actionBar {
+  position: fixed;
+  z-index: 15;
+  inset: auto 0 var(--bottom-space) 0;
+  padding: var(--s-3) var(--gutter);
+  border-top: 1px solid var(--line);
+  background: var(--bar);
+  -webkit-backdrop-filter: blur(20px) saturate(1.4);
+  backdrop-filter: blur(20px) saturate(1.4);
+}
+
+.actionBar > * {
+  max-width: 34rem;
+  margin-inline: auto;
+}
+
+:global(html):has(.actionBar) {
+  --toast-lift: 4.5rem;
+}
+
+@media (min-width: 64rem) {
+  .actionBar {
+    position: static;
+    margin-top: var(--s-7);
+    padding: 0;
+    border: 0;
+    background: none;
+    backdrop-filter: none;
+  }
+
+  :global(html):has(.actionBar) {
+    --toast-lift: 0px;
+  }
+}

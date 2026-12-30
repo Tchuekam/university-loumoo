@@ -1,0 +1,146 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-2);
+  border-radius: var(--r-pill);
+  font-weight: 640;
+  letter-spacing: -0.005em;
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+  transition:
+    transform var(--dur-1) var(--ease-out),
+    background-color var(--dur-2) var(--ease-out),
+    opacity var(--dur-2);
+}
+
+.button:active {
+  transform: scale(0.97);
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+  transform: none;
+}
+
+.md {
+  min-height: 3rem;
+  padding: 0 1.5rem;
+  font-size: var(--text-m);
+}
+
+.sm {
+  min-height: 2.5rem;
+  padding: 0 1.125rem;
+  font-size: var(--text-s);
+}
+
+.block {
+  width: 100%;
+}
+
+.primary {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+@media (hover: hover) {
+  .primary:hover:not(:disabled) {
+    background: var(--accent-press);
+  }
+}
+
+.secondary {
+  background: var(--paper-2);
+  color: var(--ink);
+}
+
+@media (hover: hover) {
+  .secondary:hover:not(:disabled) {
+    background: var(--paper-3);
+  }
+}
+
+.outline {
+  box-shadow: inset 0 0 0 1.5px var(--line);
+  color: var(--ink);
+}
+
+@media (hover: hover) {
+  .outline:hover:not(:disabled) {
+    background: var(--paper-2);
+  }
+}
+
+.ghost {
+  color: var(--accent);
+}
+
+@media (hover: hover) {
+  .ghost:hover:not(:disabled) {
+    background: var(--accent-soft);
+  }
+}
+
+.inverse {
+  background: #fff;
+  color: #111513;
+}
+
+@media (hover: hover) {
+  .inverse:hover:not(:disabled) {
+    background: #eef0ea;
+  }
+}
+
+.danger {
+  color: var(--danger);
+}
+
+@media (hover: hover) {
+  .danger:hover:not(:disabled) {
+    background: var(--danger-soft);
+  }
+}
+
+.icon {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  cursor: pointer;
+  transition:
+    transform var(--dur-1) var(--ease-out),
+    background-color var(--dur-2);
+}
+
+.icon:active {
+  transform: scale(0.92);
+}
+
+@media (hover: hover) {
+  .plain:hover {
+    background: var(--paper-2);
+  }
+}
+
+.soft {
+  background: var(--paper-2);
+}
+
+@media (hover: hover) {
+  .soft:hover {
+    background: var(--paper-3);
+  }
+}
+
+.overlay {
+  background: rgb(255 255 255 / 0.92);
+  color: #111513;
+  box-shadow: var(--shadow-small);
+  backdrop-filter: blur(8px);
+}

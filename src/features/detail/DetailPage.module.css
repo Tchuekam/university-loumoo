@@ -1,0 +1,313 @@
+.layout {
+  display: block;
+}
+
+.media,
+.banner {
+  position: relative;
+}
+
+.frame {
+  overflow: hidden;
+  border-radius: 0 0 var(--r-l) var(--r-l);
+}
+
+.photo {
+  aspect-ratio: auto !important;
+  height: clamp(18rem, 48svh, 34rem);
+}
+
+.back {
+  position: absolute;
+  top: calc(var(--s-3) + env(safe-area-inset-top, 0px));
+  left: var(--gutter);
+}
+
+.tools {
+  position: absolute;
+  top: calc(var(--s-3) + env(safe-area-inset-top, 0px));
+  right: var(--gutter);
+  display: flex;
+  gap: var(--s-2);
+}
+
+.banner {
+  display: flex;
+  align-items: flex-end;
+  min-height: 15rem;
+  padding: 5rem var(--gutter) var(--s-6);
+  border-radius: 0 0 var(--r-l) var(--r-l);
+  background: #0e5a43;
+  color: #fff;
+}
+
+.bannerValue {
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 1.4rem + 4vw, 3.5rem);
+  font-weight: 420;
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+}
+
+.content {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: var(--s-6) var(--gutter) 0;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+
+.header :global(.lead) {
+  margin-top: var(--s-1);
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-4) var(--s-5);
+  margin-top: var(--s-6);
+  padding: var(--s-5) 0;
+  border-block: 1px solid var(--line);
+}
+
+.facts dt {
+  font-size: var(--text-xs);
+  color: var(--ink-3);
+}
+
+.facts dd {
+  font-weight: 640;
+  line-height: 1.4;
+}
+
+.actionBar {
+  position: fixed;
+  z-index: 15;
+  inset: auto 0 var(--bottom-space) 0;
+  padding: var(--s-3) var(--gutter);
+  border-top: 1px solid var(--line);
+  background: var(--bar);
+  -webkit-backdrop-filter: blur(20px) saturate(1.4);
+  backdrop-filter: blur(20px) saturate(1.4);
+}
+
+.actionBar > * {
+  max-width: 34rem;
+  margin-inline: auto;
+}
+
+/* Lift toasts above the docked action on phones. */
+:global(html):has(.actionBar) {
+  --toast-lift: 4.5rem;
+}
+
+.pair {
+  display: flex;
+  gap: var(--s-2);
+}
+
+.pair > :first-child {
+  flex: 1;
+}
+
+.block {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+  margin-top: var(--s-8);
+}
+
+.story {
+  margin-top: var(--s-6);
+}
+
+.story :global(.prose) p:first-child::first-letter {
+  float: left;
+  padding: 0.1em 0.12em 0 0;
+  font-family: var(--font-display);
+  font-size: 3.6em;
+  font-weight: 460;
+  line-height: 0.85;
+  color: var(--accent);
+}
+
+.checklist {
+  display: grid;
+  gap: var(--s-3);
+}
+
+.checklist li {
+  display: flex;
+  gap: var(--s-3);
+  font-size: var(--text-m);
+  line-height: 1.45;
+}
+
+.checklist svg {
+  flex: none;
+  margin-top: 0.2rem;
+  color: var(--accent);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+}
+
+.tags li {
+  padding: var(--s-2) var(--s-4);
+  border-radius: var(--r-pill);
+  background: var(--paper-2);
+  font-size: var(--text-s);
+  font-weight: 600;
+}
+
+.rowThumb {
+  width: 3rem;
+  height: 3rem;
+  border-radius: var(--r-s);
+}
+
+.block :global([class*='rowIcon']) {
+  width: 3rem;
+  height: 3rem;
+  background: transparent;
+}
+
+.syllabus {
+  display: grid;
+  gap: var(--s-6);
+}
+
+.syllabus ul {
+  margin-top: var(--s-2);
+}
+
+.syllabus ul li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s-4);
+  padding: var(--s-3) 0;
+  border-bottom: 1px solid var(--line);
+  font-weight: 560;
+}
+
+.syllabus .meta {
+  flex: none;
+}
+
+.inlineButton {
+  align-self: flex-start;
+}
+
+.related {
+  padding-top: var(--s-9);
+  /* Room for the docked action as well as the tab bar. */
+  padding-bottom: calc(var(--bottom-space) + 6rem);
+}
+
+@media (min-width: 64rem) {
+  .layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    gap: var(--s-9);
+    max-width: var(--page-max);
+    margin: 0 auto;
+    padding: var(--s-6) var(--gutter) 0;
+    align-items: start;
+  }
+
+  .media,
+  .banner {
+    position: sticky;
+    top: var(--s-6);
+  }
+
+  .frame,
+  .banner {
+    border-radius: var(--r-l);
+  }
+
+  .photo {
+    height: min(calc(100vh - 8rem), 48rem);
+  }
+
+  .banner {
+    min-height: 24rem;
+    padding: var(--s-8);
+  }
+
+  .back,
+  .tools {
+    top: var(--s-4);
+  }
+
+  .back {
+    left: var(--s-4);
+  }
+
+  .tools {
+    right: var(--s-4);
+  }
+
+  .content {
+    max-width: 36rem;
+    margin: 0;
+    padding: var(--s-4) 0 0;
+  }
+
+  .actionBar {
+    position: static;
+    margin-top: var(--s-6);
+    padding: 0;
+    border: 0;
+    background: none;
+    backdrop-filter: none;
+  }
+
+  .actionBar > * {
+    margin-inline: 0;
+  }
+
+  :global(html):has(.actionBar) {
+    --toast-lift: 0px;
+  }
+
+  .related {
+    padding-bottom: calc(var(--bottom-space) + var(--s-8));
+  }
+}
+
+/* Sideways phones have no room for a tall picture and a docked button. */
+@media (max-height: 30rem) and (max-width: 63.99rem) {
+  .photo {
+    height: 58svh;
+  }
+
+  .banner {
+    min-height: 11rem;
+  }
+
+  .actionBar {
+    position: static;
+    margin-top: var(--s-5);
+    padding: 0;
+    border: 0;
+    background: none;
+    backdrop-filter: none;
+  }
+
+  .actionBar > * {
+    margin-inline: 0;
+  }
+
+  :global(html):has(.actionBar) {
+    --toast-lift: 0px;
+  }
+}

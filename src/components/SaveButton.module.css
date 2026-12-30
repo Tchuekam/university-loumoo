@@ -1,0 +1,12 @@
+.saved {
+  color: var(--accent);
+}
+
+/* On a white overlay disc the brand green stays dark in both themes. */
+.saved[data-tone='overlay'] {
+  color: #0e5a43;
+}
+
+.bump svg {
+  animation: pop var(--dur-3) var(--ease-spring);
+}
