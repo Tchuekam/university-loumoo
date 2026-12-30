@@ -1,0 +1,529 @@
+code: MED 101
+title: Storytelling
+school: media
+discipline: Media
+level: Introductory
+motif: rings
+summary: Shape true and invented stories that people follow, remember and can trust, on the page, aloud and on screen.
+
+description:
+  - Stories are used to teach, to sell, to persuade, to remember and to entertain, and most people learn to tell them by ear before anyone explains how they work. This course explains it. You study how character, desire and conflict create movement, how structure controls what an audience learns and when, and how scenes, point of view, pictures and voice carry a story. One invented story, of a motorcycle-taxi rider in Bafoussam whose daughter's school fees are due in two days, runs through the chapters so that each technique can be compared on the same material.
+  - The later chapters turn to true stories and stories at work, covering interviewing, checking, consent and dignity, case studies, data and pitches, and then revision and useful feedback. You will write, tell and storyboard, and finish by telling one story three ways.
+
+prerequisites:
+  - No experience of writing or performing is needed.
+  - A telephone that records sound and video helps with Chapters 8 and 9 and with the project.
+  - Someone willing to listen to drafts and, for the true-story exercises, to be interviewed.
+
+outcomes:
+  - Explain what a story is and judge when it serves better than an argument or plain information.
+  - Build characters with a want, a need and contradictions, and drive events with conflict that changes something.
+  - Shape events with three-part, five-part, story spine and four-part structures, and control suspense, setups and endings.
+  - Write scenes with concrete detail and purposeful dialogue, choosing point of view, distance and voice on purpose.
+  - Plan a story in pictures and sound with a storyboard, and tell a story aloud with pace, pause and presence.
+  - Interview, verify, obtain consent and portray real people fairly, and use stories honestly with figures at work.
+  - Revise in passes, give and take feedback well and check rights and risks before release.
+
+project:
+  title: Tell one story three ways
+  hours: 24
+  brief: |
+    Choose one story you have the right to tell: an invented one, an experience of your own, or a true story about
+    someone who has given informed consent. It should turn on a choice made by one person who has something to lose.
+
+    Tell it first in writing, then aloud in about three minutes, then in pictures, as a storyboard of eight to twelve
+    frames or a video or audio piece of about ninety seconds. Do not copy the written version into the other forms:
+    rebuild it for each one, as Chapter 12 describes. Get feedback on a draft from at least two people, using the
+    Critical Response steps or questions about where they lost interest and what they expected.
+
+    Hand in the three versions with a short log of what you changed and why, and a release checklist that covers
+    facts, consent, rights and possible harm.
+  deliverables:
+    - A written version of 800 to 1,200 words.
+    - A recording of a spoken telling of about three minutes, or a live telling observed by your reviewer.
+    - A storyboard of eight to twelve frames with notes on sound, or a video or audio piece of about ninety seconds.
+    - A revision log recording the feedback received and the changes made or declined.
+    - A release checklist covering facts, consent, rights, credit and possible harm.
+  rubric:
+    - criterion: Character and desire
+      weight: 20
+      excellent: The central character wants something specific, has reasons and contradictions and acts on them at a cost.
+    - criterion: Structure and tension
+      weight: 20
+      excellent: Events follow by cause, the audience knows enough to care and the ending answers the question through action.
+    - criterion: Scene, voice and detail
+      weight: 20
+      excellent: Key moments are played out with concrete detail and purposeful dialogue from a consistent point of view.
+    - criterion: Adaptation across forms
+      weight: 15
+      excellent: Each version is rebuilt for its medium rather than copied, and pictures and voice do their own work.
+    - criterion: Revision
+      weight: 15
+      excellent: The log shows changes from the whole down to sentences, with reasons and sensible use of feedback.
+    - criterion: Truth, consent and rights
+      weight: 10
+      excellent: Facts are checked or marked as uncertain, consent and rights are in order and people are portrayed with dignity.
+
+exam:
+  - q: "Which of these is a plot in Forster's sense?"
+    options:
+      - "The bus left and then the rain began."
+      - "The bus left early because the driver feared the rain."
+      - "The rain began, and then the bus left."
+      - "Rain, a bus, a driver and a road."
+    answer: 1
+    why: "The events are joined by a cause, so the reader can ask why something happened and find an answer."
+  - q: "A charity's report opens with one farmer who doubled her harvest after joining a programme. What must a careful writer add before drawing a general conclusion?"
+    options:
+      - "A second photograph of the same farmer"
+      - "Evidence about how other participants fared"
+      - "A longer account of her childhood"
+      - "A statement that the story is moving"
+    answer: 1
+    why: "One case shows that something can happen, not how often it happens."
+  - q: "A trader wants to open a second stall. The story shows that what she must learn is to trust her nephew with money. What is learning to trust him?"
+    options:
+      - "Her need"
+      - "Her want"
+      - "The stakes"
+      - "The antagonist"
+    answer: 0
+    why: "The stall is the goal she could name; the trust is the deeper change her trouble calls for."
+  - q: "Which change would raise the stakes of a story about a late delivery most effectively?"
+    options:
+      - "Say that the whole economy depends on it"
+      - "Add more adjectives to describe the parcel"
+      - "Make the delivery van a brighter colour"
+      - "Show that the parcel holds a neighbour's medicine, needed that evening"
+    answer: 3
+    why: "Stakes bite when they are specific, near and fall on someone the audience can picture."
+  - q: "A character's troubles are a burst pipe, then a stolen bicycle, then a fallen tree. Why might the audience lose interest?"
+    options:
+      - "There are too few events"
+      - "The events are in time order"
+      - "Accidents are never allowed in stories"
+      - "None of the trouble follows from her choices, so nothing she does seems to matter"
+    answer: 3
+    why: "Trouble that only arrives from outside gives the character nothing to decide and the audience nothing to weigh."
+  - q: "Which of these is a dilemma rather than an obstacle?"
+    options:
+      - "The road is flooded, so he must walk the long way."
+      - "The door is locked, and he has lost the key."
+      - "He can keep his promise to his brother or keep his job, but not both."
+      - "The exam is difficult, so he studies late."
+    answer: 2
+    why: "No amount of effort removes it; he must choose which loss to accept."
+  - q: "A teller knows the audience will already know how the story ends. Which approach suits that occasion best?"
+    options:
+      - "Keep the ending secret anyway"
+      - "Dwell on how it happens, with episodes, songs or refrains the listeners recognise"
+      - "Cut the story to one sentence"
+      - "Change the ending so that it surprises them"
+    answer: 1
+    why: "Performed traditions show that structure answers to occasion, and pleasure can lie in the telling."
+  - q: "Which choice best fits a three-minute story told at a meeting?"
+    options:
+      - "Every event in the week, given equal time"
+      - "Four subplots and a long family history"
+      - "A frame story inside a second frame story"
+      - "One disturbance, one hard choice and its result"
+    answer: 3
+    why: "Length decides how many turns there is room for."
+  - q: "The audience has watched a character pour salt into the sugar jar. Later a guest sweetens his tea from it. What has the story created?"
+    options:
+      - "A flashback"
+      - "A flat character"
+      - "Dramatic irony"
+      - "An unreliable narrator"
+    answer: 2
+    why: "The audience knows something the guest does not, and watches him act without it."
+  - q: "A draft ends by solving the problem with a forgotten inheritance that was never mentioned. What is the most serious fault?"
+    options:
+      - "The ending is too short"
+      - "The character is rich at the end"
+      - "The payoff has no setup, so the solution feels like a favour from the writer"
+      - "Inheritances cannot appear in fiction"
+    answer: 2
+    why: "A solution that the story did not prepare takes the outcome out of the character's hands."
+  - q: "A story spends two pages on breakfast and three lines on the confrontation it has been building toward. What should change?"
+    options:
+      - "Play the confrontation out as a scene and summarise the breakfast"
+      - "Make both passages exactly the same length"
+      - "Cut the confrontation"
+      - "Turn the breakfast into dialogue"
+    answer: 0
+    why: "Scene should fall on what changes the story, and summary on what does not."
+  - q: "A scene ends with everyone exactly where they began, having discussed the weather pleasantly. What does it most need?"
+    options:
+      - "More description of the sky"
+      - "A longer greeting at the start"
+      - "A narrator to explain that it matters"
+      - "A goal that meets resistance and leaves something changed"
+    answer: 3
+    why: "A scene earns its place through a change that the audience can name."
+  - q: "A story told by a proud uncle insists that he has never lost an argument, while every scene shows him losing them. What is the writer using?"
+    options:
+      - "An unreliable narrator"
+      - "An omniscient narrator"
+      - "The second person"
+      - "Present tense"
+    answer: 0
+    why: "The account and the evidence disagree, and the audience is meant to see past the account."
+  - q: "A first draft moves from one character's thoughts to another's inside a single paragraph. What is the usual remedy?"
+    options:
+      - "Add more characters' thoughts so that it looks deliberate"
+      - "Change every sentence to the second person"
+      - "Keep to one viewpoint and move only at a clear break, such as a new section"
+      - "Remove all thoughts from the whole story"
+    answer: 2
+    why: "Unmarked shifts make readers stop to work out where they are."
+  - q: "A film shows a man's face, then a photograph of a child, then his face again, which has not moved. Viewers say he looks sad. What is at work?"
+    options:
+      - "A wide shot"
+      - "A change in the actor's expression"
+      - "Diegetic sound"
+      - "The meaning viewers draw from shots placed next to each other"
+    answer: 3
+    why: "Context shifts how a face is read, although the effect is weaker than its legend suggests."
+  - q: "Why make a storyboard before filming?"
+    options:
+      - "It replaces the need to film at all"
+      - "It records the actors' voices"
+      - "It guarantees that viewers will agree with the story"
+      - "Gaps, repeats and impossible shots can be found while changes are still cheap"
+    answer: 3
+    why: "A drawing can be redrawn in a minute; a missing shot found after filming may mean going back."
+  - q: "A speaker notices listeners looking puzzled when a new name appears. What should they do?"
+    options:
+      - "Speak faster to get past the moment"
+      - "Ignore it, since a live story cannot be changed"
+      - "Stop and say briefly who the person is"
+      - "Read the story from the page instead"
+    answer: 2
+    why: "Listeners cannot reread, and the live teller can watch and adjust."
+  - q: "What is the advantage of learning a story as a short outline of turning moments instead of memorising every word?"
+    options:
+      - "The words can bend to the listeners while the order holds, and one forgotten word does not stop the telling"
+      - "It removes the need to rehearse"
+      - "The story will be exactly the same each time"
+      - "It makes the story longer"
+    answer: 0
+    why: "Knowing the structure gives security without the brittleness of recitation."
+  - q: "An interviewee says, 'Please do not print that,' after describing a quarrel on the record. What is accurate?"
+    options:
+      - "The writer must destroy the whole interview"
+      - "The words automatically become off the record"
+      - "No agreement was made in advance, though the writer should weigh the reason for the request"
+      - "The writer may now change the words"
+    answer: 2
+    why: "Off the record has to be agreed before information is given, and a considerate teller still listens."
+  - q: "Which sentence belongs in a true story built from interviews about an event the writer did not see?"
+    options:
+      - "The sky was grey and she thought of her mother."
+      - "As she remembers it, the engine stopped halfway up the hill."
+      - "She must have felt terrified as the engine died."
+      - "Everyone on the hill knew at once what had happened."
+    answer: 1
+    why: "It shows where the information came from and adds nothing that no one reported."
+  - q: "A chart shows that members who attended training had fewer accidents than those who did not. What should the accompanying story say?"
+    options:
+      - "Members who attended may differ in other ways, so the gap alone does not show the cause"
+      - "Training cut accidents, as the chart proves"
+      - "Charts cannot be used with stories"
+      - "Only one member's experience should be reported"
+    answer: 0
+    why: "Those who choose to attend may already be more careful, which is selection bias."
+  - q: "A company publishes a customer's praise. The customer received the product free. What honesty requires is that the company"
+    options:
+      - "remove the customer's name"
+      - "disclose the free product, since readers would judge the praise differently if they knew"
+      - "shorten the praise"
+      - "say nothing, since the praise is sincere"
+    answer: 1
+    why: "A material connection that readers would not expect must be made plain."
+  - q: "A reviewer says, 'The second half is boring. Cut the grandmother.' What should the writer do first?"
+    options:
+      - "Cut the grandmother at once"
+      - "Find out where interest drops and why, then decide on a remedy"
+      - "Ask for a different reviewer"
+      - "Ignore the comment, since it is rude"
+    answer: 1
+    why: "Readers are often right that there is a problem and wrong about the fix."
+  - q: "A writer finds a photograph of a busy market online and wants to publish it with a story. What is required?"
+    options:
+      - "Permission or a licence that covers this use, with credit as required"
+      - "Nothing, because it was easy to find"
+      - "Only a change to its colours"
+      - "A statement that the story is true"
+    answer: 0
+    why: "Finding a picture online gives no right to use it, and consent for recognisable people may also matter."
+
+resources:
+  - title: The danger of a single story
+    url: https://www.ted.com/talks/chimamanda_ngozi_adichie_the_danger_of_a_single_story
+    by: Chimamanda Ngozi Adichie, TED
+    kind: Video
+    note: A novelist's talk on what happens when a people or place is known through one story; watch it with Chapters 7 and 10.
+  - title: The clues to a great story
+    url: https://www.ted.com/talks/andrew_stanton_the_clues_to_a_great_story
+    by: Andrew Stanton, TED
+    kind: Video
+    note: A film director on promises, care and endings, to set beside Chapter 5. It includes some strong language.
+  - title: "Pixar in a Box: The art of storytelling"
+    url: https://www.khanacademy.org/computing/pixar/storytelling
+    by: Pixar and Khan Academy
+    kind: Course
+    note: Free short lessons with exercises on character, story structure, visual language, film grammar and storyboarding.
+  - title: Writing Guide with Handbook
+    url: https://openstax.org/books/writing-guide/pages/3-3-glance-at-genre-the-literacy-narrative
+    by: OpenStax
+    kind: Book
+    note: A free, openly licensed writing textbook; the narrative chapters cover detail, dialogue and point of view.
+  - title: Start writing fiction
+    url: https://www.open.edu/openlearn/history-the-arts/creative-writing/start-writing-fiction/content-section-0?intro=1
+    by: OpenLearn, The Open University
+    kind: Course
+    note: A free introductory course with exercises on creating characters and settings.
+  - title: StoryCorps great questions
+    url: https://storycorps.org/participate/great-questions/
+    by: StoryCorps
+    kind: Practice
+    note: Question lists for recording a conversation with a relative, friend or colleague.
+  - title: Poetics
+    url: https://www.gutenberg.org/ebooks/1974
+    by: Aristotle, translated by S. H. Butcher
+    kind: Reading
+    note: The oldest surviving systematic treatment of plot and character in the European tradition, short and still argued about.
+
+sources:
+  - id: forster-aspects
+    title: Aspects of the Novel
+    by: E. M. Forster
+    url: https://standardebooks.org/ebooks/e-m-forster/aspects-of-the-novel/text/chapter-5
+    licence: Public domain in the USA
+    use: consulted
+    accessed: "2026-12-30"
+  - id: heider-simmel
+    title: An Experimental Study of Apparent Behavior
+    by: Fritz Heider and Marianne Simmel, American Journal of Psychology, 1944
+    url: https://www.cs.uky.edu/~sgware/reading/papers/heider1944experimental.pdf
+    licence: Journal article, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mar-meta
+    title: Memory and comprehension of narrative versus expository texts, a meta-analysis
+    by: Raymond Mar, Jingyuan Li, Anh Nguyen and Cindy Ta, Psychonomic Bulletin and Review, 2021
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8219577/
+    licence: Open access journal article, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: green-brock
+    title: The role of transportation in the persuasiveness of public narratives
+    by: Melanie Green and Timothy Brock, Journal of Personality and Social Psychology, 2000
+    url: https://doi.org/10.1037/0022-3514.79.5.701
+    licence: Journal article, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: small-victim
+    title: Sympathy and callousness, the impact of deliberative thought on donations to identifiable and statistical victims
+    by: Deborah Small, George Loewenstein and Paul Slovic, 2007
+    url: https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Sympathy_and_callousness.pdf
+    licence: Journal article, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: aristotle-poetics
+    title: Poetics
+    by: Aristotle, translated by S. H. Butcher
+    url: https://www.gutenberg.org/ebooks/1974
+    licence: Public domain
+    use: adapted
+    accessed: "2026-12-30"
+  - id: open-uni
+    title: Start writing fiction
+    by: OpenLearn, The Open University
+    url: https://www.open.edu/openlearn/history-the-arts/creative-writing/start-writing-fiction/content-section-0?intro=1
+    licence: Creative Commons BY-NC-SA where stated
+    use: consulted
+    accessed: "2026-12-30"
+  - id: story-spine
+    title: Meet the creator of the Story Spine
+    by: NPR, published by WUNC, 2026
+    url: https://www.wunc.org/2026-06-23/meet-the-creator-of-the-story-spine-an-8-sentence-tool-to-create-and-analyze-stories
+    licence: News article, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: coats-rules
+    title: Pixar's 22 Rules of Storytelling
+    by: Open Culture, reporting rules shared by Emma Coats
+    url: https://www.openculture.com/2013/03/pixars_22_rules_of_good_storytelling.html
+    licence: Web article, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: freytag-ebsco
+    title: Dramatic structure
+    by: EBSCO Research Starters
+    url: https://www.ebsco.com/research-starters/drama-and-theater-arts/dramatic-structure
+    licence: Reference article, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: kishotenketsu-slcc
+    title: Literary Studies at SLCC, on kishōtenketsu
+    by: Salt Lake Community College
+    url: https://slcc.pressbooks.pub/literarystudiesatslcc/?p=32
+    licence: Open textbook, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: unesco-sosso-bala
+    title: Cultural space of Sosso-Bala
+    by: UNESCO, Representative List of the Intangible Cultural Heritage of Humanity
+    url: https://ich.unesco.org/en/RL/cultural-space-of-sosso-bala-00009
+    licence: Web page, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: loewenstein-curiosity
+    title: The psychology of curiosity, a review and reinterpretation
+    by: George Loewenstein, Psychological Bulletin, 1994
+    url: https://doi.org/10.1037/0033-2909.116.1.75
+    licence: Journal article, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: hitchcock-bordwell
+    title: Hitchcock, Lessing, and the bomb under the table
+    by: David Bordwell, Observations on film art
+    url: https://www.davidbordwell.net/blog/2013/11/29/hitchcock-lessing-and-the-bomb-under-the-table/
+    licence: Web article, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: stanton-ted
+    title: The clues to a great story
+    by: Andrew Stanton, TED, 2012
+    url: https://www.ted.com/talks/andrew_stanton_the_clues_to_a_great_story
+    licence: TED talk, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: chekhov-gun
+    title: Chekhov's gun
+    by: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Chekhov%27s_gun
+    licence: CC BY-SA
+    use: consulted
+    accessed: "2026-12-30"
+  - id: openstax-writing
+    title: Writing Guide with Handbook, section 3.3, The literacy narrative
+    by: OpenStax
+    url: https://openstax.org/books/writing-guide/pages/3-3-glance-at-genre-the-literacy-narrative
+    licence: CC BY 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: openstax-pov
+    title: Writing Guide with Handbook, section 4.6, More on characterization and point of view
+    by: OpenStax
+    url: https://openstax.org/books/writing-guide/pages/4-6-editing-focus-more-on-characterization-and-point-of-view
+    licence: CC BY 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: adichie-ted
+    title: The danger of a single story
+    by: Chimamanda Ngozi Adichie, TED, 2009
+    url: https://www.ted.com/talks/chimamanda_ngozi_adichie_the_danger_of_a_single_story
+    licence: CC BY-NC-ND
+    use: consulted
+    accessed: "2026-12-30"
+  - id: kuleshov-study
+    title: Does the Kuleshov effect really exist? Revisiting a classic film experiment
+    by: Daniel Barratt and colleagues, Perception, 2016
+    url: https://pubmed.ncbi.nlm.nih.gov/27056181/
+    licence: Journal article, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: disney-storyboards
+    title: Storyboards
+    by: D23, the official Disney fan club
+    url: https://d23.com/a-to-z/storyboards/
+    licence: Web page, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: pixar-box
+    title: "Pixar in a Box: The art of storytelling"
+    by: Pixar and Khan Academy
+    url: https://www.khanacademy.org/computing/pixar/storytelling
+    licence: Online course, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: storycorps-questions
+    title: Great questions
+    by: StoryCorps
+    url: https://storycorps.org/participate/great-questions/
+    licence: Web page, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: storycorps-guide
+    title: The Great Listen for educators, great interviews and great questions
+    by: StoryCorps
+    url: https://storycorps.org/discover/the-great-thanksgiving-listen/for-educators/part-ii/
+    licence: Web page, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: spj-code
+    title: SPJ Code of Ethics
+    by: Society of Professional Journalists
+    url: https://www.spj.org/wp-content/uploads/2024/08/spj-code-of-ethics.pdf
+    licence: Published code, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cooke-csm
+    title: News report on the withdrawn Pulitzer Prize, April 1981
+    by: The Christian Science Monitor
+    url: https://www.csmonitor.com/1981/0420/042041.html
+    licence: News article, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cooke-cjr
+    title: The fabulist who changed journalism
+    by: Columbia Journalism Review
+    url: https://www.cjr.org/the_feature/the_fabulist_who_changed_journalism.php
+    licence: Magazine article, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: dochas-guide
+    title: Guide to ethical communications
+    by: Dóchas, the Irish network of development organisations
+    url: https://dochas.ie/resources/ethical-communications/guide-to-ethical-communications/
+    licence: Web page, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: nightingale-mcgill
+    title: How Florence Nightingale used data visualization to save lives
+    by: Office for Science and Society, McGill University
+    url: https://www.mcgill.ca/oss/article/how-florence-nightingale-used-data-visualization-save-lives
+    licence: Web article, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ftc-endorsements
+    title: FTC's Endorsement Guides, what people are asking
+    by: United States Federal Trade Commission
+    url: https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking
+    licence: United States government publication
+    use: consulted
+    accessed: "2026-12-30"
+  - id: braintrust-fastco
+    title: Inside the Pixar Braintrust
+    by: Fast Company, from Creativity, Inc. by Ed Catmull
+    url: https://www.fastcompany.com/3027135/inside-the-pixar-braintrust
+    licence: Magazine article, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: lerman-crp
+    title: Critical Response Process
+    by: Liz Lerman
+    url: https://lizlerman.com/critical-response-process/
+    licence: Web page, used for reference
+    use: consulted
+    accessed: "2026-12-30"
+  - id: quiller-couch
+    title: On the Art of Writing
+    by: Arthur Quiller-Couch
+    url: https://www.gutenberg.org/ebooks/17470
+    licence: Public domain in the USA
+    use: consulted
+    accessed: "2026-12-30"
