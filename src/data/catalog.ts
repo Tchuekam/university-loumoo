@@ -187,7 +187,7 @@ export const programs: Program[] = [
     ],
     highlights: ['A team product shipped every year', 'Weekly code review with industry mentors', 'Final-year studio with a partner organisation'],
     careers: ['Software engineer', 'Product engineer', 'Security analyst', 'Graduate research'],
-    courseIds: ['algorithms', 'machine-learning'],
+    courseIds: ['programming-fundamentals', 'algorithms', 'machine-learning'],
   },
   {
     kind: 'program',

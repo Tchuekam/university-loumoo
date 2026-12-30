@@ -22,7 +22,7 @@ computing:
   - { id: model-deployment, title: Model Deployment and Evaluation, level: 3, status: planned }
 
 software:
-  - { id: programming-fundamentals, title: Programming Fundamentals, level: 1, status: planned }
+  - { id: programming-fundamentals, title: Programming Fundamentals, level: 1, status: published }
   - { id: professional-python, title: Professional Python, level: 2, status: planned }
   - { id: javascript-typescript, title: JavaScript and TypeScript, level: 1, status: planned }
   - { id: full-stack-web, title: Full-Stack Web Development, level: 2, status: planned }
