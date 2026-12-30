@@ -349,7 +349,7 @@ A page runs every script it includes with full access to what the user sees and 
 > [!CASE] Twenty-two lines on a payment page
 > In August and September 2018, attackers who had gained access to British Airways' systems added a short script, reported as 22 lines, to a JavaScript library that its website already loaded. It copied the details customers typed into the payment form and sent them to a server with a look-alike name. The site looked and worked normally, so nobody was warned.
 >
-> The personal data of about 430,000 people was affected. In 2020 the United Kingdom's Information Commissioner fined the airline £20 million, after first announcing an intention to fine £183 million. The case shows that the code a page loads is part of its security, and that changes to it need to be watched.
+> The personal data of about 430,000 people was affected. In 2020 the United Kingdom's Information Commissioner fined the airline £20 million, after first announcing an intention to fine £183 million. The case shows that the code a page loads is part of its security, and that changes to it need to be watched. A Content Security Policy that limited where the page could send data, and monitoring of changes to scripts, are the kinds of defence that address this.
 
 ## Exercises
 
