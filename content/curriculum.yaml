@@ -117,7 +117,7 @@ finance:
   - { id: financial-decisions, title: Financial Decision-Making, level: 2, status: planned }
 
 leadership:
-  - { id: leadership, title: Leadership, level: 1, status: planned }
+  - { id: leadership-foundations, title: Leadership, level: 1, status: published }
   - { id: communication, title: Communication, level: 1, status: planned }
   - { id: strategic-thinking, title: Strategic Thinking, level: 2, status: planned }
   - { id: decision-making, title: Decision-Making, level: 2, status: planned }
