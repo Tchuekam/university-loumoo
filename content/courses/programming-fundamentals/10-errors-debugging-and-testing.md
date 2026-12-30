@@ -31,35 +31,35 @@ sources:
 quiz:
   - q: In a traceback, where is the error message itself?
     options:
-      - On the first line
       - On the last line
+      - On the first line
       - In the middle, next to the first call
       - In a separate file
-    answer: 1
+    answer: 0
     why: The traceback lists the calls from the outermost inwards and ends with the exception and its message.
   - q: "Why is `except ValueError:` better than a bare `except:`?"
     options:
-      - It runs faster.
-      - It catches every possible problem.
       - It handles only the failure you expect, so other bugs are still reported.
+      - It catches every possible problem.
+      - It runs faster.
       - A bare except is a syntax error.
-    answer: 2
+    answer: 0
     why: A bare except also swallows typos and type mistakes, hiding bugs that should have been seen.
   - q: When does a finally block run?
     options:
       - Only when an exception was raised
       - Only when no exception was raised
-      - Whether or not an exception was raised
       - Only at the end of the program
-    answer: 2
+      - Whether or not an exception was raised
+    answer: 3
     why: finally is for cleaning up, which must happen however the try block ends.
   - q: What is the best first step when a user reports a bug?
     options:
-      - Reproduce it reliably.
+      - Ask the user to try again later.
       - Rewrite the affected function.
       - Add a try block around the whole program.
-      - Ask the user to try again later.
-    answer: 0
+      - Reproduce it reliably.
+    answer: 3
     why: Until you can make it happen, you cannot tell whether anything you change has fixed it.
   - q: A test that passed yesterday fails after today's change. What is this called?
     options:
@@ -72,10 +72,10 @@ quiz:
   - q: What made Mars Pathfinder's computer reset?
     options:
       - A full memory card
-      - A low-priority task holding a resource that a high-priority task needed, while medium-priority tasks ran ahead
-      - A division by zero in the camera software
       - A radio signal from another spacecraft
-    answer: 1
+      - A division by zero in the camera software
+      - A low-priority task holding a resource that a high-priority task needed, while medium-priority tasks ran ahead
+    answer: 3
     why: This is priority inversion, and switching on priority inheritance cured it.
 ---
 

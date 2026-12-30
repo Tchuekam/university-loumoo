@@ -41,18 +41,18 @@ quiz:
   - q: "After `from math import sqrt`, how do you call the function?"
     options:
       - "math.sqrt(9)"
-      - "sqrt.math(9)"
       - "sqrt(9)"
+      - "sqrt.math(9)"
       - "import sqrt(9)"
-    answer: 2
+    answer: 1
     why: This form of import brings the name itself into your file. The module name math is not defined by it.
   - q: Why create a virtual environment for a project?
     options:
       - To make Python run faster
-      - To keep its packages and versions separate from other projects
       - To run the program on a remote server
+      - To keep its packages and versions separate from other projects
       - To avoid writing a requirements file
-    answer: 1
+    answer: 2
     why: Two projects may need different versions of the same package, and installing into one environment leaves the others alone.
   - q: Your folder contains your own file named random.py, and `random.randint` suddenly fails. Why?
     options:
@@ -73,10 +73,10 @@ quiz:
   - q: Why did removing the small left-pad package break so many projects?
     options:
       - It contained the npm installer.
-      - Many of them depended on it indirectly, through other packages.
-      - It was part of the JavaScript language.
       - It stored everyone's passwords.
-    answer: 1
+      - It was part of the JavaScript language.
+      - Many of them depended on it indirectly, through other packages.
+    answer: 3
     why: Packages depend on other packages, so a tiny one can sit underneath thousands of projects that never named it.
 ---
 

@@ -32,18 +32,18 @@ quiz:
   - q: "What happens when an existing file is opened with mode `\"w\"`?"
     options:
       - New text is added at the end.
-      - An error is raised because the file exists.
       - Its contents are erased before anything is written.
+      - An error is raised because the file exists.
       - The file is opened for reading only.
-    answer: 2
+    answer: 1
     why: The w mode empties the file at once. Use a to append or x to refuse to overwrite.
   - q: Why is a file normally opened in a with block?
     options:
       - It makes reading faster.
-      - The file is closed when the block ends, even if an error occurs inside it.
-      - It encrypts the file.
       - It creates missing folders.
-    answer: 1
+      - It encrypts the file.
+      - The file is closed when the block ends, even if an error occurs inside it.
+    answer: 3
     why: A closed file is one whose writes have been handed to the operating system and whose resources are released.
   - q: A CSV row contains a count of 4. What does csv.DictReader give you for it?
     options:
@@ -64,18 +64,18 @@ quiz:
   - q: Why save data to a temporary file and then rename it over the original?
     options:
       - To make the file smaller.
-      - So that a crash during writing cannot leave a half-written file in place of the good one.
       - Because Python cannot write to an existing file.
+      - So that a crash during writing cannot leave a half-written file in place of the good one.
       - To keep the file hidden.
-    answer: 1
+    answer: 2
     why: The rename happens in one step, after the new contents are complete.
   - q: What check would have revealed the lost records in the 2020 Public Health England incident?
     options:
       - Checking that the file name ended in .csv
-      - Encrypting the results
       - Comparing the number of records loaded with the number received
+      - Encrypting the results
       - Using a faster computer
-    answer: 2
+    answer: 1
     why: Rows beyond the format's limit were left out without an error, and only a count would show that fewer came out than went in.
 ---
 

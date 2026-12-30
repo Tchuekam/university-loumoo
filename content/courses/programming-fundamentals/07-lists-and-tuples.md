@@ -32,10 +32,10 @@ quiz:
   - q: "After `a = [1, 2]`, `b = a` and `b.append(3)`, what is `a`?"
     options:
       - "[1, 2]"
-      - "[3]"
       - "[1, 2, 3]"
+      - "[3]"
       - "An error, because a was not changed"
-    answer: 2
+    answer: 1
     why: b = a gives the same list a second name, so appending through b changes the list that a refers to.
   - q: "What does `result = [3, 1, 2].sort()` leave in result?"
     options:
@@ -47,35 +47,35 @@ quiz:
     why: sort changes the list in place and returns None. Use sorted to get a new list back.
   - q: Which of these creates a tuple containing exactly one item?
     options:
-      - "(5)"
+      - "(5,)"
       - "[5]"
       - "tuple(5)"
-      - "(5,)"
-    answer: 3
+      - "(5)"
+    answer: 0
     why: The comma makes the tuple. Parentheses alone only group an expression, and tuple(5) fails because 5 is not a sequence.
   - q: "What is `[x * x for x in range(4) if x % 2 == 0]`?"
     options:
       - "[1, 9]"
-      - "[0, 4]"
       - "[0, 1, 4, 9]"
+      - "[0, 4]"
       - "[0, 2]"
-    answer: 1
+    answer: 2
     why: The even numbers in range(4) are 0 and 2, and their squares are 0 and 4.
   - q: Why can removing items from a list inside a for loop over that list skip some of them?
     options:
       - Removing an item ends the loop.
       - Python copies the list before looping.
-      - Later items shift into positions the loop has already passed.
       - remove only works on the last item.
-    answer: 2
+      - Later items shift into positions the loop has already passed.
+    answer: 3
     why: The loop keeps track of a position. After a removal everything moves down one place, so the next item is stepped over.
   - q: What was the underlying mistake in the Heartbleed flaw?
     options:
-      - Passwords were stored as plain text.
       - A length stated by the other side was trusted without checking it against the data received.
+      - Passwords were stored as plain text.
       - The encryption algorithm was too weak.
       - A loop never terminated.
-    answer: 1
+    answer: 0
     why: The server sent back as many bytes as the request claimed, reading far past the real data.
 ---
 

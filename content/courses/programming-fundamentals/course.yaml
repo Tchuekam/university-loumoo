@@ -62,43 +62,43 @@ exam:
     why: "Python reads the whole file before running any of it, so a mistake in the form of the code stops everything."
   - q: "A program reads 7 with input() and computes value * 3 without converting it. What is the result?"
     options:
-      - "21"
-      - "A TypeError"
       - "The string 777"
+      - "A TypeError"
+      - "21"
       - "The integer 777"
-    answer: 2
+    answer: 0
     why: "input() returns text, and multiplying a string repeats it. Convert with int() before doing arithmetic."
   - q: "A shop stores prices as whole numbers of pence rather than as fractions of a pound. What is the main reason?"
     options:
-      - "Integer arithmetic is exact, so totals do not drift by fractions of a penny"
+      - "Python cannot print two decimal places"
       - "Floating-point numbers cannot be larger than 100"
       - "Integers take no memory"
-      - "Python cannot print two decimal places"
-    answer: 0
+      - "Integer arithmetic is exact, so totals do not drift by fractions of a penny"
+    answer: 3
     why: "Most decimal fractions have no exact binary form, so sums of floats can be slightly wrong."
   - q: "Given s = \"  Hello World  \", which expression gives hello-world?"
     options:
-      - "s.lower().replace(\" \", \"-\")"
+      - "\"-\".join(s.lower().split())"
       - "s.strip().lower().split(\"-\")"
       - "\"-\".join(s)"
-      - "\"-\".join(s.lower().split())"
-    answer: 3
+      - "s.lower().replace(\" \", \"-\")"
+    answer: 0
     why: "split() with no argument discards surrounding and repeated spaces, and join puts a hyphen between the words."
   - q: "A program should warn when a temperature is below 0 or above 40. Which condition is correct?"
     options:
-      - "temp < 0 and temp > 40"
-      - "temp < 0, temp > 40"
       - "temp < 0 or temp > 40"
+      - "temp < 0, temp > 40"
+      - "temp < 0 and temp > 40"
       - "0 > temp > 40"
-    answer: 2
+    answer: 0
     why: "No number is both below 0 and above 40, so either part being true must be enough."
   - q: "What does it mean for an access check to fail closed?"
     options:
-      - "Any unexpected situation ends in access being refused, not granted"
+      - "Each user is let in once and then refused"
       - "The program closes when someone is refused"
       - "Errors are never written to a log"
-      - "Each user is let in once and then refused"
-    answer: 0
+      - "Any unexpected situation ends in access being refused, not granted"
+    answer: 3
     why: "Code that grants access only on a positive result cannot be opened by a mistake or a missing value."
   - q: "A loop must find both the sum and the largest value of a list. How many passes over the list does it need?"
     options:
@@ -127,10 +127,10 @@ exam:
   - q: "Which statement about a function's local variables is true?"
     options:
       - "They remain available after the function returns"
-      - "Each call has its own, which disappear when the call ends"
       - "All functions in a file share them"
+      - "Each call has its own, which disappear when the call ends"
       - "Each must be declared with global"
-    answer: 1
+    answer: 2
     why: "Local names belong to one call, which is why one function cannot disturb another by accident."
   - q: "After rows = [[0] * 3] * 2 and then rows[0][0] = 1, what is rows?"
     options:
@@ -143,18 +143,18 @@ exam:
   - q: "Which line gives a new list of (name, score) tuples, highest score first, leaving the original alone?"
     options:
       - "scores.sort()"
-      - "sorted(scores, key=lambda pair: pair[1], reverse=True)"
       - "scores.reverse()"
+      - "sorted(scores, key=lambda pair: pair[1], reverse=True)"
       - "sorted(scores)[::-1]"
-    answer: 1
+    answer: 2
     why: "sorted returns a new list, the key selects the score and reverse puts the largest first."
   - q: "You must find the codes that appear in both of two large collections. Which approach is clearest and fastest?"
     options:
-      - "Turn both into sets and take their intersection"
+      - "Store them as dictionary values and search the values"
       - "Compare every item of one list with every item of the other"
       - "Print both sorted lists and look"
-      - "Store them as dictionary values and search the values"
-    answer: 0
+      - "Turn both into sets and take their intersection"
+    answer: 3
     why: "Set membership takes roughly constant time, and & states the intention directly."
   - q: "What happens when d = {\"a\": 1} is followed by d[\"b\"]?"
     options:
@@ -167,50 +167,50 @@ exam:
   - q: "A program saves by opening its only data file with mode w and writing. The power fails partway. What is the risk?"
     options:
       - "Nothing, because Python keeps a copy"
-      - "The file is left empty or half written, and the old data is gone"
       - "The file cannot be opened until the computer restarts"
+      - "The file is left empty or half written, and the old data is gone"
       - "The data is written twice"
-    answer: 1
+    answer: 2
     why: "Opening with w empties the file first. Write a temporary file and rename it over the original."
   - q: "Which format suits a list of loans, each with its own list of notes?"
     options:
-      - "CSV, because it is the simplest"
+      - "JSON, because it holds lists inside objects"
       - "A text file with one word per line"
       - "A picture of a spreadsheet"
-      - "JSON, because it holds lists inside objects"
-    answer: 3
+      - "CSV, because it is the simplest"
+    answer: 0
     why: "CSV is a flat table. JSON keeps nested structure and most types."
   - q: "A function is given a negative number of days and must refuse. What is the clearest way?"
     options:
-      - "Raise a ValueError with a message saying what was wrong"
       - "Return -1 and hope the caller checks"
+      - "Raise a ValueError with a message saying what was wrong"
       - "Print a warning and continue with zero"
       - "Wrap the caller in a bare except"
-    answer: 0
+    answer: 1
     why: "An exception cannot be ignored by accident and explains the problem where it happens."
   - q: "Why add a test when you fix a bug?"
     options:
       - "It makes the program run faster"
-      - "It removes the need to read tracebacks"
       - "It will show at once if the same fault returns"
+      - "It removes the need to read tracebacks"
       - "Python will not run the file without one"
-    answer: 2
+    answer: 1
     why: "A test that fails without the fix and passes with it guards against the fault coming back."
   - q: "Why record the exact versions of a project's dependencies?"
     options:
-      - "So that Python can run without an interpreter"
+      - "So that the same versions can be installed again later and elsewhere"
       - "So that packages download faster"
       - "So that their licences no longer apply"
-      - "So that the same versions can be installed again later and elsewhere"
-    answer: 3
+      - "So that Python can run without an interpreter"
+    answer: 0
     why: "A new release can change behaviour. Pinned versions make the environment repeatable."
   - q: "A savings account must never go below zero. Where should that rule live?"
     options:
-      - "In every piece of code that uses an account"
       - "In the class, in the methods that change the balance"
+      - "In every piece of code that uses an account"
       - "In a comment at the top of the file"
       - "Only in the user documentation"
-    answer: 1
+    answer: 0
     why: "A rule enforced where the data changes cannot be forgotten by a caller."
   - q: "A linear search takes 1 second on 1 million items. About how long will it take on 10 million?"
     options:
@@ -222,11 +222,11 @@ exam:
     why: "Linear work grows in proportion to the input, so ten times the data takes about ten times as long."
   - q: "Which problem suits recursion most naturally?"
     options:
-      - "Visiting folders that contain folders that contain files"
       - "Adding two numbers"
+      - "Visiting folders that contain folders that contain files"
       - "Printing one string"
       - "Reading one line of input"
-    answer: 0
+    answer: 1
     why: "A folder holds smaller copies of the same problem, to a depth that is not known in advance."
 
 resources:

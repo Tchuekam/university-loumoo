@@ -39,43 +39,43 @@ quiz:
     why: Each comparison halves what remains, and a million halves to one in about twenty steps.
   - q: What must be true of a list before binary search can be used on it?
     options:
-      - It must be sorted.
       - It must contain only numbers.
+      - It must be sorted.
       - It must have an even length.
       - It must contain no duplicates.
-    answer: 0
+    answer: 1
     why: The method decides which half to discard by comparing with the middle item, which only works if the items are in order.
   - q: Comparing every item of a list of n items with every other takes work proportional to what?
     options:
       - "log n"
       - "n"
-      - "n log n"
       - "n squared"
-    answer: 3
+      - "n log n"
+    answer: 2
     why: There are about n times n divided by 2 pairs, so doubling n roughly quadruples the work.
   - q: What must every recursive function have to finish?
     options:
-      - A global counter
       - A base case that the recursive calls move towards
+      - A global counter
       - A while loop inside it
       - At least two recursive calls
-    answer: 1
+    answer: 0
     why: Without a base case that is eventually reached, the calls continue until Python raises RecursionError.
   - q: Why is the cached version of the Fibonacci function so much faster?
     options:
       - It uses a different formula.
-      - Each value is computed once and then looked up.
-      - It runs on several processors.
       - It prints less.
-    answer: 1
+      - It runs on several processors.
+      - Each value is computed once and then looked up.
+    answer: 3
     why: The plain version recomputes the same small values hundreds of thousands of times.
   - q: What was the bug Joshua Bloch described in 2006 in binary search?
     options:
       - The list was sorted in the wrong order.
-      - Adding two large positions to find the middle could overflow a fixed-size integer.
-      - The search stopped after one step.
       - It used recursion without a base case.
-    answer: 1
+      - The search stopped after one step.
+      - Adding two large positions to find the middle could overflow a fixed-size integer.
+    answer: 3
     why: In languages with fixed-size integers the sum wraps round, so the midpoint becomes negative for very large arrays.
 ---
 

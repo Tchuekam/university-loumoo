@@ -36,18 +36,18 @@ quiz:
   - q: "A function ends with `print(n * 2)` and has no return statement. What does `x = double(4)` followed by `print(x)` show?"
     options:
       - "8, then 8"
-      - "8, then None"
-      - "None, then 8"
       - "Only 8"
-    answer: 1
+      - "None, then 8"
+      - "8, then None"
+    answer: 3
     why: Calling the function prints 8. Because nothing is returned, the value stored in x is None, which print then shows.
   - q: "In `def area(width, height):` and the call `area(3, 4)`, what are 3 and 4?"
     options:
-      - Parameters
-      - Local variables of the caller
       - Arguments
+      - Local variables of the caller
+      - Parameters
       - Return values
-    answer: 2
+    answer: 0
     why: Parameters are the names in the definition, width and height. Arguments are the values supplied in a call.
   - q: "`total = 0` is set at the top of a file, and a function `add(n)` runs `total = n`. What is `total` after `add(5)`?"
     options:
@@ -60,26 +60,26 @@ quiz:
   - q: "What is printed by calling `add_hold(\"Dune\")` and then `add_hold(\"Emma\")` if the function is defined with `queue=[]` and appends to it?"
     options:
       - "['Dune'] then ['Emma']"
-      - "['Dune'] then ['Dune', 'Emma']"
       - "['Emma'] then ['Emma']"
+      - "['Dune'] then ['Dune', 'Emma']"
       - An error on the second call
-    answer: 1
+    answer: 2
     why: The default list is created once, when the function is defined, and shared by every call that does not pass a queue.
   - q: "For `def greet(name, greeting=\"Hello\", end=\"!\"):`, which call is valid?"
     options:
       - 'greet(greeting="Hi", "Amara")'
       - "greet()"
-      - 'greet("Amara", end="?")'
       - 'greet("Amara", name="Jonah")'
-    answer: 2
-    why: name is given by position and end by keyword. The first puts a positional argument after a keyword one, the second leaves out name, and the last supplies name twice.
+      - 'greet("Amara", end="?")'
+    answer: 3
+    why: name is given by position and end by keyword. Of the others, one puts a positional argument after a keyword argument, one leaves out name and one supplies name twice.
   - q: What went wrong in the software of Ariane 501?
     options:
       - A division by zero in the engine controller
-      - A conversion of a large floating-point number into a 16-bit integer overflowed, in code reused from Ariane 4
-      - The rocket was given the wrong launch date
       - A loop never terminated
-    answer: 1
+      - The rocket was given the wrong launch date
+      - A conversion of a large floating-point number into a 16-bit integer overflowed, in code reused from Ariane 4
+    answer: 3
     why: The value fitted on Ariane 4 but not on the faster trajectory of Ariane 5, and the failure of both inertial units lost the guidance.
 ---
 

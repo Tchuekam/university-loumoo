@@ -40,26 +40,26 @@ quiz:
   - q: What is `"library"[0:3]`?
     options:
       - "libr"
-      - "lib"
       - "ibr"
+      - "lib"
       - "ary"
-    answer: 1
+    answer: 2
     why: A slice includes the start position and excludes the stop position, giving positions 0, 1 and 2.
   - q: After `name = "amara"` and `name.upper()`, what does `print(name)` show?
     options:
-      - AMARA
       - amara
+      - AMARA
       - Amara
       - An error
-    answer: 1
+    answer: 0
     why: Strings cannot be changed. upper returns a new string, which is discarded here because nothing is assigned to it.
   - q: What does `print("10" < "9")` show?
     options:
       - "False"
-      - "True"
-      - A TypeError
       - "10"
-    answer: 1
+      - A TypeError
+      - "True"
+    answer: 3
     why: Text is compared character by character, and the character 1 comes before 9. Convert to int to compare as numbers.
   - q: Which expression formats `0.256` as a percentage with one decimal place?
     options:

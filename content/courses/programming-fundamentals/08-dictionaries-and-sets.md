@@ -32,27 +32,27 @@ sources:
 quiz:
   - q: "With `d = {\"a\": 1}`, what does `d.get(\"b\", 0)` give?"
     options:
-      - "A KeyError"
       - "0"
+      - "A KeyError"
       - "None"
       - "1"
-    answer: 1
+    answer: 0
     why: get returns the second argument when the key is missing, instead of raising KeyError.
   - q: What does `{}` create?
     options:
       - An empty set
-      - An empty list
-      - An empty tuple
       - An empty dictionary
-    answer: 3
+      - An empty tuple
+      - An empty list
+    answer: 1
     why: Braces alone make a dictionary. An empty set is written set().
   - q: Which of these can be used as a dictionary key?
     options:
       - '["A", 1]'
-      - '{"A": 1}'
       - '("A", 1)'
+      - '{"A": 1}'
       - '{"A", 1}'
-    answer: 2
+    answer: 1
     why: A tuple of unchangeable items is hashable. Lists, dictionaries and sets can change, so they cannot be keys.
   - q: "In `counts[word] = counts.get(word, 0) + 1`, what is the 0 for?"
     options:

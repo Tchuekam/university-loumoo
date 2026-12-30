@@ -32,51 +32,51 @@ sources:
 quiz:
   - q: Which of these values all count as false in a condition?
     options:
-      - '0, "" and None'
-      - '0, "0" and None'
       - '"False", 0 and []'
+      - '0, "0" and None'
+      - '0, "" and None'
       - '1, "" and True'
-    answer: 0
+    answer: 2
     why: Zero, empty text and None are false. The non-empty strings "0" and "False" are true.
   - q: 'With `x = 15`, what does `if x > 10: print("A")` followed by `elif x > 5: print("B")` show?'
     options:
       - A and B
       - B
-      - A
       - Nothing
-    answer: 2
+      - A
+    answer: 3
     why: Only the first branch whose condition is true runs. The elif is not even tested.
   - q: What is wrong with `if answer == "yes" or "y":`?
     options:
       - It is a syntax error.
-      - It is always true, because the non-empty string "y" counts as true.
-      - It is only true when answer is "yes".
       - It compares answer with both strings at once, which is slow.
-    answer: 1
+      - It is only true when answer is "yes".
+      - It is always true, because the non-empty string "y" counts as true.
+    answer: 3
     why: Python reads it as (answer == "yes") or ("y"). Write answer in ("yes", "y") instead.
   - q: With `name = ""`, what does `name != "" and name[0] == "A"` produce?
     options:
-      - "True"
       - "False, without an error"
+      - "True"
       - "IndexError"
       - "None"
-    answer: 1
+    answer: 0
     why: The first part is False, so and stops there and never looks at name[0].
   - q: Which condition is true exactly for ages 13 to 19 inclusive?
     options:
       - age > 13 and age < 19
-      - 13 <= age <= 19
       - age >= 13 or age <= 19
+      - 13 <= age <= 19
       - age in (13, 19)
-    answer: 1
-    why: The chained comparison includes both ends. The first option misses 13 and 19, the third is true for every number and the last allows only two values.
+    answer: 2
+    why: The chained comparison includes both ends. Using `>` and `<` misses 13 and 19, joining the two tests with `or` is true for every number and `age in (13, 19)` allows only two values.
   - q: A program grants access only if a check succeeds. Which design is safest?
     options:
       - Set allowed to True, then set it to False if the check fails.
-      - Set allowed to False, then set it to True only when the check succeeds.
-      - Do not set allowed at all until the end.
       - Ask the user whether to allow access when the check is unclear.
-    answer: 1
+      - Do not set allowed at all until the end.
+      - Set allowed to False, then set it to True only when the check succeeds.
+    answer: 3
     why: If a mistake skips part of the logic, a False default refuses access rather than granting it. This is called failing closed.
 ---
 

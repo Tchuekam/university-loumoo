@@ -30,11 +30,11 @@ sources:
 quiz:
   - q: What does the Python interpreter do with a script?
     options:
-      - It carries out the statements in order, starting at the top of the file.
-      - It runs all the lines at the same moment.
       - It only checks the spelling and waits for you to run each line.
+      - It runs all the lines at the same moment.
+      - It carries out the statements in order, starting at the top of the file.
       - It rearranges the lines into the most efficient order.
-    answer: 0
+    answer: 2
     why: Unless a statement says otherwise, such as a loop or a condition, Python executes a file from top to bottom, one statement at a time.
   - q: What does `print(7 + 3 * 2)` show?
     options:
@@ -64,17 +64,17 @@ quiz:
     options:
       - At the first line, which names the program
       - At the middle, where most of the detail is
-      - At the last line, which names the kind of error and describes it
       - Nowhere, because running it again usually works
-    answer: 2
+      - At the last line, which names the kind of error and describes it
+    answer: 3
     why: The final line states what went wrong. The lines above it show the path to the place where it happened.
   - q: Which line is the best comment?
     options:
       - "# add one to days"
-      - "# this is a variable"
       - "# The library closes on Sundays, so a book due then is due on Monday"
+      - "# this is a variable"
       - "# code starts here"
-    answer: 2
+    answer: 1
     why: It records a reason that the code cannot say by itself. The others repeat what the reader can already see.
 ---
 

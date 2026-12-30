@@ -63,11 +63,11 @@ quiz:
     why: break leaves the loop it is in and continues after it. continue is the one that moves to the next iteration.
   - q: In the Zune clock bug, why did the loop never finish?
     options:
-      - The year was stored as text.
       - On day 366 of a leap year, no branch changed days, so the condition stayed true.
+      - The year was stored as text.
       - range was given a negative step.
       - break was placed outside the loop.
-    answer: 1
+    answer: 0
     why: A loop can only end if each pass moves it towards the end. In one case nothing changed at all.
   - q: Which loop is the natural choice for asking a user for input until it is valid?
     options:

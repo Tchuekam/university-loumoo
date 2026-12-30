@@ -32,42 +32,42 @@ quiz:
   - q: What does `print(type(8 / 2))` show?
     options:
       - "<class 'int'>"
-      - "<class 'float'>"
       - "<class 'str'>"
+      - "<class 'float'>"
       - "4"
-    answer: 1
+    answer: 2
     why: The / operator always produces a float, even when the division comes out exactly, as here where the value is 4.0.
   - q: After `a = 5`, then `b = a`, then `a = a + 1`, what is `b`?
     options:
       - "6"
-      - "5"
       - "a + 1"
+      - "5"
       - An error, because b depends on a
-    answer: 1
+    answer: 2
     why: Assignment stores the value that the right-hand side has at that moment. Changing what a refers to later does not change b.
   - q: What does `print("12" + "3")` show?
     options:
       - "15"
-      - "123"
-      - "12 3"
       - A TypeError
-    answer: 1
+      - "12 3"
+      - "123"
+    answer: 3
     why: Both values are text, so + joins them end to end. To add them as numbers, convert each with int first.
   - q: Why does `0.1 + 0.2 == 0.3` evaluate to False?
     options:
       - Python rounds addition down.
-      - The == operator does not work with decimals.
       - These decimal fractions have no exact binary representation, so tiny errors appear in the sum.
+      - The == operator does not work with decimals.
       - 0.3 is stored as text.
-    answer: 2
+    answer: 1
     why: Floats are stored in binary, where 0.1 and 0.2 are approximations. Compare floats with a tolerance, as math.isclose does.
   - q: What is `int(-3.7)`?
     options:
       - "-4"
-      - "-3"
-      - "3"
       - A ValueError
-    answer: 1
+      - "3"
+      - "-3"
+    answer: 3
     why: Converting a float to int discards the fractional part, which moves towards zero. Use round or math.floor if you want something else.
   - q: A script runs `age = input("Age? ")` and then `print(age + 1)`. What happens when the user types 19?
     options:

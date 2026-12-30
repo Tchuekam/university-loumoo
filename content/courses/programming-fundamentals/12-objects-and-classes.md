@@ -32,51 +32,51 @@ sources:
 quiz:
   - q: In a method, what does `self` refer to?
     options:
-      - The class itself
       - The object the method was called on
+      - The class itself
       - The module the class is in
       - The previous method that ran
-    answer: 1
+    answer: 0
     why: In dune.lend(), self is dune, which is how each object reaches its own data.
   - q: What is the purpose of `__init__`?
     options:
-      - To delete an object
       - To set up the attributes of a new object
+      - To delete an object
       - To print the object
       - To import the class
-    answer: 1
+    answer: 0
     why: It runs when an object is created and gives it its starting state.
   - q: "A class has `books = []` in its body and a method that appends to `self.books`. After `a.books.append(\"Dune\")` through object a, what is object b's list?"
     options:
       - "[]"
-      - "['Dune']"
       - "None"
+      - "['Dune']"
       - "An AttributeError"
-    answer: 1
+    answer: 2
     why: A list in the class body is one list shared by every object. Create lists in __init__ instead.
   - q: Two objects are created from a plain class with the same values. What does == give?
     options:
-      - True, because the values match
       - False, because by default objects are equal only to themselves
+      - True, because the values match
       - An error
       - None
-    answer: 1
+    answer: 0
     why: A plain class compares identity. A dataclass, or an __eq__ method, compares the values.
   - q: Why give a property a getter but no setter?
     options:
-      - So that the value can be read but changed only through methods that check it
       - So that the value is never stored
+      - So that the value can be read but changed only through methods that check it
       - To make the program faster
       - Because Python requires it
-    answer: 0
+    answer: 1
     why: This protects the rules of the object, such as a balance that must change only through charge and pay.
   - q: Which language introduced classes and objects in the 1960s?
     options:
       - Python
-      - COBOL
       - Simula
+      - COBOL
       - FORTRAN
-    answer: 2
+    answer: 1
     why: Dahl and Nygaard's Simula, designed for simulation, introduced them, and they received the Turing Award for this work.
 ---
 
