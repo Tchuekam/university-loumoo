@@ -59,6 +59,16 @@ project:
 exam: []
 
 resources:
+  - title: How We Build Effective Agents
+    url: https://www.youtube.com/watch?v=D7_ipDqhtwk
+    by: Barry Zhang, AI Engineer Summit 2025
+    kind: Video
+    note: A short talk on when to build agents and how to keep them simple.
+  - title: Intro to Large Language Models
+    url: https://www.youtube.com/watch?v=zjkBMFhNj_g
+    by: Andrej Karpathy, 2023
+    kind: Video
+    note: A one-hour grounding in how the models behind agents work, including prompt injection.
   - title: Building effective agents
     url: https://www.anthropic.com/engineering/building-effective-agents
     by: Anthropic
@@ -81,6 +91,139 @@ resources:
     note: A detailed case study of orchestration, delegation, evaluation and production problems.
 
 sources:
+  - id: mcp-python-sdk
+    title: Model Context Protocol Python SDK, version 2
+    by: Model Context Protocol project
+    url: https://github.com/modelcontextprotocol/python-sdk
+    licence: MIT
+    use: consulted
+    accessed: "2026-12-30"
+  - id: react
+    title: "ReAct: Synergizing Reasoning and Acting in Language Models"
+    by: "S. Yao and colleagues, ICLR 2023"
+    url: https://arxiv.org/abs/2210.03629
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: reflexion
+    title: "Reflexion: Language Agents with Verbal Reinforcement Learning"
+    by: "N. Shinn and colleagues, NeurIPS 2023"
+    url: https://arxiv.org/abs/2303.11366
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: plan-solve
+    title: "Plan-and-Solve Prompting"
+    by: "L. Wang and colleagues, ACL 2023"
+    url: https://aclanthology.org/2023.acl-long.147/
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mcp-spec
+    title: "Model Context Protocol specification, version 2026-07-28"
+    by: "Model Context Protocol project"
+    url: https://modelcontextprotocol.io/specification/2026-07-28
+    licence: "see publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: lost-middle
+    title: "Lost in the Middle: How Language Models Use Long Contexts"
+    by: "N. F. Liu and colleagues, TACL 12, 2024"
+    url: https://aclanthology.org/2024.tacl-1.9/
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: coala
+    title: "Cognitive Architectures for Language Agents"
+    by: "T. Sumers, S. Yao, K. Narasimhan and T. Griffiths, 2023"
+    url: https://arxiv.org/abs/2309.02427
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: memgpt
+    title: "MemGPT: Towards LLMs as Operating Systems"
+    by: "C. Packer and colleagues, 2023"
+    url: https://arxiv.org/abs/2310.08560
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: anthropic-retrieval
+    title: "Introducing Contextual Retrieval"
+    by: "Anthropic, September 2024"
+    url: https://www.anthropic.com/engineering/contextual-retrieval
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: aws-backoff
+    title: "Exponential Backoff and Jitter"
+    by: "M. Brooker, AWS Architecture Blog, 2015, updated 2023"
+    url: https://aws.amazon.com/blogs/architecture/exponential-backoff-and-jitter/
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: replit-incident
+    title: "AI-powered coding tool wiped out a software company's database"
+    by: "Fortune, July 2025"
+    url: https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: tau-bench
+    title: "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains"
+    by: "S. Yao and colleagues, ICLR 2025"
+    url: https://arxiv.org/abs/2406.12045
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: owasp-agentic
+    title: "OWASP Top 10 for Agentic Applications 2026"
+    by: "OWASP GenAI Security Project, December 2025"
+    url: https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/
+    licence: "see publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: lethal-trifecta
+    title: "The lethal trifecta for AI agents"
+    by: "S. Willison, June 2025"
+    url: https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: design-patterns
+    title: "Design Patterns for Securing LLM Agents against Prompt Injections"
+    by: "L. Beurer-Kellner and colleagues, 2025"
+    url: https://arxiv.org/abs/2506.08837
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: camel
+    title: "Defeating Prompt Injections by Design"
+    by: "E. Debenedetti and colleagues, 2025"
+    url: https://arxiv.org/abs/2503.18813
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: echoleak
+    title: "EchoLeak: the first real-world zero-click prompt injection exploit in a production LLM system"
+    by: "Academic case study, 2025"
+    url: https://arxiv.org/abs/2509.10540
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: otel-genai
+    title: "Semantic conventions for generative AI agent spans"
+    by: "OpenTelemetry project (status: Development)"
+    url: https://opentelemetry.io/docs/specs/semconv/gen-ai/gen-ai-agent-spans/
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: anthropic-tool-docs
+    title: Tool use with Claude
+    by: Anthropic (developer documentation)
+    url: https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview
+    licence: all rights reserved
+    use: consulted
+    accessed: "2026-12-30"
   - id: anthropic-agents
     title: Building effective AI agents
     by: Anthropic (E. S. and B. Zhang), December 2024

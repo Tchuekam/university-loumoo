@@ -105,7 +105,7 @@ steps:
 
 A compact definition, used by Anthropic and widely elsewhere, is that an agent is a model using tools in a loop. The definition is short, but each word matters. The *model* chooses. The choice is expressed through *tools*, which are the only way it can affect anything. The *loop* means that the model sees the consequences of its choices and can correct course.
 
-Notice what the definition leaves out. An agent need not be conversational, need not plan in any elaborate way and need not be built with a particular framework. A program of forty lines can be an agent, and chapter 2 builds one.
+Notice what the definition leaves out. An agent need not be conversational, need not plan in any elaborate way and need not be built with a particular framework. A short program is enough, as chapter 2 shows.
 
 ## Watching an agent work
 
