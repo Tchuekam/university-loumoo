@@ -65,3 +65,6 @@ Point those at an API, add real authentication, and keep server data out of `loc
 
 The build is a static single-page app. The host must answer unknown paths with `index.html`. On a host that cannot,
 build with `VITE_ROUTER=hash npm run build`, which puts the route after `#`.
+
+For a preview in a sandboxed frame, also set `VITE_SANDBOXED=true`: download and print buttons then say they are off,
+and the first screen is marked as sample content.

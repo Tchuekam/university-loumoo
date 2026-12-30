@@ -2,6 +2,7 @@ import { Printer } from '@phosphor-icons/react';
 import { Navigate, useParams } from 'react-router';
 import { NotFound } from '../../app/ErrorPage';
 import { Button } from '../../components/Button';
+import { blockedInPreview } from '../../components/preview';
 import { Mark } from '../../components/Logo';
 import { BackButton } from '../../components/ui';
 import { useStore } from '../../data/store';
@@ -41,7 +42,7 @@ export function CertificatePage() {
         </dl>
         <p className={styles.sample}>Sample. Not an official document.</p>
       </article>
-      <Button variant="secondary" className="no-print" icon={<Printer size={20} aria-hidden />} onClick={() => window.print()}>
+      <Button variant="secondary" className="no-print" icon={<Printer size={20} aria-hidden />} onClick={() => blockedInPreview('Printing') || window.print()}>
         Print or save as PDF
       </Button>
     </div>

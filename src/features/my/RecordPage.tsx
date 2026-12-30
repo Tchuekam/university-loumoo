@@ -1,6 +1,7 @@
 import { Printer } from '@phosphor-icons/react';
 import { Navigate } from 'react-router';
 import { Button } from '../../components/Button';
+import { blockedInPreview } from '../../components/preview';
 import { BackButton } from '../../components/ui';
 import { getItem } from '../../data/catalog';
 import { gradeSummary } from '../../data/selectors';
@@ -70,7 +71,7 @@ export function RecordPage() {
       ))}
 
       <p className="meta">Unofficial preview built from sample data. Official transcripts come from the Registrar.</p>
-      <Button variant="secondary" className={`no-print ${styles.print}`} icon={<Printer size={20} aria-hidden />} onClick={() => window.print()}>
+      <Button variant="secondary" className={`no-print ${styles.print}`} icon={<Printer size={20} aria-hidden />} onClick={() => blockedInPreview('Printing') || window.print()}>
         Print or save as PDF
       </Button>
     </div>

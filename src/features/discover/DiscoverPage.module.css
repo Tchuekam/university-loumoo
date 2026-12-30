@@ -384,3 +384,10 @@
     font-size: 2.25rem;
   }
 }
+
+/* Only in hosted previews: tells a visitor the content is not real. */
+.preview {
+  padding: 0 0 var(--s-2);
+  color: var(--ink-2);
+  font-size: var(--text-xs);
+}

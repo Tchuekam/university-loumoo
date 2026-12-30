@@ -18,6 +18,7 @@ import { actions, useStore, visibleApplications } from '../../data/store';
 import { demoStudent } from '../../data/student';
 import type { CatalogItem, Course, EventItem, Kind, Opportunity, Program, School, Story } from '../../data/types';
 import { downloadCalendar } from '../../lib/files';
+import { blockedInPreview } from '../../components/preview';
 import { useDocumentTitle, useNow } from '../../lib/hooks';
 import { ApplySheet } from './ApplySheet';
 import styles from './DetailPage.module.css';
@@ -322,6 +323,7 @@ function EventBody({ event, now }: { event: EventItem; now: Date }) {
   const date = addDays(now, event.inDays);
 
   const addToCalendar = () =>
+    blockedInPreview('Downloading') ||
     downloadCalendar(`${event.id}.ics`, [
       {
         uid: event.id,
@@ -426,6 +428,7 @@ function OpportunityBody({ opportunity, now }: { opportunity: Opportunity; now: 
           className={styles.inlineButton}
           icon={<CalendarPlus size={18} aria-hidden />}
           onClick={() =>
+            blockedInPreview('Downloading') ||
             downloadCalendar(`${opportunity.id}-deadline.ics`, [
               { uid: `${opportunity.id}-deadline`, title: `Deadline: ${opportunity.title}`, start: atTime(deadline, '17:00'), end: atTime(deadline, '18:00') },
             ])

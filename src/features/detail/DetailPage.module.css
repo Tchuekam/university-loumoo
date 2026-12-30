@@ -95,7 +95,9 @@
   backdrop-filter: blur(20px) saturate(1.4);
 }
 
+/* Buttons are inline by default, which would ignore the auto margins. */
 .actionBar > * {
+  display: flex;
   max-width: 34rem;
   margin-inline: auto;
 }

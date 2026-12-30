@@ -9,6 +9,7 @@ import { teachingWeek } from '../../data/selectors';
 import { useStore } from '../../data/store';
 import { classSlots } from '../../data/student';
 import { downloadCalendar } from '../../lib/files';
+import { blockedInPreview } from '../../components/preview';
 import { useDocumentTitle, useNow } from '../../lib/hooks';
 import { SessionList } from './shared';
 import styles from './TimetablePage.module.css';
@@ -28,6 +29,7 @@ export function TimetablePage() {
   const today = startOfDay(now);
 
   const addToCalendar = () => {
+    if (blockedInPreview('Downloading')) return;
     downloadCalendar(
       'loumoo-timetable.ics',
       slots.map((slot) => {

@@ -3,6 +3,7 @@ import { useRef, type CSSProperties } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import { Button, ButtonLink } from '../../components/Button';
 import { Wordmark } from '../../components/Logo';
+import { sandboxed } from '../../components/preview';
 import { Masonry, type MasonryEntry } from '../../components/Masonry';
 import { Photo } from '../../components/Photo';
 import { NoteCard, PinCard, pinWeight } from '../../components/PinCard';
@@ -120,20 +121,23 @@ export function DiscoverPage() {
 function Masthead() {
   const savedCount = useStore((s) => s.saved.length);
   return (
-    <header className={styles.masthead}>
-      <Link to="/" aria-label="LOUMOO University home" className={styles.brand}>
-        <Wordmark />
-      </Link>
-      <div className={styles.tools}>
-        <Link to="/search" viewTransition className={styles.tool} aria-label="Search">
-          <MagnifyingGlass size={24} aria-hidden />
+    <>
+      <header className={styles.masthead}>
+        <Link to="/" aria-label="LOUMOO University home" className={styles.brand}>
+          <Wordmark />
         </Link>
-        <Link to="/profile/saved" viewTransition className={styles.tool} aria-label={savedCount ? `Saved, ${savedCount} items` : 'Saved'}>
-          <BookmarkSimple size={24} aria-hidden />
-          {savedCount > 0 && <span className={styles.badge} aria-hidden />}
-        </Link>
-      </div>
-    </header>
+        <div className={styles.tools}>
+          <Link to="/search" viewTransition className={styles.tool} aria-label="Search">
+            <MagnifyingGlass size={24} aria-hidden />
+          </Link>
+          <Link to="/profile/saved" viewTransition className={styles.tool} aria-label={savedCount ? `Saved, ${savedCount} items` : 'Saved'}>
+            <BookmarkSimple size={24} aria-hidden />
+            {savedCount > 0 && <span className={styles.badge} aria-hidden />}
+          </Link>
+        </div>
+      </header>
+      {sandboxed && <p className={styles.preview}>Preview with sample content</p>}
+    </>
   );
 }
 

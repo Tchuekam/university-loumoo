@@ -4,6 +4,7 @@ import { Sheet } from '../../components/Sheet';
 import { showToast } from '../../components/toast';
 import type { Notification, NotificationKind } from '../../data/notifications';
 import type { Course } from '../../data/types';
+import { blockedInPreview } from '../../components/preview';
 import { downloadText } from '../../lib/files';
 import styles from './sheets.module.css';
 
@@ -92,6 +93,7 @@ export function MaterialList({ course }: { course: Course }) {
             type="button"
             className={styles.item}
             onClick={() => {
+              if (blockedInPreview('Downloading')) return;
               downloadText(`${course.code.replace(' ', '-')} ${material.title}.txt`, material.content);
               showToast('Downloading');
             }}
