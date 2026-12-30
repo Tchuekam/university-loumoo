@@ -31,26 +31,26 @@ quiz:
   - q: A service checks a fingerprint to confirm that the person at the counter is the account holder. What is this?
     options:
       - Identification.
-      - Authentication.
-      - Deduplication.
       - Netting.
-    answer: 1
+      - Deduplication.
+      - Authentication.
+    answer: 3
     why: It confirms a claimed identity.
   - q: Why does deduplication become harder as a register grows?
     options:
-      - Each new person must be compared with more records, so chance false matches add up.
+      - Large registers contain no errors.
       - Fingerprints change every week.
       - Computers cannot store millions of records.
-      - Large registers contain no errors.
-    answer: 0
+      - Each new person must be compared with more records, so chance false matches add up.
+    answer: 3
     why: The expected number of false matches grows with the size of the register.
   - q: Why can biometric checks exclude some people disproportionately?
     options:
-      - Fingerprints of manual workers or older people may be worn and fail repeatedly.
       - Only city dwellers have fingers.
+      - Fingerprints of manual workers or older people may be worn and fail repeatedly.
       - Biometrics are never used in rural areas.
       - They require a bank account.
-    answer: 0
+    answer: 1
     why: Failure is concentrated on particular people rather than spread evenly.
   - q: What did Kenya's High Court decide in October 2021 about Huduma cards?
     options:
@@ -62,19 +62,19 @@ quiz:
     why: The court applied the Data Protection Act and required an assessment first.
   - q: Which practice follows the principle of data minimisation?
     options:
-      - Collecting every document a customer owns, in case it is useful.
       - Collecting only what a service needs for its purpose and deleting it when no longer needed.
+      - Collecting every document a customer owns, in case it is useful.
       - Sharing data with any business that asks.
       - Keeping records forever.
-    answer: 1
+    answer: 0
     why: Less data held means less harm if it is lost or misused.
   - q: A country's registration of SIM cards requires a national ID number. What risk follows for people without one?
     options:
       - They pay less for calls.
-      - They may lose their phone line and services linked to it.
       - Nothing changes for them.
+      - They may lose their phone line and services linked to it.
       - Their phones gain extra features.
-    answer: 1
+    answer: 2
     why: Linking services to identity can cut off people who cannot obtain it.
   - q: Which is a benefit of building shared systems for identity and payments?
     options:

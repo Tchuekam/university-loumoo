@@ -35,58 +35,58 @@ quiz:
   - q: A government taxes every mobile money transfer. Which response is most likely among some users?
     options:
       - They send more transfers than before.
-      - Some return to cash or find untaxed ways to pay.
-      - They stop earning money.
       - Nothing changes, because taxes never affect behaviour.
-    answer: 1
+      - They stop earning money.
+      - Some return to cash or find untaxed ways to pay.
+    answer: 3
     why: A tax on a transaction raises the price of using that channel, so some people switch.
   - q: What did Ghana do with its levy on electronic transfers in 2025?
     options:
-      - It abolished it.
-      - It doubled it.
       - It extended it to cash.
+      - It doubled it.
+      - It abolished it.
       - It replaced it with a tax on radios.
-    answer: 0
+    answer: 2
     why: The levy, introduced in 2022 and reduced in 2023, was abolished in April 2025.
   - q: Under the destination principle, where is a streaming subscription bought by a resident of Cameroon taxed?
     options:
-      - Where the company has its head office.
       - In the country of the customer.
+      - Where the company has its head office.
       - Nowhere.
       - Only where the servers are.
-    answer: 1
+    answer: 0
     why: Consumption taxes follow the customer.
   - q: What happened at the WTO ministerial conference in Yaoundé in March 2026 to the moratorium on duties on electronic transmissions?
     options:
       - It was made permanent.
-      - It was not renewed and lapsed.
       - It was extended for ten years.
+      - It was not renewed and lapsed.
       - It was never discussed.
-    answer: 1
+    answer: 2
     why: Members did not reach consensus, and the moratorium expired at the end of the month.
   - q: What does the AfCFTA Protocol on Digital Trade need before it can take effect?
     options:
       - Nothing, because adoption is enough.
-      - A minimum number of ratifications by member states.
-      - Approval by every company in Africa.
       - A vote by the World Trade Organization.
-    answer: 1
+      - Approval by every company in Africa.
+      - A minimum number of ratifications by member states.
+    answer: 3
     why: It enters into force once twenty-two states have ratified it.
   - q: A tax is charged to a company, which then raises its prices. Who may bear it?
     options:
       - Only the company's owners, always.
-      - Partly customers, depending on how they respond to the price.
-      - Only the tax office.
       - Nobody.
-    answer: 1
+      - Only the tax office.
+      - Partly customers, depending on how they respond to the price.
+    answer: 3
     why: The legal payer and the person who bears the cost can differ.
   - q: Which record is most useful when a cross-border buyer disputes a sale?
     options:
       - A memory of a phone call.
-      - A dated order with price, delivery terms and proof of delivery.
-      - A logo.
       - The number of social media followers.
-    answer: 1
+      - A logo.
+      - A dated order with price, delivery terms and proof of delivery.
+    answer: 3
     why: Evidence of what was agreed and delivered decides disputes.
 ---
 

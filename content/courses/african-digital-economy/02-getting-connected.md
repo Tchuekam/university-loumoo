@@ -57,35 +57,35 @@ quiz:
     why: Two per cent of 120,000 is 2,400.
   - q: Why can an average price that meets the affordability target still leave many people unable to afford data?
     options:
-      - Averages hide people whose incomes are far below the mean.
+      - The target only applies to businesses.
       - Prices are always rounded.
       - Data cannot be sold to poorer people.
-      - The target only applies to businesses.
-    answer: 0
+      - Averages hide people whose incomes are far below the mean.
+    answer: 3
     why: Where incomes are very unequal, most people earn less than the average.
   - q: What happened to Ethiopia's telecom market after 2021?
     options:
-      - The state monopoly was strengthened.
       - A second operator, led by Safaricom, was licensed and began service in 2022.
+      - The state monopoly was strengthened.
       - All mobile services were stopped.
       - Foreign firms were banned from the sector.
-    answer: 1
+    answer: 0
     why: The award ended a long monopoly and later allowed a second mobile money service.
   - q: Which factor beyond price and coverage can keep a person offline?
     options:
       - The colour of the handset.
-      - Difficulty reading, a lack of content in their language or lack of electricity to charge.
-      - The number of countries in Africa.
       - The speed of submarine cables alone.
-    answer: 1
+      - The number of countries in Africa.
+      - Difficulty reading, a lack of content in their language or lack of electricity to charge.
+    answer: 3
     why: Skills, relevance and power are as necessary as a signal.
   - q: What does a mobile operator need from government to offer service on radio frequencies?
     options:
-      - A licence for spectrum.
+      - A submarine cable.
       - A patent on radio waves.
       - Permission from each user.
-      - A submarine cable.
-    answer: 0
+      - A licence for spectrum.
+    answer: 3
     why: Spectrum is a shared resource allocated by licence.
 ---
 

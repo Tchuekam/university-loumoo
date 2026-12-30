@@ -37,27 +37,27 @@ sources:
 quiz:
   - q: What does interoperability between two mobile money services allow?
     options:
-      - A customer of one to send money directly to a customer of the other.
-      - Both services to use the same advertising.
       - Customers to pay no fees anywhere.
+      - Both services to use the same advertising.
+      - A customer of one to send money directly to a customer of the other.
       - Either service to stop using agents.
-    answer: 0
+    answer: 2
     why: Interoperability connects the customers of different providers.
   - q: In a day, provider A owes provider B 40 million and B owes A 35 million. After netting, what is paid?
     options:
-      - 75 million each way.
       - A pays B 5 million.
+      - 75 million each way.
       - B pays A 5 million.
       - Nothing, because the amounts cancel completely.
-    answer: 1
+    answer: 0
     why: Only the difference of 5 million, owed by A, has to move.
   - q: What is the difference between clearing and settlement?
     options:
-      - Clearing checks and calculates obligations; settlement actually transfers the money that discharges them.
+      - Settlement comes before the payment is instructed.
       - They are two names for the same step.
       - Clearing is done by customers and settlement by agents.
-      - Settlement comes before the payment is instructed.
-    answer: 0
+      - Clearing checks and calculates obligations; settlement actually transfers the money that discharges them.
+    answer: 3
     why: A payment can be confirmed to the customer before the providers have settled between themselves.
   - q: Sending 200 dollars costs a fee of 2 dollars and uses an exchange rate that keeps 1.5 per cent. What is the total cost?
     options:
@@ -78,18 +78,18 @@ quiz:
   - q: During Nigeria's cash shortage in early 2023, what happened to the price of getting cash from agents?
     options:
       - It fell sharply.
-      - It rose steeply, with reports of charges of a fifth or more of the amount.
       - Agents stopped charging entirely.
+      - It rose steeply, with reports of charges of a fifth or more of the amount.
       - It was unchanged.
-    answer: 1
+    answer: 2
     why: Scarce cash was rationed by price, despite the central bank's warnings.
   - q: A transfer fails but the sender's account is debited. What should a good system provide?
     options:
-      - No record, to avoid confusion.
       - A transaction reference and a timely reversal or trace.
+      - No record, to avoid confusion.
       - A new charge for a second attempt.
       - A request that the sender share their PIN.
-    answer: 1
+    answer: 0
     why: Customers need to identify the payment and get their money back quickly.
 ---
 

@@ -31,10 +31,10 @@ quiz:
   - q: Which is an example of location-based platform work?
     options:
       - Translating documents for clients abroad.
-      - Labelling images from home.
       - Delivering meals ordered through an application.
+      - Labelling images from home.
       - Designing a logo online.
-    answer: 2
+    answer: 1
     why: The work must be done in a specific place.
   - q: A rider earns 10,000 francs in fares, pays 20 per cent commission and spends 4,000 on fuel and rental. What remains?
     options:
@@ -47,18 +47,18 @@ quiz:
   - q: Which feature is an example of algorithmic management?
     options:
       - A manager meeting each worker weekly.
-      - Software that assigns jobs and deactivates accounts below a rating.
-      - A printed staff handbook.
       - A union meeting.
-    answer: 1
+      - A printed staff handbook.
+      - Software that assigns jobs and deactivates accounts below a rating.
+    answer: 3
     why: Software is carrying out tasks a supervisor would do.
   - q: Why might a platform worker be legally treated as an employee despite a contract that says otherwise?
     options:
-      - Courts may look at the reality of control and dependence, not only the label.
       - Contracts are never valid.
+      - Courts may look at the reality of control and dependence, not only the label.
       - All workers are employees by definition.
       - Platforms cannot make contracts.
-    answer: 0
+    answer: 1
     why: Legal tests in many places consider how the relationship actually works.
   - q: What did Kenya's 2022 rules on ride-hailing apps include?
     options:
@@ -78,11 +78,11 @@ quiz:
     why: The court let the cases proceed in Kenya without deciding the merits.
   - q: Why can a high number of trips still leave a rider with little?
     options:
-      - Commission, fuel, rental and waiting time can take most of the money.
+      - Platforms charge customers nothing.
       - Fares are never paid.
       - Trips do not count as work.
-      - Platforms charge customers nothing.
-    answer: 0
+      - Commission, fuel, rental and waiting time can take most of the money.
+    answer: 3
     why: What matters is what remains after costs, per hour worked.
 ---
 

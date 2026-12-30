@@ -25,15 +25,14 @@ sources:
   - jordan-mooc
   - andela-2019
   - andela-cio
-  - wb-digital-africa
 quiz:
   - q: Which belongs to basic digital literacy?
     options:
-      - Designing a distributed database.
       - Spotting a suspicious message and keeping a PIN private.
+      - Designing a distributed database.
       - Training a machine learning model.
       - Writing a kernel driver.
-    answer: 1
+    answer: 0
     why: Safety and judgement with everyday tools are foundational.
   - q: A course has a 10 per cent completion rate and 30 per cent of completers find relevant work. What share of those who started found work?
     options:
@@ -45,43 +44,43 @@ quiz:
     why: 30 per cent of the 10 per cent who finished is 3 per cent of starters.
   - q: Why can a programme with a high placement rate still mislead?
     options:
-      - It may admit only people who would likely have succeeded anyway.
       - Placement is never measured.
+      - It may admit only people who would likely have succeeded anyway.
       - High rates are impossible.
       - Employers never hire from programmes.
-    answer: 0
+    answer: 1
     why: Selection at entry affects results independently of what was taught.
   - q: What did Andela announce in September 2019?
     options:
       - It would stop all work in Africa.
-      - It would cut many junior developers and focus on more experienced ones.
-      - It would train only university professors.
       - It would become a bank.
-    answer: 1
+      - It would train only university professors.
+      - It would cut many junior developers and focus on more experienced ones.
+    answer: 3
     why: Demand from clients was for more experienced engineers.
   - q: Which is the strongest evidence of skill for a first job?
     options:
       - A list of videos watched.
-      - A working project with code and an explanation of decisions.
       - A long list of technology names.
+      - A working project with code and an explanation of decisions.
       - A certificate with no assessment.
-    answer: 1
+    answer: 2
     why: Real work shows what a person can actually do.
   - q: What did Katy Jordan's 2015 analysis find about large online courses?
     options:
-      - Almost everyone finished.
       - The median completion rate was low, around an eighth.
+      - Almost everyone finished.
       - Nobody ever finished.
       - Longer courses were completed more often.
-    answer: 1
+    answer: 0
     why: The median was about 12.6 per cent, with longer courses completed less.
   - q: Which practice most improves a weak skill?
     options:
       - Repeating tasks one already does well.
-      - Working on the specific weakness with feedback.
-      - Reading the same chapter again without testing.
       - Waiting for more motivation.
-    answer: 1
+      - Reading the same chapter again without testing.
+      - Working on the specific weakness with feedback.
+    answer: 3
     why: Targeted practice with feedback changes performance.
 ---
 
@@ -170,7 +169,7 @@ The hardest step is often the first. Employers want experience; newcomers cannot
 > [!CASE] Andela changes course, 2019
 > Andela, founded in 2014, recruited talented people in African countries, trained them as software developers and placed them with companies abroad. It became widely known as a route into the global software industry. In September 2019 it announced that it was cutting about 420 junior developers, in Nigeria, Uganda and Kenya, and ending its entry-level programmes there, to concentrate on more experienced engineers, whom client companies increasingly wanted.
 >
-> The decision shows that training people and matching them to paid work are different problems, that demand for juniors can shrink when employers tighten budgets and that a single route into an industry is fragile. It also showed the lasting value of what had been taught: many former participants went on to work elsewhere.
+> The decision shows that training people and matching them to paid work are different problems, that demand for juniors can shrink when employers tighten budgets and that a single route into an industry is fragile. Other companies held open days for those affected, and some of them soon found new work.
 
 ## What employers can do
 

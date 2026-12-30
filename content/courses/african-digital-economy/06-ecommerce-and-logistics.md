@@ -29,19 +29,19 @@ sources:
 quiz:
   - q: What distinguishes a marketplace from a retailer?
     options:
-      - A marketplace connects independent sellers with buyers and mostly does not own the stock.
       - A marketplace never delivers anything.
+      - A marketplace connects independent sellers with buyers and mostly does not own the stock.
       - A retailer cannot sell online.
       - A marketplace has no fees.
-    answer: 0
+    answer: 1
     why: The marketplace earns fees from trades between others.
   - q: Why does cash on delivery raise the cost of selling online?
     options:
       - Cash cannot be counted.
-      - Some customers refuse or are absent, so the delivery is paid for without a sale.
       - It is illegal in most countries.
+      - Some customers refuse or are absent, so the delivery is paid for without a sale.
       - It requires a smartphone.
-    answer: 1
+    answer: 2
     why: Failed deliveries are costly, and the cash must also be handled.
   - q: An order is worth 20,000 francs, the platform keeps 10 per cent and delivery costs 1,500 francs, which the buyer pays. If the delivery succeeds, what is the platform's contribution before other costs?
     options:
@@ -53,11 +53,11 @@ quiz:
     why: The 2,000 francs fee plus the 1,500 delivery fee minus the 1,500 delivery cost leaves 2,000.
   - q: Why does delivery density lower the cost per order?
     options:
-      - A rider's time and fuel are shared among more deliveries on one route.
-      - Dense areas have no traffic.
       - Customers in dense areas pay no fees.
+      - Dense areas have no traffic.
+      - A rider's time and fuel are shared among more deliveries on one route.
       - Parcels become smaller.
-    answer: 0
+    answer: 2
     why: Costs per route are spread across more stops.
   - q: Which arrangement most directly protects a buyer who pays before receiving goods?
     options:
@@ -70,10 +70,10 @@ quiz:
   - q: What did Jumia announce in October 2024?
     options:
       - It was entering fifty new countries.
-      - It would leave South Africa and Tunisia to concentrate on other markets.
       - It was stopping all e-commerce.
+      - It would leave South Africa and Tunisia to concentrate on other markets.
       - It was buying a mobile operator.
-    answer: 1
+    answer: 2
     why: The company narrowed its footprint to markets with better prospects.
   - q: Why does social commerce suit many small sellers?
     options:

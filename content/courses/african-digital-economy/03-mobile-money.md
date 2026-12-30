@@ -29,42 +29,42 @@ quiz:
   - q: A customer deposits 20,000 francs with an agent. What happens to the agent's balances?
     options:
       - Cash falls and float rises by 20,000.
-      - Cash rises and float falls by 20,000.
       - Both rise by 20,000.
+      - Cash rises and float falls by 20,000.
       - Neither changes until the end of the month.
-    answer: 1
+    answer: 2
     why: The agent takes notes and sends electronic money from their own account to the customer's.
   - q: Why can an agent be unable to serve a withdrawal even though they hold plenty of float?
     options:
       - Float cannot be used on weekends.
-      - A withdrawal requires cash from the drawer, and they may have too little.
-      - Customers must withdraw from banks.
       - The network only allows deposits.
-    answer: 1
+      - Customers must withdraw from banks.
+      - A withdrawal requires cash from the drawer, and they may have too little.
+    answer: 3
     why: Withdrawals turn electronic money into cash, so the limit is the cash on hand.
   - q: What is the purpose of a safeguarding or trust account?
     options:
       - To earn the agent a commission.
-      - To keep customers' money apart from the provider's own, so it is not lost if the provider fails.
       - To stop customers from using their balance.
+      - To keep customers' money apart from the provider's own, so it is not lost if the provider fails.
       - To pay taxes on behalf of users.
-    answer: 1
+    answer: 2
     why: Separation protects customers from the provider's creditors and misuse.
   - q: Suri and Jack's study of M-Pesa measured access to the service mainly by
     options:
-      - The number of agents near each household.
+      - Each person's own reports of being happy with the service.
       - The price of handsets.
       - The number of bank branches.
-      - Each person's own reports of being happy with the service.
-    answer: 0
+      - The number of agents near each household.
+    answer: 3
     why: Changes in agent density near households were used to estimate the effect.
   - q: What is the critics' main doubt about that method?
     options:
-      - Agents may open where households are already becoming better off.
-      - Households cannot be surveyed.
       - Kenya has no agents.
+      - Households cannot be surveyed.
+      - Agents may open where households are already becoming better off.
       - The study ignored all households with phones.
-    answer: 0
+    answer: 2
     why: If prosperity attracts agents, the link could run the other way.
   - q: A buyer shows a shopkeeper a text message saying they have paid. What should the shopkeeper do?
     options:

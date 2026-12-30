@@ -28,55 +28,54 @@ sources:
   - mkopa-customers
   - mission-300
   - wb-digital-africa
-  - shapshak-ted
 quiz:
   - q: A service needs a new smartphone and a steady connection, but its target users have basic phones. What is the most sensible response?
     options:
       - Launch and wait for users to upgrade.
-      - Design for the phones and connections they have, or add a person who assists.
-      - Raise the price.
       - Remove the service's main function.
-    answer: 1
+      - Raise the price.
+      - Design for the phones and connections they have, or add a person who assists.
+    answer: 3
     why: A product that does not fit its users' devices and networks will not reach them.
   - q: What did Jenny Aker's study of grain markets in Niger find after mobile phone coverage arrived?
     options:
-      - Price differences between markets fell.
       - Harvests doubled.
+      - Price differences between markets fell.
       - Grain stopped being sold.
       - All farmers bought smartphones.
-    answer: 0
+    answer: 1
     why: Better information reduced the spread of prices between markets by roughly a tenth or more.
   - q: A meta-analysis of digital farm advice found modest average gains in yields. What follows?
     options:
-      - The advice is useless.
       - Small gains at very low cost per farmer can still be worthwhile, though they are no transformation.
+      - The advice is useless.
       - Yields always double.
       - Advice should be given only by drone.
-    answer: 1
+    answer: 0
     why: The size of an effect must be compared with its cost and reach.
   - q: In a pay-as-you-go business, what happens to profit when more customers stop paying?
     options:
       - It rises.
-      - It falls, because revenue is lost while the cost of the equipment has been paid.
       - It stays the same.
+      - It falls, because revenue is lost while the cost of the equipment has been paid.
       - It becomes impossible to calculate.
-    answer: 1
+    answer: 2
     why: The company pays for the equipment up front and earns only as customers pay.
   - q: Why is a concierge test useful?
     options:
-      - It reveals whether people will pay and what goes wrong before money is spent on software.
       - It removes the need for customers.
+      - It reveals whether people will pay and what goes wrong before money is spent on software.
       - It guarantees success.
       - It replaces all accounting.
-    answer: 0
+    answer: 1
     why: Manual delivery is slow but cheap to change.
   - q: A device maker can lock a phone remotely when a payment is missed. Which question matters most?
     options:
-      - Whether the lock is in a nice colour.
       - Whether customers understood the terms, how hardship is handled and what access remains for emergencies.
+      - Whether the lock is in a nice colour.
       - Whether the company has a large office.
       - Whether competitors use the same font.
-    answer: 1
+    answer: 0
     why: Remote control of a device creates real power over people who may depend on it.
   - q: Which is the best first measure of whether a small new service is wanted?
     options:
@@ -114,7 +113,7 @@ Advice sent by phone, a digital **extension service**, has been tested in severa
 
 ## Health: moving what is needed
 
-In health care, digital tools can schedule, remind, record and connect, and can also steer physical deliveries. From 2016, the company Zipline worked with Rwanda's government to fly blood to hospitals by drone, with orders placed by phone and packages dropped by parachute. A study published in The Lancet Global Health in 2022, covering deliveries to twenty facilities, found that drones delivered on average 79 minutes faster than road transport and that the number of blood units expiring unused fell by two thirds after a year of service. The study did not analyse cost-effectiveness, which a ministry would need before extending such a system.
+In health care, digital tools can schedule, remind, record and connect, and can also steer physical deliveries. From 2016, the company Zipline worked with Rwanda's government to fly blood to hospitals by drone, with orders placed by phone and packages dropped by parachute. A study published in The Lancet Global Health in 2022, covering deliveries to twenty facilities, found that drones delivered on average 79 minutes faster than the estimated journey by road and that the number of blood units expiring unused fell by two thirds after a year of service. The study did not analyse cost-effectiveness, which a ministry would need before extending such a system.
 
 The example shows that the digital layer is one part of a working service: it needs a central store of blood, trained staff, reliable ordering, safe airspace rules and a public buyer willing to pay. A tool that solves one part while ignoring the others tends to remain a pilot.
 

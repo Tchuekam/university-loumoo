@@ -24,7 +24,6 @@ sources:
   - partech-2023
   - stripe-paystack
   - paystack-founding
-  - ifc-econ-africa
   - startup-acts
 quiz:
   - q: A company is valued at 2 million before an investor adds 500,000. What share does the investor own?
@@ -37,27 +36,27 @@ quiz:
     why: The value after investment is 2.5 million, and 500,000 is a fifth of it.
   - q: Why do venture investors need some companies to grow enormously?
     options:
-      - Most of their investments return little or nothing, so a few must repay the whole fund.
+      - They only invest in one company.
       - Small gains are illegal.
       - Their money has no cost.
-      - They only invest in one company.
-    answer: 0
+      - Most of their investments return little or nothing, so a few must repay the whole fund.
+    answer: 3
     why: Returns in venture portfolios are highly uneven.
   - q: What is an important difference between debt and equity?
     options:
-      - Debt must be repaid with interest on agreed terms; equity investors share the gains and losses.
       - Equity must be repaid monthly.
+      - Debt must be repaid with interest on agreed terms; equity investors share the gains and losses.
       - Debt gives ownership of the company.
       - There is no difference.
-    answer: 0
+    answer: 1
     why: Debt creates a fixed obligation, which is risky without steady revenue.
   - q: What did Partech report about African tech funding in 2023?
     options:
       - It doubled.
-      - It fell sharply from 2022.
       - It was zero.
+      - It fell sharply from 2022.
       - It came only from debt.
-    answer: 1
+    answer: 2
     why: Total funding fell by close to half.
   - q: A liquidation preference mainly matters when
     options:
@@ -70,10 +69,10 @@ quiz:
   - q: A small bakery wants to buy an oven. Which source is usually most suitable?
     options:
       - Venture capital seeking a hundredfold return.
-      - Savings, a loan or credit matched to its steady income.
-      - A public listing on a foreign exchange.
       - An unpaid competition prize only.
-    answer: 1
+      - A public listing on a foreign exchange.
+      - Savings, a loan or credit matched to its steady income.
+    answer: 3
     why: Its growth is steady and modest, which venture capital does not suit.
   - q: What is an exit?
     options:

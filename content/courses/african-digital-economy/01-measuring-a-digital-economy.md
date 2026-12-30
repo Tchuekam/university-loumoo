@@ -30,10 +30,10 @@ quiz:
   - q: Which of these belongs to the core digital sector rather than the wider digitalised economy?
     options:
       - A farmer who checks prices by text message.
-      - A company that builds and runs mobile networks.
       - A shop that accepts mobile money.
+      - A company that builds and runs mobile networks.
       - A teacher who sends homework by messaging app.
-    answer: 1
+    answer: 2
     why: Telecoms and software produce digital services themselves, while the others use them in other activities.
   - q: An agent moves 100,000 francs for customers and earns 500 francs in commission. What is closest to the value the agent adds?
     options:
@@ -45,43 +45,43 @@ quiz:
     why: The money moved belongs to the customers; only the service the agent performs is production.
   - q: Why did Nigeria's estimated GDP rise sharply in April 2014?
     options:
-      - The economy doubled in a single month.
       - The statistics were updated to count and weigh activities that had grown since 1990.
+      - The economy doubled in a single month.
       - The currency was replaced.
       - Oil prices tripled overnight.
-    answer: 1
+    answer: 0
     why: Rebasing changed the measurement, not the incomes people actually earned.
   - q: A report says a country's internet economy will reach a certain share of GDP by 2030. What should you ask first?
     options:
-      - What is counted, who produced the estimate and on what assumptions.
+      - Whether the report has many pages.
       - Whether the figure is round.
       - Which colour the chart uses.
-      - Whether the report has many pages.
-    answer: 0
+      - What is counted, who produced the estimate and on what assumptions.
+    answer: 3
     why: Definitions and assumptions can change such an estimate by a large amount.
   - q: Why is a free messaging service hard to see in GDP?
     options:
-      - It is illegal to count it.
       - No price is paid for it, so its value to users is not recorded.
+      - It is illegal to count it.
       - It uses no electricity.
       - Only foreign companies can offer it.
-    answer: 1
+    answer: 0
     why: National accounts mostly record transactions with prices.
   - q: What does the high share of informal employment in Africa imply for measuring digital activity?
     options:
-      - Digital work does not exist.
       - Much activity, including digitally arranged work, may be missed or poorly recorded.
+      - Digital work does not exist.
       - All digital businesses are informal.
       - GDP is always too high.
-    answer: 1
+    answer: 0
     why: Unregistered work leaves few records for statisticians to use.
   - q: Two countries have the same number of mobile money accounts per person. What can you conclude about their use of mobile money?
     options:
-      - They use it equally.
       - Little without knowing how many accounts are active and what they are used for.
+      - They use it equally.
       - The larger country uses it more.
       - Neither uses cash.
-    answer: 1
+    answer: 0
     why: Registered accounts include many that are dormant or duplicated.
 ---
 

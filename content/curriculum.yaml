@@ -49,7 +49,7 @@ business:
   - { id: entrepreneurship, title: Entrepreneurship, level: 1, status: published }
   - { id: startup-creation, title: Startup Creation, level: 2, status: planned, after: [entrepreneurship] }
   - { id: digital-business-models, title: Digital Business Models, level: 2, status: planned }
-  - { id: african-digital-economy, title: The African Digital Economy, level: 1, status: planned }
+  - { id: african-digital-economy, title: The African Digital Economy, level: 1, status: published }
   - { id: business-strategy, title: Business Strategy, level: 2, status: planned }
   - { id: business-operations, title: Business Operations, level: 2, status: planned }
   - { id: financial-management, title: Financial Management, level: 2, status: planned }

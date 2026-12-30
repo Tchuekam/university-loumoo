@@ -34,59 +34,59 @@ sources:
 quiz:
   - q: Which of these is personal data?
     options:
-      - The average price of tomatoes this month.
       - A customer's name linked to their phone number and delivery address.
+      - The average price of tomatoes this month.
       - The number of days in a week.
       - A company's published share price.
-    answer: 1
+    answer: 0
     why: It relates to an identifiable person.
   - q: A business collects customers' birthdays although it never uses them. Which principle is it breaking?
     options:
-      - Data minimisation.
       - Interoperability.
+      - Data minimisation.
       - Netting.
       - Portability.
-    answer: 0
+    answer: 1
     why: Only data needed for a purpose should be collected.
   - q: What should a business do first when it discovers that a customer list may have been exposed?
     options:
       - Delete all records of the event.
-      - Stop the leak and find out what was exposed.
-      - Wait to see whether anyone complains.
       - Blame the customers.
-    answer: 1
+      - Wait to see whether anyone complains.
+      - Stop the leak and find out what was exposed.
+    answer: 3
     why: Containment and assessment come before notification and repair.
   - q: When did the Malabo Convention enter into force?
     options:
-      - 2014, when it was adopted.
       - 2023, after enough states had ratified it.
+      - 2014, when it was adopted.
       - It has never entered into force.
       - In 1990, before it was drafted.
-    answer: 1
+    answer: 0
     why: It needed fifteen ratifications, reached in 2023.
   - q: Why do internet shutdowns harm businesses that are not the target?
     options:
-      - Payments, orders and communication all stop for everyone in the area.
       - Only government websites are affected.
+      - Payments, orders and communication all stop for everyone in the area.
       - Businesses do not use networks.
       - Shutdowns speed up connections elsewhere.
-    answer: 0
+    answer: 1
     why: A shutdown cuts all uses at once.
   - q: A law against "false information online" is vaguely worded. What is the risk?
     options:
-      - It could be used to punish legitimate criticism or journalism.
-      - It makes all fraud legal.
       - It prevents banks from operating.
+      - It makes all fraud legal.
+      - It could be used to punish legitimate criticism or journalism.
       - There is no possible risk.
-    answer: 0
+    answer: 2
     why: Vague offences give wide discretion to those who enforce them.
   - q: Under a data protection law, a customer asks what information a shop holds about them. The shop should
     options:
       - Refuse, because records belong only to the shop.
-      - Provide it, within the time and conditions the law sets.
       - Charge a very high fee to discourage the request.
+      - Provide it, within the time and conditions the law sets.
       - Delete the request unread.
-    answer: 1
+    answer: 2
     why: The right of access is a core right in data protection law.
 ---
 

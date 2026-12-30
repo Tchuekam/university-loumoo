@@ -1,0 +1,847 @@
+code: ECO 101
+title: The African Digital Economy
+school: business
+discipline: Digital Economy
+level: Introductory
+motif: broadcast
+summary: See how connection, mobile money, identity, commerce, work, finance, skills and rules shape what people and firms can do online in Africa, with Central Africa as a recurring reference.
+
+description:
+  - The digital economy is more than applications and start-ups. It is the masts, cables and power that connect people, the mobile money agent at the corner, the identity register, the delivery rider, the person labelling images for a firm abroad and the laws that govern them all. This course explains how these pieces work and how they depend on one another, drawing on research and reporting from across the continent. It follows Kolo Fresh, an invented business that Ngwe runs from Douala, ordering vegetables from farmers around Mbouda for restaurants and shops.
+  - The twelve chapters cover measurement, connectivity, mobile money, payments, digital identity, e-commerce and logistics, platform work, start-ups and investment, skills, data and cyber law, taxes and trade, and product design. Prices, laws and policies change quickly in this field, so figures carry their dates, and current rules should be checked with official sources before acting on them.
+
+prerequisites:
+  - No background in economics or technology is needed. You should be comfortable with arithmetic and percentages.
+  - A mobile phone, and curiosity about how services where you live actually work.
+  - The short Python examples can be read without running them, since each one shows its output.
+
+outcomes:
+  - Explain what the digital economy includes and judge claims about its size and growth.
+  - Work out why people stay offline and which remedy addresses coverage, price, devices or skills.
+  - Describe how mobile money, payment systems and identity work, including their risks and protections.
+  - Assess e-commerce, platform work and start-up finance using simple unit economics.
+  - Apply data protection, consumer, tax and trade rules to a small business, and know where to check the current law.
+  - Design and test a digital service that fits the constraints of the people it serves.
+
+project:
+  title: Map and test a digital opportunity where you live
+  hours: 30
+  brief: |
+    Choose a problem in your town that a digital service might help with, for example how market traders take orders,
+    how a clinic reminds patients or how a cooperative records deliveries. Study it before designing anything. Talk to the
+    people who have the problem, note the phones, connections, money and languages they actually use, and find out which
+    rules apply. Then design the smallest service that could help and test it by hand where that is safe and lawful.
+
+    Work in this order. Describe the people and the problem. Map the constraints with evidence. Look at what already
+    exists, including ways of coping without any technology. Design the service, including how people pay and what happens
+    when something fails. Estimate the unit economics. Run a small manual test if you can, with your own affordable limit
+    stated in advance. Finish with a recommendation to proceed, change or stop, and why.
+  deliverables:
+    - A constraint map covering connection, devices, money, identity, delivery and rules, with a source or observation for each claim.
+    - Anonymised notes from at least eight conversations with people who have the problem.
+    - A one-page service design showing the steps a user takes, how payment works and how failures and complaints are handled.
+    - A unit economics table with the main assumptions varied and the break-even condition identified.
+    - The results of a two-week manual test, or a clear account of why no test was run.
+    - A two-page memo recommending what to do next, including who could be harmed and how to prevent it.
+  rubric:
+    - criterion: Evidence about the market
+      weight: 30
+      excellent: Claims rest on observation, conversations or named sources, commitments are separated from polite interest and uncertainty is stated.
+    - criterion: Fit to real constraints
+      weight: 25
+      excellent: The design follows from the phones, connection, money, language and trust of the people served, not from what would be fashionable to build.
+    - criterion: Reasoning about money
+      weight: 25
+      excellent: Costs are complete, assumptions are visible and varied, and it is clear what must be true for the service to pay its way.
+    - criterion: Responsibility
+      weight: 20
+      excellent: Data, debt, safety, exclusion and failure are considered, with a way to complain and a plan for users if the service stops.
+
+exam:
+  - q: One study puts a country's digital economy at 4 per cent of GDP and another at 12 per cent. What is the most likely explanation?
+    options:
+      - One of the two must contain an arithmetic error.
+      - The studies draw the boundary differently, for example counting only technology firms or also digital use in other sectors.
+      - GDP was measured in different currencies and never converted.
+      - One study counted only the mobile phones sold in shops.
+    answer: 1
+    why: Definitions range from the producing sector alone to every activity that relies on digital tools, so figures are comparable only when the boundary is the same.
+  - q: A data plan costs 3,000 francs a month where average income per person is 100,000 francs. Against a target of no more than 2 per cent of monthly income, the plan is
+    options:
+      - above the target, since it takes 3 per cent.
+      - within the target, since it takes less than 5 per cent.
+      - exactly at the target.
+      - impossible to judge without knowing the network speed.
+    answer: 0
+    why: 3,000 is 3 per cent of 100,000, which is higher than 2 per cent.
+  - q: Which action most directly narrows the usage gap, meaning people who have coverage but do not use mobile internet?
+    options:
+      - Making suitable phones and data affordable, teaching basic skills and offering services people want.
+      - Building towers where there is no signal at all.
+      - Adding radio spectrum for operators in the capital.
+      - Raising import duties on handsets.
+    answer: 0
+    why: Coverage already exists for these people, so the barriers are cost, skills, relevance and safety.
+  - q: A study finds that households near many mobile money agents prospered more than households near few. What is the main risk in concluding that the agents caused this?
+    options:
+      - Mobile money cannot be used in rural areas.
+      - Agents do not handle money.
+      - Households cannot be surveyed more than once.
+      - Places with many agents may differ in other ways, such as faster growth or better roads.
+    answer: 3
+    why: Agents tend to open where business is good, so other differences between places can explain part of the result.
+  - q: Wallet A owes wallet B 30 million, B owes C 30 million and C owes A 30 million. Under multilateral netting, how much needs to be paid?
+    options:
+      - 90 million.
+      - Nothing.
+      - 30 million.
+      - 60 million.
+    answer: 1
+    why: Each owes exactly as much as it is owed, so every net position is zero.
+  - q: A worker sends money home. The fee is 3 per cent and the exchange rate offered is 4 per cent worse than the market rate. What does the transfer cost?
+    options:
+      - 3 per cent, because only the fee is a cost.
+      - About 7 per cent, combining the fee and the exchange margin.
+      - 1 per cent, because the two partly cancel.
+      - 4 per cent, because only the rate matters.
+    answer: 1
+    why: The margin in the exchange rate is paid by the sender just as the fee is.
+  - q: A social programme verifies people by fingerprint, and the prints of many older farmers often fail to read. What should the design include?
+    options:
+      - A second way to prove identity and a human process, so that no eligible person is turned away.
+      - A rule that anyone whose print fails twice loses the benefit.
+      - More fingerprint readers of the same kind.
+      - Publication of the failed names to encourage them to try again.
+    answer: 0
+    why: Biometric checks fail more often for some groups, so a fallback is needed to avoid exclusion.
+  - q: A seller finds that three in ten cash-on-delivery orders are refused at the door. Which change most directly reduces the loss?
+    options:
+      - Raising every price by 30 per cent.
+      - Stopping all advertising.
+      - Shipping without checking addresses to save time.
+      - Confirming orders by phone and, where trust allows, asking for a small deposit.
+    answer: 3
+    why: Confirmation and a deposit reduce orders that the buyer never meant to accept or cannot receive.
+  - q: A platform sets fares, assigns jobs by algorithm and removes workers without appeal, while the contract calls them independent businesses. What matters most to a court deciding their status?
+    options:
+      - The label used in the contract.
+      - Whether the workers wear the company's colours in advertisements.
+      - The number of times the application has been downloaded.
+      - How much control the platform exercises over the work in practice.
+    answer: 3
+    why: Courts in many places look at the real working relationship, not only at the words chosen by one party.
+  - q: Investors put 2 million into a company with a pre-money valuation of 8 million. What share of the company do they buy?
+    options:
+      - 25 per cent.
+      - 20 per cent.
+      - 16 per cent.
+      - 80 per cent.
+    answer: 1
+    why: The value after investment is 10 million, and 2 million is one fifth of it.
+  - q: A young firm with irregular income takes a loan with fixed monthly repayments. What is the main danger?
+    options:
+      - Lenders take ownership of all the shares from the first day.
+      - Interest is never charged on loans to young firms.
+      - Payments fall due even in weak months and can use up the firm's cash.
+      - The firm is forbidden to hire while it owes money.
+    answer: 2
+    why: Debt creates a fixed obligation that does not shrink when sales do.
+  - q: Which plan is most likely to build a skill that a learner can show to an employer?
+    options:
+      - Watching as many tutorial videos as possible.
+      - Memorising the names of many tools.
+      - Making a small project each week, getting feedback and keeping the results in a portfolio.
+      - Reading the documentation once without trying anything.
+    answer: 2
+    why: Practice on real tasks with feedback builds ability, and the portfolio provides evidence of it.
+  - q: A shop plans to upload its customers' phone numbers to a marketing service abroad. What should it check first?
+    options:
+      - Whether the list has more than a thousand names.
+      - Whether the service has an attractive website.
+      - Whether its competitors already do the same.
+      - Whether the law allows this use and this transfer, and whether customers were told about it.
+    answer: 3
+    why: Using data for a new purpose and sending it abroad are both matters that data protection laws regulate.
+  - q: A government cuts mobile data across a region for several weeks. Which effect is most certain?
+    options:
+      - Households and businesses that rely on digital payments and messaging lose them for the duration.
+      - Only the people the government is concerned about are affected.
+      - Output rises because people are less distracted.
+      - Banks and agents continue exactly as before.
+    answer: 0
+    why: A shutdown stops every use of the network for everyone in the area.
+  - q: The same 100,000 francs is sent from a customer to a trader, then to a supplier, then to a farmer. With a tax of 1 per cent on each transfer, how much tax is collected in all?
+    options:
+      - 1,000 francs.
+      - 2,000 francs.
+      - 3,000 francs.
+      - 10,000 francs.
+    answer: 2
+    why: There are three transfers, each taxed 1,000 francs on the full amount moved.
+  - q: Why might a tax on a foreign platform's gross receipts end up being paid partly by local users?
+    options:
+      - Taxes on receipts are never actually collected.
+      - The law forbids the platform to change its prices.
+      - The platform can raise its local prices where users have few alternatives.
+      - Users always volunteer to pay a company's taxes.
+    answer: 2
+    why: Who bears a tax depends on how prices and behaviour adjust, not only on who is billed.
+  - q: A kit costs a firm 50,000 francs to buy and 6,000 to serve. A customer who finishes paying pays 70,000 in all, and one who stops pays 35,000. At roughly what share of stoppers does the firm make nothing?
+    options:
+      - 10 per cent.
+      - 25 per cent.
+      - 40 per cent.
+      - 70 per cent.
+    answer: 2
+    why: The average payment is 70,000 minus 35,000 times the share who stop, which equals the cost of 56,000 when that share is 40 per cent.
+  - q: An ordering service works well in the city but many orders fail in one village. What should the team do before deciding that villagers do not want it?
+    options:
+      - Close the village route immediately.
+      - Lower the price everywhere by half.
+      - Add more features to the application used in the city.
+      - Break the results down by place, phone type and step, and find out what actually fails.
+    answer: 3
+    why: An average or a single impression can hide a specific, fixable problem such as weak coverage or an unsuitable phone.
+
+resources:
+  - title: You don't need an app for that
+    url: https://www.ted.com/talks/toby_shapshak_you_don_t_need_an_app_for_that
+    by: Toby Shapshak, TEDGlobal 2013
+    kind: Video
+    note: A short talk on inventive uses of basic phones in Africa. It was recorded in 2013, so treat its figures as belonging to that time.
+  - title: "Digital Africa: Technological Transformation for Jobs"
+    url: https://openknowledge.worldbank.org/entities/publication/7bc68e4b-c73d-42bd-8c71-4e96b2ec03dd
+    by: Tania Begazo, Moussa Blimpo and Mark Dutz, World Bank
+    kind: Book
+    note: A free, openly licensed study of how digital technology affects firms and jobs across the continent.
+  - title: The Mobile Economy Africa 2025
+    url: https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-economy/africa-2025/
+    by: GSMA
+    kind: Reading
+    note: Industry figures on coverage, use and investment, published by the association of mobile operators.
+  - title: e-Conomy Africa 2020
+    url: https://www.ifc.org/en/insights-reports/2020/google-e-conomy
+    by: Google and International Finance Corporation
+    kind: Reading
+    note: An estimate of the continent's internet economy and its possible growth, with the assumptions behind it.
+  - title: "#KeepItOn campaign and shutdown reports"
+    url: https://www.accessnow.org/campaign/keepiton/
+    by: Access Now
+    kind: Reference
+    note: A running record of deliberate internet disruptions around the world.
+  - title: "DigComp 2.2: The Digital Competence Framework for Citizens"
+    url: https://publications.jrc.ec.europa.eu/repository/handle/JRC128415
+    by: European Commission Joint Research Centre
+    kind: Reference
+    note: A detailed, freely available description of digital competence with many examples.
+
+sources:
+  - id: google-ifc-2020
+    title: "e-Conomy Africa 2020"
+    by: "Google and International Finance Corporation"
+    url: "https://www.ifc.org/en/insights-reports/2020/google-e-conomy"
+    licence: "Copyright Google and IFC"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: usitc-nigeria
+    title: "Nigeria services briefing"
+    by: "United States International Trade Commission"
+    url: "https://www.usitc.gov/publications/332/executive_briefings/nigeria_srv_ebot_oh-final.pdf"
+    licence: "United States government work"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ilo-informal
+    title: "More than 60 per cent of the world’s employed population are in the informal economy"
+    by: "International Labour Organization"
+    url: "https://www.ilo.org/resource/news/more-60-cent-worlds-employed-population-are-informal-economy"
+    licence: "Copyright ILO"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: gsma-mea-2026
+    title: "Mobile technologies contributed $240 billion to Africa’s economy in 2025 as the continent enters a new phase of digital transformation"
+    by: "GSMA"
+    url: "https://www.gsma.com/newsroom/press-release/mobile-technologies-contributed-240-billion-to-africas-economy-in-2025-as-the-continent-enters-a-new-phase-of-digital-transformation/"
+    licence: "Copyright GSMA"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: gsma-momo-2026
+    title: "Mobile money accounted for $2 trillion in transactions in 2025, doubling since 2021 as active accounts continue to grow"
+    by: "GSMA"
+    url: "https://www.gsma.com/newsroom/press-release/mobile-money-accounted-for-2-trillion-in-transactions-in-2025-doubling-since-2021-as-active-accounts-continue-to-grow/"
+    licence: "Copyright GSMA"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: wb-digital-africa
+    title: "Digital Africa: Technological Transformation for Jobs"
+    by: "Begazo, Blimpo and Dutz, World Bank"
+    url: "https://openknowledge.worldbank.org/entities/publication/7bc68e4b-c73d-42bd-8c71-4e96b2ec03dd"
+    licence: "CC BY 3.0 IGO"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: gsma-mea-2025
+    title: "The Mobile Economy Africa 2025"
+    by: "GSMA"
+    url: "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-economy/africa-2025/"
+    licence: "Copyright GSMA"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: itu-africa-2025
+    title: "State of digital development and trends in the Africa region"
+    by: "International Telecommunication Union"
+    url: "https://www.itu.int/itu-d/reports/statistics/wp-content/uploads/sites/5/2025/04/2500037E_SDDT_2025_Africa_FINAL.pdf"
+    licence: "Copyright ITU"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: iea-access
+    title: "Access to electricity stagnates, leaving globally 730 million in the dark"
+    by: "International Energy Agency"
+    url: "https://iea.org/commentaries/access-to-electricity-stagnates-leaving-globally-730-million-in-the-dark"
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: aljazeera-ethiopia
+    title: "Ethiopia awards telecom licence to Safaricom-led consortium"
+    by: "Al Jazeera"
+    url: "https://www.aljazeera.com/amp/news/2021/5/22/ethiopia-awards-telecom-licence-to-safaricom-led-consortium"
+    licence: "Copyright Al Jazeera"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: techcabal-safaricom
+    title: "Safaricom Ethiopia launch"
+    by: "TechCabal"
+    url: "https://techcabal.com/2022/10/07/safaricom-ethiopia-launch/"
+    licence: "Copyright TechCabal"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: safaricom-ethiopia
+    title: "Safaricom lands licence to launch M-Pesa mobile money services in Ethiopia"
+    by: "African Business"
+    url: "https://african.business/2023/05/technology-information/safaricom-lands-licence-to-launch-m-pesa-mobile-money-services-in-ethiopia"
+    licence: "Copyright African Business"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: gsma-gender-2025
+    title: "Progress closing the mobile internet gender gap stalls: Mobile Gender Gap Report 2025"
+    by: "GSMA"
+    url: "https://www.gsma.com/newsroom/press-release/progress-closing-the-mobile-internet-gender-gap-stalls-in-lmics-gsma-mobile-gender-gap-report-2025"
+    licence: "Copyright GSMA"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: isoc-cables
+    title: "2024 West Africa submarine cable outage report"
+    by: "Internet Society"
+    url: "https://www.internetsociety.org/resources/doc/2024/2024-west-africa-submarine-cable-outage-report/"
+    licence: "Copyright Internet Society"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ethio-telebirr
+    title: "Ethio telecom 2022/23 annual business performance"
+    by: "Ethio telecom"
+    url: "https://www.ethiotelecom.et/ethio-telecom-2022-23-annual-business-performance/"
+    licence: "Copyright Ethio telecom"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: suri-jack
+    title: "Study: Mobile-money services lift Kenyans out of poverty"
+    by: "MIT News, on Suri and Jack, Science 354 (2016)"
+    url: "https://news.mit.edu/2016/mobile-money-kenyans-out-poverty-1208"
+    licence: "CC BY-NC-ND 3.0"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: bateman-2019
+    title: "Is fin-tech the new panacea for poverty alleviation and local development?"
+    by: "Bateman, Duvendack and Loubere, Review of African Political Economy 46 (2019)"
+    url: "https://research-portal.uea.ac.uk/en/publications/is-fin-tech-the-new-panacea-for-poverty-alleviation-and-local-dev/"
+    licence: "Copyright the authors"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cgap-credit
+    title: "It’s time to slow digital credit’s growth in East Africa"
+    by: "CGAP"
+    url: "https://cgap.org/node/3401"
+    licence: "Copyright CGAP"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cemac-2018
+    title: "Règlement CEMAC n° 04/18 relatif aux services de paiement"
+    by: "Communauté Économique et Monétaire de l’Afrique Centrale"
+    url: "https://www.sgg.cg/txts-droit-reg/cemac-reglement-2018-04-services-paiement.pdf"
+    licence: "Official legal text"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: afi-ghana
+    title: "Ghana’s first mobile money interoperability system deepens financial inclusion"
+    by: "Alliance for Financial Inclusion"
+    url: "https://www.afi-global.org/news/2018/05/ghanas-first-mobile-money-interoperability-system-deepens-financial-inclusion"
+    licence: "Copyright AFI"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: gsma-interop
+    title: "Tracking the journey towards mobile money interoperability"
+    by: "GSMA"
+    url: "https://www.gsma.com/mobilefordevelopment/wp-content/uploads/2020/08/GSMA_Tracking-the-journey-towards-mobile-money-interoperability-1.pdf"
+    licence: "Copyright GSMA"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: nibss-nip
+    title: "How NIBSS Instant Payment (NIP) powers Nigeria’s digital economy"
+    by: "Paystack"
+    url: "https://paystack.com/blog/operations/nibss-instant-payments-nip"
+    licence: "Copyright Paystack"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: iss-cemac
+    title: "Instant payments outpace Central Africa’s anti-money-laundering controls"
+    by: "Institute for Security Studies"
+    url: "https://issafrica.org/iss-today/instant-payments-outpace-central-africa-s-anti-money-laundering-controls"
+    licence: "Copyright ISS"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: beac-papss
+    title: "BEAC lays foundation for interoperable payments across Central Africa"
+    by: "Biometric Update"
+    url: "https://www.biometricupdate.com/202609/beac-lays-foundation-for-interoperable-payments-across-central-africa"
+    licence: "Copyright Biometric Update"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: bceao-pispi
+    title: "Lancement officiel de la Plateforme Interopérable du Système de Paiement Instantané (PI-SPI)"
+    by: "Banque Centrale des États de l’Afrique de l’Ouest"
+    url: "https://www.bceao.int/fr/content/lancement-officiel-de-la-plateforme-interoperable-du-systeme-de-paiement-instantane-pi-spi"
+    licence: "Copyright BCEAO"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: siips-2026
+    title: "State of Inclusive Instant Payment Systems in Africa 2026"
+    by: "AfricaNenda and partners, via FinDev Gateway"
+    url: "https://www.findevgateway.org/paper/2026/11/state-of-inclusive-instant-payment-systems-in-africa-2026"
+    licence: "Copyright the authors"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: papss-launch
+    title: "Operational roll-out of the Pan-African Payment and Settlement System"
+    by: "PAPSS"
+    url: "https://papss.com/media/afreximbank-and-afcfta-announce-the-operational-roll-out-of-the-pan-african-payment-and-settlement-system-papss/"
+    licence: "Copyright PAPSS"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: wb-rpw
+    title: "Remittance Prices Worldwide, first quarter 2025"
+    by: "World Bank"
+    url: "https://remittanceprices.worldbank.org/sites/default/files/rpw_main_report_and_annex_q125_1_0.pdf"
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: carnegie-naira
+    title: "Why Nigeria’s controversial naira redesign policy hasn’t met its objectives"
+    by: "Carnegie Endowment for International Peace"
+    url: "https://carnegieendowment.org/research/2024/01/why-nigerias-controversial-naira-redesign-policy-hasnt-met-its-objectives"
+    licence: "Copyright Carnegie Endowment"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: techcabal-cash
+    title: "Killing cash in Nigeria"
+    by: "TechCabal"
+    url: "https://techcabal.com/2023/04/24/killing-cash-in-nigeria/"
+    licence: "Copyright TechCabal"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: court-naira
+    title: "Supreme Court faults President Buhari on naira redesign policy"
+    by: "Africanews"
+    url: "https://www.africanews.com/2023/03/03/supreme-court-faults-president-buhari-on-naira-redesign-policy/"
+    licence: "Copyright Africanews"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: id4d-2025
+    title: "Global progress in identification: findings from the latest data"
+    by: "World Bank"
+    url: "https://blogs.worldbank.org/en/digital-development/global-progress-in-identification--3-findings-from-the-latest-da"
+    licence: "CC BY 3.0 IGO"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: g20-dpi
+    title: "G20 Digital Economy Ministers’ outcome document, 2023"
+    by: "G20 Information Centre, University of Toronto"
+    url: "https://g20.utoronto.ca/2023/230819-digital.html"
+    licence: "Official G20 text"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: nin-sim
+    title: "NCC announces final deadline for NIN-SIM linkage"
+    by: "Nairametrics"
+    url: "https://nairametrics.com/2024/08/28/ncc-announces-september-14-2024-as-final-deadline-for-nin-sim-linkage-2"
+    licence: "Copyright Nairametrics"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mosip
+    title: "Ethiopia, Morocco and Philippines explain MOSIP journeys"
+    by: "Biometric Update"
+    url: "https://www.biometricupdate.com/202403/ethiopia-morocco-philippines-explain-mosip-journeys-as-platform-registers-110m-digital-ids"
+    licence: "Copyright Biometric Update"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: kenya-2020
+    title: "Kenyan court ruling on Huduma Namba: the good, the bad and the lessons"
+    by: "Privacy International"
+    url: "https://privacyinternational.org/long-read/3373/kenyan-court-ruling-huduma-namba-identity-system-good-bad-and-lessons"
+    licence: "Copyright Privacy International"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: kenya-2021
+    title: "High Court of Kenya judgment on Huduma cards, 14 October 2021"
+    by: "Kenya Law"
+    url: "https://new.kenyalaw.org/akn/ke/judgment/kehc/2021/122/eng@2021-10-14"
+    licence: "Court judgment"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cameroon-2024
+    title: "Data protection laws of the world: Cameroon"
+    by: "DLA Piper"
+    url: "https://www.dlapiperdataprotection.com/?c=CM&t=law"
+    licence: "Copyright DLA Piper"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: jumia-results
+    title: "Jumia reports fourth quarter and full year 2025 results"
+    by: "Jumia Technologies"
+    url: "https://investor.jumia.com/news/news-details/2026/Jumia-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx"
+    licence: "Copyright Jumia"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: jumia-exit
+    title: "African online retailer Jumia to exit South Africa and Tunisia"
+    by: "Jumia Group"
+    url: "https://group.jumia.com/news/african-online-retailer-jumia-to-exit-south-africa-and-tunisia"
+    licence: "Copyright Jumia"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: jumia-2019
+    title: "Two weeks after Cameroon exit, Jumia closes shop in Tanzania"
+    by: "TechCabal"
+    url: "https://techcabal.com/2019/11/28/two-weeks-after-cameroon-exit-jumia-closes-shop-in-tanzania-in-pursuit-of-profits/"
+    licence: "Copyright TechCabal"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: jumia-food
+    title: "Jumia discontinues food delivery across seven markets"
+    by: "TechCrunch"
+    url: "https://techcrunch.com/2023/12/14/jumia-discontinues-food-delivery-across-seven-markets-shifts-focus-to-expanding-physical-goods-business"
+    licence: "Copyright TechCrunch"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cameroon-ecommerce
+    title: "Cameroon: cybercrime legislation profile"
+    by: "Council of Europe"
+    url: "https://www.coe.int/web/octopus/-/cameroon"
+    licence: "Copyright Council of Europe"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ilo-weso-2021
+    title: "World Employment and Social Outlook 2021: the role of digital labour platforms"
+    by: "International Labour Organization"
+    url: "https://www.ilo.org/publications/flagship-reports/role-digital-labour-platforms-transforming-world-work"
+    licence: "CC BY 3.0 IGO"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: fairwork-nigeria
+    title: "Fairwork Nigeria ratings 2022"
+    by: "Fairwork"
+    url: "https://www.bmz-digital.global/wp-content/uploads/2023/02/Nigeria-Rating-2022.pdf"
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: fairwork-africa
+    title: "An urgent call for fair working conditions in Africa"
+    by: "Fairwork"
+    url: "https://fair.work/wp-content/uploads/sites/17/2024/05/Fairwork-Policy-Brief-Summary_An-Urgent-Call-for-Fair-Working-Conditions-in-Africa_Final.pdf"
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: kenya-ntsa
+    title: "Uber withdraws petition to annul new ride-hailing regulations in Kenya"
+    by: "TechCrunch"
+    url: "https://techcrunch.com/2022/11/04/uber-withdraws-petition-to-annul-new-ride-hailing-regulations-in-kenya"
+    licence: "Copyright TechCrunch"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: time-kenya
+    title: "OpenAI used Kenyan workers on less than $2 per hour to make ChatGPT less toxic"
+    by: "TIME"
+    url: "https://time.com/6247678/openai-chatgpt-kenya-workers/"
+    licence: "Copyright TIME"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: meta-kenya-appeal
+    title: "Facebook loses jurisdiction appeal in Kenyan court, paving the way for moderators’ case to proceed"
+    by: "Associated Press, via ABC News"
+    url: "https://abcnews.go.com/Business/wireStory/facebook-loses-jurisdiction-appeal-kenyan-court-paving-moderators-113882404"
+    licence: "Copyright Associated Press"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: meta-kenya-news
+    title: "Meta faces fresh pressure over content moderators who say the job damaged their mental health"
+    by: "Techweez"
+    url: "https://techweez.com/2026/11/17/meta-kenyan-content-moderators-mental-health/"
+    licence: "Copyright Techweez"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: partech-2025
+    title: "2025 Partech Africa Tech VC report"
+    by: "Partech"
+    url: "https://partechpartners.com/news/2025-partech-africa-tech-vc-report-african-tech-funding-rebounds-to-us41b-driven-by-record-debt-activity-and-disciplined-equity-growth"
+    licence: "Copyright Partech"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: partech-2023
+    title: "Presenting the 2023 Partech Africa report: a rough year for the ecosystem"
+    by: "Partech"
+    url: "https://partechpartners.com/news/presenting-the-2023-partech-africa-report-a-rough-year-for-the-ecosystem"
+    licence: "Copyright Partech"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: stripe-paystack
+    title: "Stripe acquires Nigeria’s Paystack to expand into the African continent"
+    by: "TechCrunch"
+    url: "https://techcrunch.com/2020/10/15/stripe-acquires-nigerias-paystack-for-200m-to-expand-into-the-african-continent"
+    licence: "Copyright TechCrunch"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: paystack-founding
+    title: "Paystack company profile"
+    by: "Y Combinator"
+    url: "https://ycombinator.com/companies/paystack"
+    licence: "Copyright Y Combinator"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: startup-acts
+    title: "Startup acts are the next form of policy innovation in Africa"
+    by: "Atlantic Council"
+    url: "https://www.atlanticcouncil.org/blogs/africasource/startup-acts-are-the-next-form-of-policy-innovation-in-africa/"
+    licence: "Copyright Atlantic Council"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ifc-skills
+    title: "IFC report finds $130 billion opportunity in digital skills across Sub-Saharan Africa"
+    by: "International Finance Corporation"
+    url: "https://www.ifc.org/en/pressroom/2019/ifc-report-finds-130-billion-opportunity-in-digital-skills-across-sub-saharan-africa"
+    licence: "Copyright IFC"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: digcomp
+    title: "DigComp 2.2: The Digital Competence Framework for Citizens"
+    by: "European Commission Joint Research Centre"
+    url: "https://publications.jrc.ec.europa.eu/repository/handle/JRC128415"
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: jordan-mooc
+    title: "Massive open online course completion rates revisited: assessment, length and attrition"
+    by: "Katy Jordan, International Review of Research in Open and Distributed Learning 16(3)"
+    url: "https://www.irrodl.org/index.php/irrodl/article/view/2112"
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: andela-2019
+    title: "Andela, with a projected $50m revenue, lays off 420 developers"
+    by: "TechCabal"
+    url: "https://techcabal.com/2019/09/17/andela-with-a-projected-50m-revenue-lays-off-420-developers/"
+    licence: "Copyright TechCabal"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: andela-cio
+    title: "African tech talent outsourcer Andela cuts hundreds of junior developers"
+    by: "CIO"
+    url: "https://www.cio.com/article/3439082/african-tech-talent-outsourcer-andela-cuts-hundreds-of-junior-developers.html"
+    licence: "Copyright CIO"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: dpa-africa
+    title: "39 African nations enact data laws, 34 form regulators: report"
+    by: "TechTrends"
+    url: "https://techtrendske.co.ke/2025/03/04/39-african-nations-enact-data-laws-34-form-regulators-report/"
+    licence: "Copyright TechTrends"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: dpa-roundup
+    title: "Data protection in Africa: roundup"
+    by: "Digital Policy Alert"
+    url: "https://digitalpolicyalert.org/report/data-protection-in-africa-roundup"
+    licence: "Copyright Digital Policy Alert"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cameroon-2010
+    title: "Cameroon: cybercrime legislation profile"
+    by: "Council of Europe"
+    url: "https://www.coe.int/web/octopus/-/cameroon"
+    licence: "Copyright Council of Europe"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: malabo
+    title: "Africa’s cybersecurity treaty enters into force"
+    by: "EU Cyber Direct"
+    url: "https://eucyberdirect.eu/blog/africa-s-cybersecurity-treaty-enters-into-force"
+    licence: "Copyright EU Cyber Direct"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: interpol-2025
+    title: "New INTERPOL report warns of sharp rise in cybercrime in Africa"
+    by: "INTERPOL"
+    url: "https://www.interpol.int/News-and-Events/News/2025/New-INTERPOL-report-warns-of-sharp-rise-in-cybercrime-in-Africa"
+    licence: "Copyright INTERPOL"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: accessnow-cameroon
+    title: "Victory in Cameroon: after 94 days, the internet is back"
+    by: "Access Now"
+    url: "https://www.accessnow.org/victory-cameroon-94-days-internet-back/"
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: aljazeera-cameroon
+    title: "Cameroon internet shutdowns cost Anglophones millions"
+    by: "Al Jazeera"
+    url: "https://www.aljazeera.com/amp/news/2018/1/26/cameroon-internet-shutdowns-cost-anglophones-millions"
+    licence: "Copyright Al Jazeera"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: accessnow-2025
+    title: "Resilience and resistance: internet shutdowns in Africa in 2025"
+    by: "Access Now"
+    url: "https://www.accessnow.org/press-release/resilience-and-resistance-internet-shutdowns-in-africa-in-2025/"
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: oapi-bangui
+    title: "A guide to OAPI: what you need to know"
+    by: "World Trademark Review"
+    url: "https://www.worldtrademarkreview.com/article/guide-oapi-what-you-need-know"
+    licence: "Copyright World Trademark Review"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: au-ai-2024
+    title: "African Union committed to developing AI capabilities in Africa"
+    by: "African Union"
+    url: "https://au.int/en/pressreleases/20240828/african-union-committed-developing-ai-capabilities-africa"
+    licence: "Copyright African Union"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: gsma-elevy
+    title: "The E-levy in Ghana: measuring the impacts on financial inclusion and the digital economy"
+    by: "GSMA"
+    url: "https://www.gsma.com/solutions-and-impact/connectivity-for-good/public-policy/?p=92522"
+    licence: "Copyright GSMA"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: elevy-repeal
+    title: "GRA assures refund of E-levy deductions after abolition"
+    by: "Graphic Online"
+    url: "https://www.graphic.com.gh/news/general-news/ghana-news-gra-assures-refund-of-e-levy-deductions-after-abolition.html"
+    licence: "Copyright Graphic Communications Group"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cameroon-momo-tax
+    title: "Cameroon risks stunting mobile money growth"
+    by: "TechCabal"
+    url: "https://techcabal.com/2022/01/07/cameroon-risks-stunting-mobile-money-growth/"
+    licence: "Copyright TechCabal"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ids-momo-tax
+    title: "Cameroon’s tax on mobile money: implications for agents’ performance and revenue sustainability"
+    by: "Institute of Development Studies and International Centre for Tax and Development"
+    url: "https://opendocs.ids.ac.uk/opendocs/handle/20.500.12413/18367"
+    licence: "See repository record"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: vat-toolkit
+    title: "New toolkit to strengthen the effective collection of value added taxes on e-commerce in Africa"
+    by: "OECD"
+    url: "https://www.oecd.org/tax/consumption/new-toolkit-to-strengthen-the-effective-collection-of-value-added-taxes-on-e-commerce-in-africa.htm"
+    licence: "Copyright OECD"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cameroon-sep-2026
+    title: "Cameroon releases 2026 Finance Law, includes new rules for digital giants"
+    by: "Regfollower"
+    url: "https://regfollower.com/cameroon-releases-2026-finance-law-includes-new-rules-for-digital-giants-green-levies/"
+    licence: "Copyright Regfollower"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: un-tax-2026
+    title: "UN negotiating committee advances framework convention on international tax cooperation"
+    by: "EY Tax News"
+    url: "https://taxnews.ey.com/news/2026-1864-un-intergovernmental-negotiating-committee-advances-negotiations-on-framework-convention-and-early-protocols-during-fifth-substantive-session"
+    licence: "Copyright EY"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: afcfta-digital
+    title: "Protocol to the Agreement Establishing the African Continental Free Trade Area on Digital Trade"
+    by: "African Union"
+    url: "https://au.int/en/treaties/protocol-agreement-establishing-african-continental-free-trade-area-digital-trade"
+    licence: "Official treaty text"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: afcfta-ratification
+    title: "Ratification of the AfCFTA protocols"
+    by: "Department of Trade, Industry and Competition, South Africa"
+    url: "https://www.thedtic.gov.za/wp-content/uploads/Ratification-AfCFTA-Protocols.pdf"
+    licence: "Government publication"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mc14-ecommerce
+    title: "Press release regarding the WTO’s 14th Ministerial Conference"
+    by: "Office of the United States Trade Representative"
+    url: "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/march/press-release-regarding-wtos-14th-ministerial-conference"
+    licence: "United States government work"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: aker-2010
+    title: "Information from markets near and far: mobile phones and agricultural markets in Niger"
+    by: "Jenny C. Aker, American Economic Journal: Applied Economics 2(3)"
+    url: "https://www.aeaweb.org/articles/pdf/doi/10.1257/app.2.3.46"
+    licence: "Copyright American Economic Association"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: fabregas-2019
+    title: "Realizing the potential of digital development: the case of agricultural advice"
+    by: "Fabregas, Kremer and Schilbach, Science 366"
+    url: "https://doi.org/10.1126/science.aay3038"
+    licence: "Copyright the authors and AAAS"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: zipline-lancet
+    title: "Effect of unmanned aerial vehicle (drone) delivery on blood product delivery time and wastage in Rwanda"
+    by: "Nisingizwe and others, The Lancet Global Health 10(4)"
+    url: "https://doi.org/10.1016/S2214-109X(22)00048-1"
+    licence: "Open access; see the journal record"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: zipline-ubc
+    title: "Drones get blood to patients faster and reduce waste"
+    by: "University of British Columbia"
+    url: "https://news.ubc.ca/2022/03/drones-get-blood-to-patients-faster-and-reduce-waste/"
+    licence: "Copyright University of British Columbia"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mkopa-impact
+    title: "M-KOPA Impact Report 2025: pathways to progress"
+    by: "M-KOPA"
+    url: "https://cdn.prod.website-files.com/66dc00a653080e6802168f64/68d11aaaa63e9771a40ca33b_M-KOPA%202025%20Impact%20Report.pdf"
+    licence: "Copyright M-KOPA"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mkopa-customers
+    title: "M-KOPA hits ten million customers as device financing takes off in Africa"
+    by: "The Africans Time"
+    url: "https://theafricanstime.com/news/m-kopa-hits-ten-million-customers-as-device-financing-takes-off-in-africa-105369/"
+    licence: "Copyright The Africans Time"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mission-300
+    title: "Energizing Africa (Mission 300): overview"
+    by: "World Bank"
+    url: "https://www.worldbank.org/en/programs/energizing-africa/overview"
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-30"
