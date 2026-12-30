@@ -152,7 +152,7 @@ In many African economies, much work takes place in the informal sector: traders
 
 ## A venture to follow
 
-Nadia and Tobi met as students in Douala. Nadia grew up in a family that farmed near Njombé and knows several growers. Tobi studied logistics and has delivered parcels part-time. Both notice the same irritation: many working households want fresh vegetables but cannot reach the market at a convenient hour, while growers complain that middlemen take much of the price and that produce spoils when it does not sell. Their first idea is a weekly box of vegetables, bought from a few farms and delivered to the door, paid for by mobile money.
+Nadia and Tobi, two founders invented for this course, met as students in Douala. Nadia grew up in a family that farmed near Njombé and knows several growers. Tobi studied logistics and has delivered parcels part-time. Both notice the same irritation: many working households want fresh vegetables but cannot reach the market at a convenient hour, while growers complain that middlemen take much of the price and that produce spoils when it does not sell. Their first idea is a weekly box of vegetables, bought from a few farms and delivered to the door, paid for by mobile money.
 
 In effectual terms, their means are Nadia's knowledge of growers, Tobi's experience of delivery, a shared motorbike, a few hundred contacts and limited savings. They do not yet know whether households will pay, what belongs in a box, how much spoils in transit or whether two people can earn a living from it. The course follows the questions they must answer.
 

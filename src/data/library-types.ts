@@ -55,7 +55,7 @@ export interface Resource {
   title: string;
   url: string;
   by: string;
-  kind: 'Reading' | 'Video' | 'Documentation' | 'Tool' | 'Course';
+  kind: 'Book' | 'Course' | 'Practice' | 'Reading' | 'Reference' | 'Video';
   note: string;
 }
 

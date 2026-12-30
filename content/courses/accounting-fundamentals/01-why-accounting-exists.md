@@ -82,7 +82,7 @@ quiz:
 
 A market trader can carry the whole of her business in her head: what she paid for stock this morning, what is in her pocket, which customer owes her for last week. As soon as a business is larger than one person's memory, or money comes from people who are not there to watch it, someone has to write things down in a way that others can trust. **Accounting** is that discipline. It identifies the events that change an organisation's finances, measures them in money, records them systematically and reports the result to people who must decide something.
 
-This course teaches accounting from the beginning, using one small business, Harbour Print, whose transactions you will record, adjust and report yourself. By the end you will be able to prepare its financial statements by hand and read the statements of real companies with a critical eye. This first chapter explains what all that work is for.
+This course teaches accounting from the beginning, using one small invented business, Harbour Print, whose transactions you will record, adjust and report yourself. By the end you will be able to prepare its financial statements by hand and read the statements of real companies with a critical eye. This first chapter explains what all that work is for.
 
 ## The questions accounting answers
 

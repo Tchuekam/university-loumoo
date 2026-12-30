@@ -14,6 +14,7 @@
     "test": "vitest run",
     "test:e2e": "playwright test",
     "images": "node scripts/images.mjs",
+    "content:check": "node tools/content/check.ts",
     "content:report": "node tools/content/report.ts"
   },
   "dependencies": {

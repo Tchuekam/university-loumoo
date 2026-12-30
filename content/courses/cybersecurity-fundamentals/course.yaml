@@ -7,7 +7,7 @@ motif: keyhole
 summary: Understand how attacks work and build practical defences for an organisation, from passwords and networks to incident response, law and ethics.
 
 description:
-  - Every organisation that keeps records, takes payments or sends email has something worth attacking. This course explains what security is trying to protect, how attackers actually operate and which defences make the most difference, following one small tutoring centre from its first list of assets to a tested recovery plan.
+  - Every organisation that keeps records, takes payments or sends email has something worth attacking. This course explains what security is trying to protect, how attackers actually operate and which defences make the most difference, following one small, invented tutoring centre from its first list of assets to a tested recovery plan.
   - You will work with hashes, encryption and a toy key exchange in Python, catch a password-spraying attack in a log, write firewall and access rules, study real incidents from published accounts and finish by assessing a small health clinic. The course is defensive throughout, and every exercise uses your own systems or invented data.
 
 prerequisites:

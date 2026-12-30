@@ -5,6 +5,8 @@ import { parse as parseYaml } from 'yaml';
 import type { Chapter, CourseCard, CourseDetail, Project, Question, Resource, Source } from '../../src/data/library-types.ts';
 import { renderMarkdown, type Rendered } from './markdown.ts';
 
+const resourceKinds: Resource['kind'][] = ['Book', 'Course', 'Practice', 'Reading', 'Reference', 'Video'];
+
 /** Words a minute for careful study reading. */
 const readingSpeed = 180;
 
@@ -156,6 +158,7 @@ export function compileCourse(dir: string): CompiledCourse {
   const resources = (meta.resources ?? []) as Resource[];
   for (const resource of resources) {
     for (const key of ['title', 'url', 'by', 'kind', 'note'] as const) need(file, resource[key], `resource ${key}`);
+    if (!resourceKinds.includes(resource.kind)) throw new ContentError(file, `unknown resource kind: ${resource.kind}`);
   }
 
   const project = meta.project as Partial<Project> & { brief?: string };

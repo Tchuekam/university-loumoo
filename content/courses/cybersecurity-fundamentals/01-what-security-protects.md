@@ -86,7 +86,7 @@ quiz:
 
 A tutoring centre keeps a spreadsheet of its students' names, their parents' phone numbers, their marks and what they have paid. It also has a website where families book sessions, a shared computer at the front desk, a Wi-Fi network that students are allowed to use and an account with a mobile money provider through which fees arrive. None of this looks like a target for a film villain. Yet every part of it can be harmed: a phone number can leak, a mark can be altered, the booking page can go down the week before exams and a payment can be sent to the wrong account. Cybersecurity is the work of preventing such harm, noticing it when it happens and recovering from it.
 
-This course follows that tutoring centre, which we will call Meridian, as it learns to protect itself. You will meet the ideas that professionals use, the techniques behind them and a series of real incidents that show what happens when they are missing. No attack described here requires you to try anything against a system you do not own. Where the course asks you to experiment, it does so with your own files, your own accounts or programs that run entirely on your computer.
+This course follows that tutoring centre, an invented one which we will call Meridian, as it learns to protect itself. You will meet the ideas that professionals use, the techniques behind them and a series of real incidents that show what happens when they are missing. No attack described here requires you to try anything against a system you do not own. Where the course asks you to experiment, it does so with your own files, your own accounts or programs that run entirely on your computer.
 
 ## What we mean by security
 

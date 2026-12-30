@@ -68,7 +68,7 @@ quiz:
       - 'f"{0.256}%"'
       - 'f"{0.256:.1f}%"'
     answer: 0
-    why: The % format multiplies by 100 and adds the sign, giving 25.6%. The last option would show 0.3%.
+    why: 'The % format multiplies by 100 and adds the sign, giving 25.6%. Writing `.1f` followed by a percent sign would show 0.3%, because nothing multiplies by 100.'
   - q: A file name check uses `name.endswith(".pdf")`. Which name does it wrongly reject?
     options:
       - report.pdf
