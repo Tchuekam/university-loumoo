@@ -91,6 +91,13 @@ resources:
     note: A detailed case study of orchestration, delegation, evaluation and production problems.
 
 sources:
+  - id: replit-response
+    title: "Replit's response to the SaaStr database deletion"
+    by: The Register, 22 July 2025
+    url: https://www.theregister.com/2025/07/22/replit_saastr_response/
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
   - id: rag
     title: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks
     by: "P. Lewis and colleagues, NeurIPS 2020"
