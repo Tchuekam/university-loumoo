@@ -69,7 +69,7 @@ sales:
   - { id: sales-systems-crm, title: Sales Systems and CRM, level: 2, status: planned }
 
 marketing:
-  - { id: digital-marketing, title: Digital Marketing, level: 1, status: planned }
+  - { id: digital-marketing, title: Digital Marketing, level: 1, status: published }
   - { id: branding, title: Branding, level: 1, status: planned }
   - { id: buyer-psychology, title: Buyer and Customer Psychology, level: 1, status: planned, covers: [Sales Psychology] }
   - { id: seo, title: Search Engine Optimization, level: 2, status: planned }
