@@ -10,8 +10,9 @@
  * compile with exactly those errors. Every other TypeScript block must compile
  * in strict mode. Each block runs on its own.
  *
- * A first line of `// file: name` writes the block to disk for later blocks to
- * import. A first line of `// browser` runs the block in a headless browser, on
+ * A first line of `// needs Node 26` only checks the syntax on an older Node, and
+ * says so. A first line of `// file: name` writes the block to disk for later
+ * blocks to import. A first line of `// browser` runs the block in a headless browser, on
  * the page given by the nearest ```xml block above it.
  *
  * This executes the code in the chapters, so read a chapter someone else wrote
@@ -60,10 +61,10 @@ const run = (command, args, cwd) => spawnSync(command, args, { cwd, env, encodin
 /** What a Node program printed, with an uncaught error shown as one line. */
 function nodeOutput(file, cwd) {
   const { stdout, stderr, status, signal } = run(process.execPath, [file], cwd);
-  if (signal) return `${stdout}(stopped: ${signal})\n`;
-  if (status === 0) return stdout;
+  if (signal) return { text: `${stdout}(stopped: ${signal})\n`, failed: true };
+  if (status === 0) return { text: stdout, failed: false };
   const error = /^(?:Uncaught )?[A-Z]\w*(?:Error|Exception)(?: \[\w+\])?: .*$/m.exec(stderr)?.[0];
-  return `${stdout}${error ?? stderr.trim().split('\n').slice(-3).join('\n')}\n`;
+  return { text: `${stdout}${error ?? stderr.trim().split('\n').slice(-3).join('\n')}\n`, failed: true };
 }
 
 let browser;
@@ -130,10 +131,17 @@ async function check(file) {
       }
     }
     if (saved) continue;
+    const needs = Number(/^\/\/ needs Node (\d+)/.exec(code)?.[1] ?? 0);
+    if (needs > Number(process.versions.node.split('.')[0])) {
+      console.log(`  block ${number}: not run, needs Node ${needs}`);
+      continue;
+    }
     if (inBrowser && typed) continue; // checked by the compiler only
-    const got = inBrowser ? await browserOutput(code, page) : nodeOutput(name, work);
+    const outcome = inBrowser ? { text: await browserOutput(code, page), failed: false } : nodeOutput(name, work);
+    const got = outcome.text;
     if (expected === null) {
-      if (/^[A-Z]\w*(Error|Exception)\b/m.test(got)) report(number, 'raised an error', got);
+      // With no printed output to compare, the example only has to succeed.
+      if (outcome.failed || /^[A-Z]\w*(Error|Exception)\b/m.test(got)) report(number, 'raised an error', got);
       continue;
     }
     if (got.trimEnd() !== expected.trimEnd()) report(number, 'output differs', got, expected);
