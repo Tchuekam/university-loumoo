@@ -10,12 +10,12 @@ const course = parse(readFileSync('content/courses/ai-agents/course.yaml', 'utf8
   exam: { q: string; options: string[]; answer: number }[];
 };
 
-async function enroll(page: Page) {
-  await page.goto('/courses/ai-agents');
+async function enroll(page: Page, id = 'ai-agents') {
+  await page.goto(`/courses/${id}`);
   await page.getByRole('button', { name: 'Enroll in this course' }).click();
   await page.getByRole('button', { name: 'Confirm enrollment' }).click();
   await page.getByRole('link', { name: 'Open course' }).click();
-  await expect(page.getByText('0 of 12 chapters complete')).toBeVisible();
+  await expect(page.getByText(/^0 of \d+ chapters complete$/)).toBeVisible();
 }
 
 async function sidewaysScroll(page: Page) {
@@ -92,6 +92,21 @@ for (const theme of ['light', 'dark'] as const) {
       await page.goto('/my/courses/ai-agents/assessment');
       await expect(page.getByRole('heading', { level: 1, name: 'Final assessment' })).toBeVisible();
       expect(await violations(page)).toEqual([]);
+    });
+
+    test('lays out ledger tables, matrices and formulas on every screen', async ({ page }) => {
+      test.slow();
+      await enroll(page, 'accounting-fundamentals');
+      for (const chapter of ['the-accounting-equation', 'accruals-and-adjustments', 'cash-flows']) {
+        await page.goto(`/my/courses/accounting-fundamentals/chapters/${chapter}`);
+        await expect(page.getByRole('region', { name: 'Knowledge check' })).toBeVisible();
+        expect(await violations(page), chapter).toEqual([]);
+        expect(await sidewaysScroll(page), chapter).toBeLessThanOrEqual(0);
+        const clipped = await page
+          .locator('.chapter .table-wrap, .chapter .math-block')
+          .evaluateAll((boxes) => boxes.filter((box) => box.scrollWidth - box.clientWidth > 1).map((box) => box.textContent?.slice(0, 40)));
+        expect(clipped, chapter).toEqual([]);
+      }
     });
   });
 }

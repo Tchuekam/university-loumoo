@@ -87,7 +87,7 @@ function body(spec: DiagramSpec): string {
     case 'matrix': {
       if (spec.cells.length !== 4) throw new Error('A matrix needs four cells, row by row');
       const cell = (i: number) => `<td>${box(spec.cells[i]!)}</td>`;
-      return `<table class="dg-grid"><caption class="visually-hidden">${inline(spec.y)} against ${inline(spec.x)}</caption><thead><tr><th scope="col"><span>${inline(spec.y)} / ${inline(spec.x)}</span></th><th scope="col">${inline(spec.columns[0])}</th><th scope="col">${inline(spec.columns[1])}</th></tr></thead><tbody><tr><th scope="row">${inline(spec.rows[0])}</th>${cell(0)}${cell(1)}</tr><tr><th scope="row">${inline(spec.rows[1])}</th>${cell(2)}${cell(3)}</tr></tbody></table>`;
+      return `<table class="dg-grid"><caption class="visually-hidden">${inline(spec.y)} against ${inline(spec.x)}</caption><thead><tr><th scope="col"><span>${inline(spec.y)} / ${inline(spec.x)}</span></th><th scope="col">${inline(spec.columns[0])}</th><th scope="col">${inline(spec.columns[1])}</th></tr></thead><tbody><tr><th scope="row">${inline(spec.rows[0])}</th>${cell(0)}${cell(1)}</tr><tr><th scope="row">${inline(spec.rows[1])}</th>${cell(2)}${cell(3)}</tr></tbody></table><p class="dg-axes" aria-hidden="true">Rows: ${inline(spec.y)}<br>Columns: ${inline(spec.x)}</p>`;
     }
     case 'tree':
       return `<div class="dg-tree">${tree(spec.root)}</div>`;

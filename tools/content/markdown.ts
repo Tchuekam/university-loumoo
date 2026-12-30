@@ -137,12 +137,24 @@ export function renderMarkdown(source: string, chapter: number): Rendered {
         // whatever the layout.
         const inline = (content: Tokens.TableCell) => this.parser.parseInline(content.tokens);
         const labels = token.header.map((c) => inline(c).replace(/<[^>]+>/g, '').replace(/"/g, '&quot;'));
-        const head = token.header.map((c) => `<th scope="col" role="columnheader">${inline(c)}</th>`).join('');
+        // Columns of figures line up on the right, as they do in accounts.
+        const figure = /^[\s\d.,%$+\-−–()×]*$/;
+        const text = (cell: Tokens.TableCell) => cell.text.replace(/\*/g, '');
+        const numeric = token.header.map(
+          (_, i) => i > 0 && token.rows.every((row) => figure.test(text(row[i]!))) && token.rows.some((row) => text(row[i]!).trim()),
+        );
+        const align = (i: number) => (numeric[i] ? ' class="num"' : '');
+        const head = token.header.map((c, i) => `<th scope="col" role="columnheader"${align(i)}>${inline(c)}</th>`).join('');
         const rows = token.rows
-          .map((row) => `<tr role="row">${row.map((c, i) => `<td role="cell" data-label="${labels[i]}">${inline(c)}</td>`).join('')}</tr>`)
+          .map((row) => `<tr role="row">${row.map((c, i) => `<td role="cell"${align(i)} data-label="${labels[i]}">${inline(c)}</td>`).join('')}</tr>`)
           .join('');
-        const stack = token.header.length >= 3 ? ' data-stack' : '';
-        return `<div class="table-wrap" tabindex="0" role="region" aria-label="Table ${count.tables}"><table role="table"${stack}><thead role="rowgroup"><tr role="row">${head}</tr></thead><tbody role="rowgroup">${rows}</tbody></table></div>\n`;
+        // Tables of figures take only the room their figures need. A narrow one, such as a journal
+        // entry or a comparison of years, stays a table on a phone; other tables of three or more
+        // columns stack.
+        const columns = token.header.length;
+        const tight = columns >= 3 && numeric.filter(Boolean).length >= columns - 2;
+        const layout = `${tight ? ' data-tight' : ''}${columns >= 3 && !(tight && columns <= 4) ? ' data-stack' : ''}`;
+        return `<div class="table-wrap" tabindex="0" role="region" aria-label="Table ${count.tables}"><table role="table"${layout}><thead role="rowgroup"><tr role="row">${head}</tr></thead><tbody role="rowgroup">${rows}</tbody></table></div>\n`;
       },
       link({ href, tokens }) {
         const inner = this.parser.parseInline(tokens);

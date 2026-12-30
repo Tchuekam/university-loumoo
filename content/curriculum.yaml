@@ -105,7 +105,7 @@ design:
   - { id: digital-product-development, title: Digital Product Development, level: 2, status: planned }
 
 finance:
-  - { id: accounting-fundamentals, title: Accounting Fundamentals, level: 1, status: planned }
+  - { id: accounting-fundamentals, title: Accounting Fundamentals, level: 1, status: published }
   - { id: business-economics, title: Business Economics, level: 1, status: planned }
   - { id: investment-fundamentals, title: Investment Fundamentals, level: 1, status: planned }
   - { id: financial-analysis, title: Financial Analysis, level: 2, status: planned, after: [accounting-fundamentals] }

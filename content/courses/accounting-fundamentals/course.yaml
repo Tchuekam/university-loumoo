@@ -1,0 +1,482 @@
+code: FIN 101
+title: Accounting Fundamentals
+school: finance
+discipline: Accounting
+level: Introductory
+motif: ledger
+summary: Record, adjust and report a business's finances from first principles, then read real companies' statements with a critical eye.
+
+description:
+  - Accounting is how a business knows what it owns, what it owes and whether it is making money. This course begins with a single question, what happened to the business today, and builds step by step to a complete set of financial statements, using one small printing company whose transactions you record and adjust yourself.
+  - Along the way it examines how inventory, long-lived assets, debts, provisions and shares are measured, how a profitable business can run out of cash, how statements are analysed and audited, and how several well-known companies reported figures that were not true. It follows international standards and notes where national frameworks such as SYSCOHADA and US rules differ.
+
+prerequisites:
+  - No accounting experience is needed. You should be comfortable with arithmetic and percentages.
+  - A notebook or a spreadsheet for journals, ledgers and statements.
+
+outcomes:
+  - Analyse business transactions and record them with double entry.
+  - Take a business through the accounting cycle, including period-end adjustments, to a set of financial statements.
+  - Measure inventory, receivables, long-lived assets, liabilities and equity.
+  - Prepare a cash flow statement and explain why profit and cash differ.
+  - Analyse financial statements with ratios and judge the limits of the evidence, including audit opinions.
+  - Apply internal controls over cash and the ethical principles of the accounting profession.
+
+project:
+  title: Keep the books of Harbour Print for a quarter
+  hours: 16
+  brief: |
+    Continue Harbour Print's books from the end of March through April, May and June. Start from the statement of
+    financial position at 31 March in Chapter 6 (its accrued expenses and wages of 650 are 250 of electricity and 400
+    of wages), journalise each transaction, post it, adjust every month end and prepare the quarter's financial
+    statements. Amounts are in dollars.
+
+    April: deliver the job paid for in advance in March (1,500). Collect the 3,000 still owed. Pay the March wages
+    of 400. The March electricity bill arrives at 262 and is paid. Pay suppliers 1,000 and buy supplies on credit for
+    3,500. Sales: 4,200 for cash and 6,000 on credit. Pay April wages of 2,300. Estimate April electricity at 270.
+
+    May: collect 5,500 of April's credit sales. Pay April's supplier invoice of 3,500 and buy 3,000 of supplies on
+    credit. Sales: 3,800 for cash and 5,200 on credit. Pay the April electricity bill of 270 and estimate May's at
+    260. Pay wages of 2,300. A customer pays a 900 deposit for a job due in July.
+
+    June: collect 5,000 of May's credit sales. Pay suppliers 3,000 and buy 3,200 of supplies on credit. Sales: 4,600
+    for cash and 4,800 on credit. Pay rent of 3,600 for June to August, wages of 2,300 and May's electricity of
+    260. Estimate June's electricity at 280. On 1 June buy a heat press for 2,400 cash, to be used for four years with
+    no residual value. Pay a dividend of 1,000. The customer who still owes 500 from April has been liquidated.
+
+    Month ends: supplies counted are 1,600 (April), 1,400 (May) and 1,700 (June). Rent is 1,200 a month, the printing
+    press is depreciated at 200 a month and interest accrues at 100 a month. At 30 June allow 4 per cent of the
+    remaining receivables as expected credit losses. The bank statement at 30 June shows 18,863; it includes bank
+    charges of 45 that you have not recorded and does not yet include 600 of cash sales banked that afternoon.
+
+    Check figures: profit for the quarter 7,783, total assets 41,913 and cash 19,463 at 30 June.
+  deliverables:
+    - Journal entries, ledger accounts and a trial balance for each month end.
+    - A bank reconciliation at 30 June and the entries it requires.
+    - For the quarter, a statement of profit or loss, a statement of changes in equity, a statement of financial position and a statement of cash flows by both the direct and indirect methods.
+    - A two-page review comparing results and cash with the forecast in Chapter 11, with at least six ratios and two recommendations.
+  rubric:
+    - criterion: Accurate records and statements
+      weight: 40
+      excellent: Every entry balances, adjustments are complete, the statements agree with one another and the cash flow statement explains the change in cash.
+    - criterion: Estimates and judgement
+      weight: 20
+      excellent: Each estimate, including depreciation, electricity and credit losses, is stated with its basis and applied consistently.
+    - criterion: Analysis
+      weight: 25
+      excellent: Ratios are interpreted and results compared with the forecast, with plausible explanations and practical actions.
+    - criterion: Presentation
+      weight: 15
+      excellent: Clear headings and layout, references from statements back to the ledger and a short note of accounting policies.
+
+exam:
+  - q: "Which quality means that different knowledgeable observers would agree that information is faithfully represented?"
+    options:
+      - "Timeliness"
+      - "Verifiability"
+      - "Materiality"
+      - "Comparability"
+    answer: 1
+    why: "Information is verifiable when independent observers could reach broadly the same conclusion."
+  - q: "Accounts that value equipment on the assumption that the business will keep trading rely on which assumption?"
+    options:
+      - "Going concern"
+      - "Money measurement"
+      - "Periodicity"
+      - "Materiality"
+    answer: 0
+    why: "Going concern assumes the business will continue for the foreseeable future."
+  - q: "A business borrows 9,000 and spends 4,000 of it on equipment. What is the combined effect?"
+    options:
+      - "Assets rise by 13,000 and liabilities by 9,000"
+      - "Assets rise by 5,000 and liabilities by 9,000"
+      - "Assets and liabilities both rise by 9,000"
+      - "Equity rises by 9,000"
+    answer: 2
+    why: "The loan raises cash and the liability by 9,000; buying equipment only swaps one asset for another."
+  - q: "Which of these transactions changes equity?"
+    options:
+      - "Buying goods on credit"
+      - "Paying a supplier"
+      - "Receiving a bank loan"
+      - "Paying wages for work done this month"
+    answer: 3
+    why: "Wages are an expense, which reduces equity. The others move only assets and liabilities."
+  - q: "A business buys 800 of supplies for cash. Which entry records it?"
+    options:
+      - "Debit Cash, credit Supplies"
+      - "Debit Supplies, credit Cash"
+      - "Debit Supplies, credit Trade payables"
+      - "Debit Cash, credit Sales"
+    answer: 1
+    why: "Supplies, an asset, increase with a debit, and cash decreases with a credit."
+  - q: "An account has total debits of 5,400 and total credits of 2,100. What is its balance?"
+    options:
+      - "7,500 debit"
+      - "3,300 credit"
+      - "3,300 debit"
+      - "2,100 credit"
+    answer: 2
+    why: "Debits exceed credits by 3,300, so the balance is on the debit side."
+  - q: "Balances in the customers' subsidiary ledger must add up to the balance of which account?"
+    options:
+      - "The receivables control account"
+      - "The sales account"
+      - "The cash account"
+      - "The suspense account"
+    answer: 0
+    why: "The control account in the general ledger holds the total of the individual customer accounts."
+  - q: "Which error will a trial balance reveal?"
+    options:
+      - "A supplier invoice that was never recorded"
+      - "A sale posted to the wrong customer's account"
+      - "An amount recorded wrongly on both sides"
+      - "A payment posted to the debit side only"
+    answer: 3
+    why: "Only an entry that leaves debits and credits unequal shows up in the totals."
+  - q: "On 1 April a firm pays 2,400 for a year of insurance. What prepayment remains on 30 June?"
+    options:
+      - "600"
+      - "1,800"
+      - "2,400"
+      - "1,600"
+    answer: 1
+    why: "Three months of 200 have been used, leaving 1,800."
+  - q: "Which period-end adjustment creates a liability?"
+    options:
+      - "Recording interest incurred but not yet paid"
+      - "Using up part of prepaid rent"
+      - "Charging depreciation"
+      - "Recording revenue earned but not yet billed"
+    answer: 0
+    why: "Accrued interest is owed to the lender until it is paid."
+  - q: "Which item is not reported in the statement of profit or loss?"
+    options:
+      - "Depreciation"
+      - "Interest expense"
+      - "Dividends paid to shareholders"
+      - "Wages"
+    answer: 2
+    why: "Dividends are distributions of profit and appear in the statement of changes in equity."
+  - q: "Revenue is 120,000 and cost of sales 78,000. What is the gross margin?"
+    options:
+      - "65 per cent"
+      - "54 per cent"
+      - "42 per cent"
+      - "35 per cent"
+    answer: 3
+    why: "Gross profit of 42,000 is 35 per cent of revenue."
+  - q: "A shop has 40 units at 5 each, buys 60 at 6 and sells 70. What is cost of sales under FIFO?"
+    options:
+      - "380"
+      - "420"
+      - "350"
+      - "390"
+    answer: 0
+    why: "All 40 units at 5 and 30 units at 6 make 380."
+  - q: "Goods that a supplier leaves with a shop to sell, and takes back if unsold, belong in whose inventory?"
+    options:
+      - "The shop's, once delivered"
+      - "The supplier's, until sold"
+      - "The customer's"
+      - "Neither business's"
+    answer: 1
+    why: "On consignment, the supplier keeps control until the goods are sold."
+  - q: "Money banked on the last day does not appear on the bank statement. How is it treated in the reconciliation?"
+    options:
+      - "Deducted from the book balance"
+      - "Ignored until next month"
+      - "Added to the bank statement balance"
+      - "Recorded again in the books"
+    answer: 2
+    why: "It is a deposit in transit: the books are right and the bank has not caught up."
+  - q: "Which control best exposes a cashier who is lapping customers' payments?"
+    options:
+      - "Using a chart of accounts"
+      - "Keeping more cash in the till"
+      - "Counting stock weekly"
+      - "Statements sent to customers and receipts matched by someone else"
+    answer: 3
+    why: "Customers notice payments not credited, and a second person breaks the concealment."
+  - q: "A van cost 25,000, has a residual value of 5,000 and a life of four years. What is accumulated straight-line depreciation after three years?"
+    options:
+      - "15,000"
+      - "18,750"
+      - "5,000"
+      - "20,000"
+    answer: 0
+    why: "The annual charge is 5,000, so three years give 15,000."
+  - q: "Which mistake makes this year's profit higher than it should be?"
+    options:
+      - "Expensing the purchase of a new machine"
+      - "Recording a repair as an addition to equipment"
+      - "Accruing wages twice"
+      - "Recording unearned revenue as a liability"
+    answer: 1
+    why: "Capitalising a repair removes an expense from this year's profit."
+  - q: "A company has properly declared a 5,000 dividend but not yet paid it. What does its balance sheet show?"
+    options:
+      - "Nothing until payment"
+      - "An expense of 5,000"
+      - "A liability of 5,000"
+      - "A reduction in share capital"
+    answer: 2
+    why: "Once declared and no longer at the company's discretion, the dividend is owed."
+  - q: "A loan requires operating profit of at least three times interest. Operating profit is 50,000 and interest 20,000. What follows?"
+    options:
+      - "The covenant is met comfortably"
+      - "Interest is no longer payable"
+      - "The loan becomes equity"
+      - "The covenant is broken and the lender may demand repayment"
+    answer: 3
+    why: "Cover is 2.5 times, below the required three."
+  - q: "A profitable company's cash falls while receivables and inventory rise sharply. What best explains it?"
+    options:
+      - "Cash has been absorbed by working capital"
+      - "Depreciation has used up the cash"
+      - "Profit and cash are always equal, so there is an error"
+      - "Share capital has been repaid"
+    answer: 0
+    why: "Sales not yet collected and goods not yet sold tie up money."
+  - q: "For periods from 2027, where does a manufacturing company report dividends paid in its cash flow statement?"
+    options:
+      - "Operating activities"
+      - "Financing activities"
+      - "Investing activities"
+      - "Outside the statement"
+    answer: 1
+    why: "IFRS 18's amendments to IAS 7 place dividends paid in financing activities."
+  - q: "Current assets of 60,000 include 25,000 of inventory and 5,000 of prepayments; current liabilities are 20,000. What is the quick ratio?"
+    options:
+      - "3.0"
+      - "1.75"
+      - "1.5"
+      - "2.75"
+    answer: 2
+    why: "Quick assets of 30,000 divided by 20,000 give 1.5."
+  - q: "Which of these is one of the five fundamental principles of the international code of ethics?"
+    options:
+      - "Loyalty to the employer above all"
+      - "Profitability"
+      - "Seniority"
+      - "Objectivity"
+    answer: 3
+    why: "The principles are integrity, objectivity, competence and due care, confidentiality and professional behaviour."
+
+resources:
+  - title: Balance sheet and income statement relationship
+    url: https://www.youtube.com/watch?v=hZvjH3Az87A
+    by: Khan Academy
+    kind: Video
+    note: A short visual lesson on how profit changes the balance sheet, useful alongside Chapters 2 and 6.
+  - title: Principles of Accounting, Volume 1, Financial Accounting
+    url: https://openstax.org/books/principles-financial-accounting/pages/preface
+    by: Franklin, Graybeal, Cooper and colleagues, OpenStax
+    kind: Book
+    note: A free, openly licensed textbook with many further problems.
+  - title: Beginners' Guide to Financial Statements
+    url: https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements
+    by: US Securities and Exchange Commission
+    kind: Reference
+    note: A plain-language guide to the statements and common ratios.
+  - title: Conceptual Framework for Financial Reporting
+    url: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/cf.html
+    by: IFRS Foundation
+    kind: Reference
+    note: The definitions and qualities that underpin the standards used in this course.
+  - title: 15.501 Introduction to Financial and Managerial Accounting, lecture notes
+    url: https://ocw.mit.edu/courses/15-501-introduction-to-financial-and-managerial-accounting-spring-2004/pages/lecture-notes/
+    by: MIT OpenCourseWare
+    kind: Course
+    note: Lecture notes from an MIT course that goes on into management accounting.
+
+sources:
+  - id: ifrs-framework
+    title: Conceptual Framework for Financial Reporting
+    by: IFRS Foundation
+    url: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/cf.html
+    licence: Copyright IFRS Foundation
+    use: consulted
+    accessed: "2026-12-30"
+  - id: securities-act-1933
+    title: Securities Act of 1933, Schedule A (15 U.S.C. § 77aa)
+    by: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/uscode/text/15/77aa
+    licence: US federal law, public domain
+    use: consulted
+    accessed: "2026-12-30"
+  - id: sec-role
+    title: The Laws That Govern the Securities Industry
+    by: US Securities and Exchange Commission, Investor.gov
+    url: https://www.investor.gov/introduction-investing/basics/role-sec/laws-govern-securities-industry
+    licence: US government work, public domain
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ohada-accounting
+    title: Publication of a new Uniform Act on Accounting Law and Financial Reporting
+    by: OHADA.com
+    url: https://www.ohada.com/actualite/3353/publication-of-a-new-uniform-act-on-accounting-law-and-financial-reporting-uaafr.html?langue=en
+    licence: All rights reserved
+    use: consulted
+    accessed: "2026-12-30"
+  - id: enron-8k
+    title: Enron Corp. Form 8-K, November 2001
+    by: Enron Corp., filed with the US SEC
+    url: https://www.sec.gov/Archives/edgar/data/0001024401/000095012901503835/h91831e8-k.txt
+    licence: Public company filing
+    use: consulted
+    accessed: "2026-12-30"
+  - id: pacioli-nls
+    title: Luca Pacioli and the Summa de arithmetica, ICAS collection
+    by: National Library of Scotland
+    url: https://www.nls.uk/collections/rare-books/collections/icas/pacioli
+    licence: All rights reserved
+    use: consulted
+    accessed: "2026-12-30"
+  - id: fannie-10q
+    title: Fannie Mae Form 10-Q for the quarter ended 30 September 2003
+    by: Fannie Mae, filed with the US SEC
+    url: https://www.sec.gov/Archives/edgar/data/0000310522/000095013303003943/w90482e10vq.htm
+    licence: Public company filing
+    use: consulted
+    accessed: "2026-12-30"
+  - id: sec-waste
+    title: SEC Litigation Release No. 17435, Waste Management
+    by: US Securities and Exchange Commission
+    url: https://www.sec.gov/litigation/litreleases/2002/lr17435.htm
+    licence: US government work, public domain
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ifrs-18
+    title: IFRS 18 Presentation and Disclosure in Financial Statements
+    by: IFRS Foundation
+    url: https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements.html
+    licence: Copyright IFRS Foundation
+    use: consulted
+    accessed: "2026-12-30"
+  - id: sec-guide
+    title: Beginners' Guide to Financial Statements
+    by: US Securities and Exchange Commission
+    url: https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements
+    licence: US government work, public domain
+    use: consulted
+    accessed: "2026-12-30"
+  - id: groupon-restatement
+    title: Groupon's revenue measure shrinks more than 50 percent
+    by: Donald Marron, The Christian Science Monitor
+    url: https://www.csmonitor.com//Business/Donald-Marron/2011/0926/Groupon-s-revenue-measure-shrinks-more-than-50-percent
+    licence: All rights reserved
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ias-2
+    title: IAS 2 Inventories
+    by: IFRS Foundation
+    url: https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/
+    licence: Copyright IFRS Foundation
+    use: consulted
+    accessed: "2026-12-30"
+  - id: tesco-judgment
+    title: Serious Fraud Office v Tesco Stores Ltd, approved judgment, 2017
+    by: Courts and Tribunals Judiciary
+    url: https://www.judiciary.uk/wp-content/uploads/2019/01/sfo-v-tesco-stores-ltd-2017-approved-final.pdf
+    licence: Crown copyright
+    use: consulted
+    accessed: "2026-12-30"
+  - id: coso-framework
+    title: "COSO: an approach to internal control framework"
+    by: Deloitte
+    url: https://www.deloitte.com/ng/en/services/audit/perspectives/coso-an-approach-to-internal-control-framework.html
+    licence: All rights reserved
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ifrs-9
+    title: IFRS 9 Financial Instruments
+    by: IFRS Foundation
+    url: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2024/issued/ifrs9.html
+    licence: Copyright IFRS Foundation
+    use: consulted
+    accessed: "2026-12-30"
+  - id: wirecard-cash
+    title: Wirecard says missing $2.1bn most likely does not exist
+    by: Al Jazeera
+    url: https://www.aljazeera.com/economy/2020/6/22/what-2-1bn-wirecard-says-missing-funds-most-likely-do-not-exist
+    licence: All rights reserved
+    use: consulted
+    accessed: "2026-12-30"
+  - id: wirecard-insolvency
+    title: Accused of elaborate fraud, Wirecard files for insolvency
+    by: ANSA
+    url: https://www.ansa.it/nuova_europa/en/news/sections/news/2020/06/25/accused-of-elaborate-fraud-wirecard-files-for-insolvency_a4a1b0fc-056e-4976-881e-4cf0cd64eb7c.html
+    licence: All rights reserved
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ias-16
+    title: IAS 16 Property, Plant and Equipment
+    by: IFRS Foundation
+    url: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2025/issued/ias16.html
+    licence: Copyright IFRS Foundation
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ias-36
+    title: IAS 36 Impairment of Assets
+    by: IFRS Foundation
+    url: https://www.ifrs.org/issued-standards/list-of-standards/ias-36-impairment-of-assets/
+    licence: Copyright IFRS Foundation
+    use: consulted
+    accessed: "2026-12-30"
+  - id: sec-worldcom
+    title: SEC Litigation Release No. 17588, WorldCom
+    by: US Securities and Exchange Commission
+    url: https://www.sec.gov/litigation/litreleases/2002/lr17588.htm
+    licence: US government work, public domain
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ifrs-standards
+    title: IFRS Accounting Standards, list of standards
+    by: IFRS Foundation
+    url: https://www.ifrs.org/issued-standards/list-of-standards/
+    licence: Copyright IFRS Foundation
+    use: consulted
+    accessed: "2026-12-30"
+  - id: valukas
+    title: Report of the examiner, Lehman Brothers Holdings Inc., volume 3
+    by: Anton R. Valukas; copy hosted by Stanford University
+    url: https://web.stanford.edu/~jbulow/lehmandocs/VOLUME%203.pdf
+    licence: Court document
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ias-7
+    title: IAS 7 Statement of Cash Flows
+    by: IFRS Foundation
+    url: https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows.html
+    licence: Copyright IFRS Foundation
+    use: consulted
+    accessed: "2026-12-30"
+  - id: carillion-report
+    title: Carillion, second joint report of two select committees, HC 769
+    by: House of Commons
+    url: https://publications.parliament.uk/pa/cm201719/cmselect/cmworpen/769/769.pdf
+    licence: Open Parliament Licence
+    use: consulted
+    accessed: "2026-12-30"
+  - id: iesba-principles
+    title: "Exploring the IESBA Code: the five fundamental principles"
+    by: International Federation of Accountants
+    url: https://www.ifac.org/knowledge-gateway/ethics/publications/exploring-iesba-code-installment-1-five-fundamental-principles
+    licence: All rights reserved
+    use: consulted
+    accessed: "2026-12-30"
+  - id: satyam-sec
+    title: SEC press release 2011-81, Satyam Computer Services
+    by: US Securities and Exchange Commission
+    url: https://www.sec.gov/news/press/2011/2011-81.htm
+    licence: US government work, public domain
+    use: consulted
+    accessed: "2026-12-30"
+  - id: sec-pwindia
+    title: SEC press release 2011-82, auditors of Satyam
+    by: US Securities and Exchange Commission
+    url: https://www.sec.gov/news/press/2011/2011-82.htm
+    licence: US government work, public domain
+    use: consulted
+    accessed: "2026-12-30"

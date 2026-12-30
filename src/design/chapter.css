@@ -233,6 +233,29 @@
   vertical-align: bottom;
 }
 
+.chapter table .num,
+.brief table .num {
+  text-align: right;
+}
+
+.chapter table .num:last-child,
+.brief table .num:last-child {
+  padding-right: 0;
+}
+
+.chapter table[data-tight] th,
+.chapter table[data-tight] td,
+.brief table[data-tight] th,
+.brief table[data-tight] td {
+  min-width: 0;
+  padding-right: var(--s-2);
+}
+
+.chapter table[data-tight] :is(th, td):last-child,
+.brief table[data-tight] :is(th, td):last-child {
+  padding-right: 0;
+}
+
 .chapter td,
 .brief td {
   min-width: 7rem;
@@ -273,9 +296,22 @@
     border: 0;
   }
 
+  .chapter table[data-stack] td.num {
+    text-align: left;
+  }
+
   .chapter table[data-stack] td:first-child {
     font-size: var(--text-m);
     font-weight: 700;
+  }
+
+  /* An empty cell says nothing in a block of its own; it stays in the table for screen readers. */
+  .chapter table[data-stack] td:not(:first-child):empty {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
   }
 
   .chapter table[data-stack] td:not(:first-child)::before {
@@ -505,6 +541,30 @@
 
 .dg-grid td .dg-node {
   height: 100%;
+}
+
+/* The corner is too narrow on a phone for both axis names, so they move below the grid. */
+.chapter .dg-axes {
+  display: none;
+}
+
+@media (max-width: 34rem) {
+  .chapter .dg-grid thead th:first-child span {
+    display: block;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .chapter .dg-axes {
+    display: block;
+    margin: var(--s-2) var(--s-1) 0;
+    color: var(--ink-3);
+    font-family: var(--font-ui);
+    font-size: var(--text-xs);
+    line-height: 1.5;
+  }
 }
 
 /* Trees. */

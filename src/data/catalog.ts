@@ -277,7 +277,7 @@ export const programs: Program[] = [
     ],
     highlights: ['Seed budget for first-year ventures', 'Founder mentorship every two weeks', 'Customer discovery before code'],
     careers: ['Founder', 'Operations lead', 'Product manager', 'Venture analyst'],
-    courseIds: ['entrepreneurial-finance', 'design-thinking'],
+    courseIds: ['accounting-fundamentals', 'entrepreneurial-finance', 'design-thinking'],
   },
   {
     kind: 'program',
