@@ -37,7 +37,7 @@ software:
 infrastructure:
   - { id: linux-administration, title: Linux and Server Administration, level: 1, status: planned }
   - { id: networking, title: Computer Networking, level: 1, status: planned }
-  - { id: cybersecurity-fundamentals, title: Cybersecurity Fundamentals, level: 1, status: planned }
+  - { id: cybersecurity-fundamentals, title: Cybersecurity Fundamentals, level: 1, status: published }
   - { id: cloud-computing, title: Cloud Computing, level: 2, status: planned }
   - { id: devops, title: DevOps, level: 2, status: planned }
   - { id: application-security, title: Application Security, level: 2, status: planned }

@@ -1,0 +1,692 @@
+code: CYB 101
+title: Cybersecurity Fundamentals
+school: infrastructure
+discipline: Cybersecurity
+level: Introductory
+motif: keyhole
+summary: Understand how attacks work and build practical defences for an organisation, from passwords and networks to incident response, law and ethics.
+
+description:
+  - Every organisation that keeps records, takes payments or sends email has something worth attacking. This course explains what security is trying to protect, how attackers actually operate and which defences make the most difference, following one small tutoring centre from its first list of assets to a tested recovery plan.
+  - You will work with hashes, encryption and a toy key exchange in Python, catch a password-spraying attack in a log, write firewall and access rules, study real incidents from published accounts and finish by assessing a small health clinic. The course is defensive throughout, and every exercise uses your own systems or invented data.
+
+prerequisites:
+  - Comfort using a computer and the web. No security experience is needed.
+  - For the code examples, a computer with Python 3. The course Programming Fundamentals covers what you need, and the programs can also be read without running them.
+
+outcomes:
+  - Describe the security properties, principles and risk concepts used to judge whether a defence is worthwhile.
+  - Trace an attack through its stages and identify where it can be prevented, detected or stopped.
+  - Assess an organisation's assets and risks and choose proportionate controls.
+  - Explain how encryption, hashing, signatures and certificates protect data and identities, and where they do not.
+  - Configure sensible defences for accounts, networks, devices and simple web applications.
+  - Respond to an incident, recover from it and meet the legal and ethical duties that follow.
+
+project:
+  title: Assess and protect a small health clinic
+  hours: 14
+  brief: |
+    A private clinic has one doctor, two nurses, a receptionist and a part-time bookkeeper. Patient details and visit
+    notes are kept in a spreadsheet on the front-desk computer, which everyone uses with the same sign-in. A backup
+    drive stays plugged into it. The clinic has one Wi-Fi network for staff, patients and a card reader, on a router
+    that still has its original administrator password. Appointment requests arrive through a form on its website,
+    built on a plug-in that nobody has updated for a year. Email is a free cloud account shared by the doctor and the
+    receptionist, without a second factor. Fees are paid in cash, by card or by mobile money to a number held on the
+    receptionist's own phone.
+
+    Assess the clinic's security and plan its protection for the next twelve months. The clinic can spare some staff
+    time but very little money. You may add reasonable details, but state them. Work only from this invented
+    description: do not test, scan or visit any real organisation's systems, and use no real patient information.
+  deliverables:
+    - An asset inventory with each item's owner, the data it holds and how sensitive that data is.
+    - A risk register of at least eight risks with likelihood, impact and treatment, including a STRIDE analysis of the booking form and the front-desk computer.
+    - A protection plan covering accounts, network layout, devices and updates, the web form and staff procedures, with priorities for the first week, month and year.
+    - A backup design with recovery time and recovery point objectives, and a one-page incident response plan.
+    - A two-page briefing for the doctor in plain language, naming the data protection law that applies where you place the clinic and what it requires after a breach.
+  rubric:
+    - criterion: Understanding of the clinic and its risks
+      weight: 25
+      excellent: Assets and data are complete, risks are stated as events with consequences and ratings are justified from the description.
+    - criterion: Quality and proportion of the controls
+      weight: 35
+      excellent: Controls address the highest risks first, are affordable for a very small organisation and say who does what and how it will be checked.
+    - criterion: Recovery, response and legal duties
+      weight: 20
+      excellent: Recovery objectives follow from the harm, backups would survive ransomware, response steps are usable under stress and legal duties are accurate.
+    - criterion: Communication
+      weight: 20
+      excellent: The doctor could act on the briefing without help, and every recommendation is clear, ordered and free of unexplained jargon.
+
+exam:
+  - q: "A thief steals a nurse's unencrypted laptop and reads the patient list on it. Which security property has been lost?"
+    options:
+      - "Confidentiality"
+      - "Integrity"
+      - "Availability"
+      - "Accountability"
+    answer: 0
+    why: "Information has reached someone who was not entitled to see it."
+  - q: "A web application grants access whenever it cannot reach the service that checks permissions. Which design principle does this break?"
+    options:
+      - "Open design"
+      - "Least common mechanism"
+      - "Fail-safe defaults"
+      - "Economy of mechanism"
+    answer: 2
+    why: "Access should be refused unless it has been deliberately granted, including when something fails."
+  - q: "An intruder breaks into a maker of booking software and hides harmful code in its next update, which a clinic installs. What kind of attack is this?"
+    options:
+      - "Password spraying"
+      - "Denial of service"
+      - "Tailgating"
+      - "A supply chain attack"
+    answer: 3
+    why: "The harm arrives through a supplier and a channel that the victim trusts."
+  - q: "A defender blocks a malicious file by its fingerprint. Why might the same intruder be back the next day?"
+    options:
+      - "A trivial change to the file gives it a new fingerprint"
+      - "Fingerprints expire after one day"
+      - "Blocking one file switches off the antivirus program"
+      - "A fingerprint identifies the victim's computer rather than the file"
+    answer: 0
+    why: "Hashes are among the cheapest things for an attacker to change, unlike their methods."
+  - q: "A control costs 300 a year and would cut an expected annual loss from 1,600 to 160. What is the net yearly benefit?"
+    options:
+      - "1,300"
+      - "1,140"
+      - "1,440"
+      - "160"
+    answer: 1
+    why: "The loss avoided is 1,440, and subtracting the cost of 300 leaves 1,140."
+  - q: "A clinic judges that replacing an old label printer would cost far more than any harm it could cause, records the decision and sets a review date. Which treatment is this?"
+    options:
+      - "Avoidance"
+      - "Transfer"
+      - "Acceptance"
+      - "Ignoring the risk"
+    answer: 2
+    why: "The risk is kept knowingly, in writing and with a date to look again, which is different from ignoring it."
+  - q: "Why should a service store passwords with a slow, salted hash rather than encrypting them?"
+    options:
+      - "Encryption cannot handle long passwords"
+      - "Whoever obtains the key can reverse encryption, while a slow salted hash forces costly guessing account by account"
+      - "Hashes make passwords shorter to type"
+      - "Encrypted passwords cannot be compared when a user signs in"
+    answer: 1
+    why: "A password only needs to be checked, never recovered."
+  - q: "A download page shows the hash of an installer. An intruder controls that page. What does a matching hash prove?"
+    options:
+      - "That the file is safe to run"
+      - "That the supplier built the file"
+      - "That the file was sent over an encrypted connection"
+      - "Only that the file matches what the page says, which the intruder can also change"
+    answer: 3
+    why: "A hash gives integrity against a trusted reference; it says nothing if the reference is controlled by the attacker."
+  - q: "Which statement about digital signatures is correct?"
+    options:
+      - "Signing a message hides its content from others"
+      - "A signature is made with the private key and checked with the public key"
+      - "Anyone holding the public key can create a valid signature"
+      - "A valid signature proves that the signer is honest"
+    answer: 1
+    why: "Only the holder of the private key can sign, and anyone with the public key can check."
+  - q: "A browser warns that a site's certificate does not match its address. You need to make a payment there. What should you do?"
+    options:
+      - "Continue if the page looks familiar"
+      - "Enter only part of the payment details"
+      - "Turn off certificate checking and reload"
+      - "Stop and reach the organisation another way"
+    answer: 3
+    why: "The warning means the browser cannot confirm who is at the other end, which is exactly when nothing sensitive should be sent."
+  - q: "An attacker with a tutor's password sends approval requests until the tutor taps one. Which change makes this much harder?"
+    options:
+      - "Require the tutor to enter a number shown on the sign-in screen"
+      - "Send approval requests more often"
+      - "Switch off alerts about new sign-ins"
+      - "Allow approval without unlocking the phone"
+    answer: 0
+    why: "Number matching means a person cannot approve a sign-in that they cannot see."
+  - q: "Malware copies the session cookie from a tutor's signed-in browser. Why might multi-factor sign-in not stop the intruder?"
+    options:
+      - "The cookie contains the password in readable form"
+      - "Multi-factor sign-in only works on phones"
+      - "The factors were checked when the session began, and the stolen session counts as already signed in"
+      - "Cookies cannot expire"
+    answer: 2
+    why: "This is why sessions should expire, be revocable and be protected on the device."
+  - q: "A bookkeeper signs in to an HTTPS site over a café's Wi-Fi. What can someone else on that network most plausibly learn?"
+    options:
+      - "The password in readable form"
+      - "Which servers the laptop contacts, but not the content protected by HTTPS"
+      - "Nothing, not even that the laptop is there"
+      - "Every page that the bookkeeper reads"
+    answer: 1
+    why: "HTTPS protects content, but the destinations, times and amounts of traffic remain visible."
+  - q: "What is the main effect of a firewall that refuses all unsolicited connections from the internet?"
+    options:
+      - "Outsiders cannot connect directly to services inside the network"
+      - "Staff can no longer click harmful links"
+      - "Stored files become encrypted"
+      - "Devices no longer need updates"
+    answer: 0
+    why: "It reduces exposure, but does nothing about connections that people inside start themselves."
+  - q: "A phone app that only shows bus times asks to read your contacts and messages. What should you do?"
+    options:
+      - "Allow it, since every app needs permissions"
+      - "Refuse the permissions or remove the app"
+      - "Allow it and turn off the screen lock"
+      - "Allow it only while the phone is charging"
+    answer: 1
+    why: "Permissions that do not match the purpose are a warning sign."
+  - q: "What does full-disk encryption protect on a laptop?"
+    options:
+      - "The data on a lost or stolen machine that is switched off"
+      - "The computer from malware while you are signed in"
+      - "Your mailbox from phishing messages"
+      - "The disk from mechanical failure"
+    answer: 0
+    why: "It protects data at rest; a running, unlocked machine reads its own files normally."
+  - q: "A page lists visitor names from a database without encoding them, and one name contains a script that runs in other visitors' browsers. Which flaw is this?"
+    options:
+      - "SQL injection"
+      - "Cross-site request forgery"
+      - "Cross-site scripting"
+      - "Password spraying"
+    answer: 2
+    why: "Text supplied by one user is being treated as code in another user's browser."
+  - q: "An application hides the delete button from ordinary users, but the server accepts a delete request from anyone signed in. What is wrong?"
+    options:
+      - "Nothing, because the button is hidden"
+      - "The page needs a confirmation message"
+      - "The database needs a longer password"
+      - "The server does not check permission on each request"
+    answer: 3
+    why: "Anyone can send a request without using the page, so the check must be on the server."
+  - q: "A caller says they are from your mobile money provider and asks for the code just sent to your phone, to stop a fraud. What should you do?"
+    options:
+      - "Read it out quickly so that the fraud is stopped"
+      - "Read out only half of it"
+      - "Ask them to repeat the request by text message"
+      - "Refuse, end the call and contact the provider on a number you already know"
+    answer: 3
+    why: "The code is what the caller needs to get in, and a genuine provider does not ask for it."
+  - q: "Which pattern best suggests that a centre has a healthy reporting culture?"
+    options:
+      - "Nothing has been reported for a year"
+      - "Staff wait until they are certain before reporting"
+      - "Suspicious messages are reported quickly, including by people who clicked"
+      - "Only managers are allowed to report"
+    answer: 2
+    why: "Early reports, including admissions of mistakes, show that people feel safe to speak."
+  - q: "Why should the clocks of an organisation's computers and services be synchronised?"
+    options:
+      - "So that events from different logs can be put in order"
+      - "So that backups run faster"
+      - "So that all passwords expire together"
+      - "So that users cannot change time zones"
+    answer: 0
+    why: "An investigation depends on knowing what happened before what."
+  - q: "You have removed an intruder's forwarding rule and changed the mailbox password. What else must be done to the account?"
+    options:
+      - "Nothing, since the rule is gone"
+      - "Delete all of its email"
+      - "End every active session and check recovery details and other rules"
+      - "Change the display name"
+    answer: 2
+    why: "Open sessions, altered recovery details and other rules can all let the intruder back in."
+  - q: "A clinic must be taking appointments again within four hours of a computer failing. Which objective does this state?"
+    options:
+      - "Recovery time objective"
+      - "Recovery point objective"
+      - "Annualised loss expectancy"
+      - "Retention period"
+    answer: 0
+    why: "It limits how long the service may be unavailable."
+  - q: "While repairing a colleague's laptop you come across personal photographs. What does professional conduct require?"
+    options:
+      - "Look through them to check that nothing is improper"
+      - "Copy them in case they are lost"
+      - "Tell other colleagues what you saw"
+      - "Do only the repair you were asked to do and keep anything seen confidential"
+    answer: 3
+    why: "Access given for one purpose is not permission to look further."
+
+resources:
+  - title: "Cybersecurity: Crash Course Computer Science #31"
+    url: https://www.youtube.com/watch?v=bPVaOlJ6ln0
+    by: CrashCourse
+    kind: Video
+    note: A short visual introduction to threat models, authentication and access control, useful alongside Chapters 1 and 6.
+  - title: CS50's Introduction to Cybersecurity
+    url: https://cs50.harvard.edu/cybersecurity/2023/
+    by: David J. Malan, Harvard University
+    kind: Course
+    note: A free introductory course with video lectures, covering passwords, social engineering, injection, hashing and more.
+  - title: Web Security Academy
+    url: https://portswigger.net/web-security
+    by: PortSwigger
+    kind: Practice
+    note: Free interactive labs built to be attacked, which makes them a lawful place to practise the web material in Chapter 9.
+  - title: Security Engineering, third edition
+    url: https://www.cl.cam.ac.uk/~rja14/book.html
+    by: Ross Anderson
+    kind: Book
+    note: A deep and readable treatment of how to build systems that withstand attack, with free material on the author's page.
+  - title: "OWASP Top 10:2025"
+    url: https://owasp.org/Top10/2025/
+    by: OWASP Foundation
+    kind: Reference
+    note: A widely used summary of serious risks in web applications, with advice on preventing each.
+  - title: NIST Cybersecurity Framework 2.0
+    url: https://www.nist.gov/cyberframework
+    by: National Institute of Standards and Technology
+    kind: Reference
+    note: A way to organise a whole programme of security work, referred to in Chapters 3 and 11.
+
+sources:
+  - id: nist-csf
+    title: NIST Releases Version 2.0 of Landmark Cybersecurity Framework
+    by: National Institute of Standards and Technology
+    url: https://www.nist.gov/news-events/news/2024/02/nist-releases-version-20-landmark-cybersecurity-framework
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: saltzer-schroeder
+    title: The Protection of Information in Computer Systems
+    by: Jerome H. Saltzer and Michael D. Schroeder
+    url: https://web.mit.edu/Saltzer/www/publications/protection/
+    licence: Copyright the authors
+    use: consulted
+    accessed: "2026-12-30"
+  - id: equifax-report
+    title: The Equifax Data Breach, Majority Staff Report
+    by: US House Committee on Oversight and Government Reform
+    url: https://oversight.house.gov/wp-content/uploads/2018/12/Equifax-Report.pdf
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: doj-equifax
+    title: Chinese Military Personnel Charged with Computer Fraud, Economic Espionage and Wire Fraud for Hacking into Equifax
+    by: US Department of Justice
+    url: https://www.justice.gov/archives/opa/pr/chinese-military-personnel-charged-computer-fraud-economic-espionage-and-wire-fraud-hacking
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: lockheed-killchain
+    title: Intelligence-Driven Computer Network Defense Informed by Analysis of Adversary Campaigns and Intrusion Kill Chains
+    by: Eric Hutchins, Michael Cloppert and Rohan Amin, Lockheed Martin
+    url: https://www.lockheedmartin.com/content/dam/lockheed-martin/rms/documents/cyber/LM-White-Paper-Intel-Driven-Defense.pdf
+    licence: Copyright Lockheed Martin
+    use: consulted
+    accessed: "2026-12-30"
+  - id: attack-v19
+    title: ATT&CK Updates, April 2026
+    by: The MITRE Corporation
+    url: https://attack.mitre.org/resources/updates/updates-april-2026/
+    licence: Copyright MITRE, used under the ATT&CK terms of use
+    use: consulted
+    accessed: "2026-12-30"
+  - id: pyramid-of-pain
+    title: The Pyramid of Pain
+    by: David J. Bianco
+    url: https://detect-respond.blogspot.com/2013/03/the-pyramid-of-pain.html
+    licence: Copyright the author
+    use: consulted
+    accessed: "2026-12-30"
+  - id: doj-park
+    title: North Korean Regime-Backed Programmer Charged with Conspiracy to Conduct Multiple Cyber Attacks and Intrusions
+    by: US Department of Justice
+    url: https://www.justice.gov/opa/pr/north-korean-regime-backed-programmer-charged-conspiracy-conduct-multiple-cyber-attacks-and
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ic3-2025
+    title: Internet Crime Report 2025
+    by: FBI Internet Crime Complaint Center
+    url: https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cis-controls
+    title: CIS Critical Security Controls, Implementation Group 1
+    by: Center for Internet Security
+    url: https://www.cisecurity.org/controls/implementation-groups/ig1
+    licence: Copyright Center for Internet Security
+    use: consulted
+    accessed: "2026-12-30"
+  - id: senate-target
+    title: "Rockefeller: Staff Report Details Target's Missed Opportunities to Stop Massive Data Breach"
+    by: US Senate Committee on Commerce, Science, and Transportation
+    url: https://www.commerce.senate.gov/press/dem/release/rockefeller-staff-report-details-target-s-missed-opportunities-to-stop-massive-data-breach-2014-3/
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: fips-197
+    title: FIPS 197, Advanced Encryption Standard (AES)
+    by: National Institute of Standards and Technology
+    url: https://csrc.nist.gov/pubs/fips/197/final
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: owasp-password
+    title: Password Storage Cheat Sheet
+    by: OWASP Cheat Sheet Series
+    url: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
+    licence: Creative Commons Attribution-ShareAlike
+    use: consulted
+    accessed: "2026-12-30"
+  - id: adobe-passwords
+    title: Cryptographic Blunders Revealed by Adobe's Password Leak
+    by: Bruce Schneier, Schneier on Security
+    url: https://www.schneier.com/blog/archives/2013/11/cryptographic_b.html
+    licence: Copyright the author
+    use: consulted
+    accessed: "2026-12-30"
+  - id: anderson
+    title: Security Engineering, third edition
+    by: Ross Anderson
+    url: https://www.cl.cam.ac.uk/~rja14/book.html
+    licence: Copyright Ross Anderson
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc8446
+    title: RFC 8446, The Transport Layer Security (TLS) Protocol Version 1.3
+    by: Internet Engineering Task Force
+    url: https://www.rfc-editor.org/rfc/rfc8446
+    licence: Copyright IETF Trust
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc6797
+    title: RFC 6797, HTTP Strict Transport Security
+    by: Internet Engineering Task Force
+    url: https://www.rfc-editor.org/rfc/rfc6797
+    licence: Copyright IETF Trust
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc6962
+    title: RFC 6962, Certificate Transparency
+    by: Internet Engineering Task Force
+    url: https://www.rfc-editor.org/rfc/rfc6962
+    licence: Copyright IETF Trust
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc6376
+    title: RFC 6376, DomainKeys Identified Mail (DKIM) Signatures
+    by: Internet Engineering Task Force
+    url: https://www.rfc-editor.org/rfc/rfc6376
+    licence: Copyright IETF Trust
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc7208
+    title: RFC 7208, Sender Policy Framework (SPF)
+    by: Internet Engineering Task Force
+    url: https://www.rfc-editor.org/rfc/rfc7208
+    licence: Copyright IETF Trust
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc9989
+    title: RFC 9989, Domain-based Message Authentication, Reporting, and Conformance (DMARC)
+    by: Internet Engineering Task Force
+    url: https://www.rfc-editor.org/info/rfc9989/
+    licence: Copyright IETF Trust
+    use: consulted
+    accessed: "2026-12-30"
+  - id: nist-pqc
+    title: NIST Releases First 3 Finalized Post-Quantum Encryption Standards
+    by: National Institute of Standards and Technology
+    url: https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: diginotar-foxit
+    title: DigiNotar certificate authority breach, interim report (Exhibit 99.2)
+    by: Fox-IT, filed with the US Securities and Exchange Commission
+    url: https://www.sec.gov/Archives/edgar/data/1044777/000119312511241796/dex992.htm
+    licence: Copyright Fox-IT
+    use: consulted
+    accessed: "2026-12-30"
+  - id: diginotar-google
+    title: An update on attempted man-in-the-middle attacks
+    by: Google Online Security Blog
+    url: https://security.googleblog.com/2011/08/update-on-attempted-man-in-middle.html
+    licence: Copyright Google
+    use: consulted
+    accessed: "2026-12-30"
+  - id: diginotar-bankrupt
+    title: Report on DigiNotar's bankruptcy
+    by: The Register
+    url: https://www.theregister.com/2011/09/20/diginotar_bankrupt
+    licence: Copyright The Register
+    use: consulted
+    accessed: "2026-12-30"
+  - id: nist-800-63b
+    title: SP 800-63B-4, Digital Identity Guidelines, Authentication and Authenticator Management
+    by: National Institute of Standards and Technology
+    url: https://pages.nist.gov/800-63-4/sp800-63b.html
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cisa-mfa
+    title: Implementing Phishing-Resistant MFA
+    by: Cybersecurity and Infrastructure Security Agency
+    url: https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: webauthn
+    title: "Web Authentication: An API for accessing Public Key Credentials, Level 3"
+    by: World Wide Web Consortium
+    url: https://www.w3.org/TR/webauthn-3/
+    licence: W3C document licence
+    use: consulted
+    accessed: "2026-12-30"
+  - id: colonial-hearing
+    title: Colonial Pipeline CEO defends handling of ransomware attack in Senate testimony
+    by: CBS News
+    url: https://www.cbsnews.com/news/colonial-pipeline-ceo-ransomware-hackers-senate-hearing/
+    licence: Copyright CBS News
+    use: consulted
+    accessed: "2026-12-30"
+  - id: nist-800-207
+    title: SP 800-207, Zero Trust Architecture
+    by: National Institute of Standards and Technology
+    url: https://csrc.nist.gov/pubs/sp/800/207/final
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cisa-mirai
+    title: Heightened DDoS Threat Posed by Mirai and Other Botnets
+    by: Cybersecurity and Infrastructure Security Agency
+    url: https://www.cisa.gov/news-events/alerts/2016/10/14/heightened-ddos-threat-posed-mirai-and-other-botnets
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: dyn-statement
+    title: Dyn statement on the attack of 21 October 2016
+    by: Dyn, archived on the Interesting People list
+    url: https://seclists.org/interesting-people/2016/Oct/59
+    licence: Copyright Dyn
+    use: consulted
+    accessed: "2026-12-30"
+  - id: wpa3
+    title: Wi-Fi security
+    by: Wi-Fi Alliance
+    url: https://www.wi-fi.org/discover-wi-fi/security
+    licence: Copyright Wi-Fi Alliance
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cve-program
+    title: CVE Program
+    by: The MITRE Corporation and partners
+    url: https://www.cve.org/
+    licence: Copyright The MITRE Corporation
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cvss
+    title: Common Vulnerability Scoring System Specification Document
+    by: FIRST
+    url: https://www.first.org/cvss/specification-document
+    licence: Copyright FIRST.Org
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cisa-kev
+    title: Known Exploited Vulnerabilities Catalog
+    by: Cybersecurity and Infrastructure Security Agency
+    url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ms17-010
+    title: Microsoft Security Bulletin MS17-010
+    by: Microsoft
+    url: https://learn.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-010
+    licence: Copyright Microsoft
+    use: consulted
+    accessed: "2026-12-30"
+  - id: nao-wannacry
+    title: "Investigation: WannaCry cyber attack and the NHS"
+    by: UK National Audit Office
+    url: https://www.nao.org.uk/reports/investigation-wannacry-cyber-attack-and-the-nhs/
+    licence: Copyright National Audit Office
+    use: consulted
+    accessed: "2026-12-30"
+  - id: owasp-top10-2025
+    title: "OWASP Top 10:2025"
+    by: OWASP Foundation
+    url: https://owasp.org/Top10/2025/
+    licence: Creative Commons Attribution-ShareAlike
+    use: consulted
+    accessed: "2026-12-30"
+  - id: owasp-sqli
+    title: SQL Injection Prevention Cheat Sheet
+    by: OWASP Cheat Sheet Series
+    url: https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
+    licence: Creative Commons Attribution-ShareAlike
+    use: consulted
+    accessed: "2026-12-30"
+  - id: owasp-xss
+    title: Cross Site Scripting Prevention Cheat Sheet
+    by: OWASP Cheat Sheet Series
+    url: https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html
+    licence: Creative Commons Attribution-ShareAlike
+    use: consulted
+    accessed: "2026-12-30"
+  - id: owasp-csrf
+    title: Cross-Site Request Forgery Prevention Cheat Sheet
+    by: OWASP Cheat Sheet Series
+    url: https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html
+    licence: Creative Commons Attribution-ShareAlike
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cisa-moveit
+    title: "#StopRansomware: CL0P Ransomware Gang Exploits CVE-2023-34362 MOVEit Vulnerability"
+    by: Cybersecurity and Infrastructure Security Agency and FBI
+    url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-158a
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ncsc-phishing
+    title: "Phishing attacks: defending your organisation"
+    by: UK National Cyber Security Centre
+    url: https://www.ncsc.gov.uk/guidance/phishing
+    licence: Open Government Licence
+    use: consulted
+    accessed: "2026-12-30"
+  - id: arup-fortune
+    title: Arup identified as the victim of a 25 million dollar deepfake fraud in Hong Kong
+    by: Fortune
+    url: https://fortune.com/europe/2024/05/17/arup-deepfake-fraud-scam-victim-hong-kong-25-million-cfo/
+    licence: Copyright Fortune
+    use: consulted
+    accessed: "2026-12-30"
+  - id: arup-scmp
+    title: UK multinational Arup confirmed as victim of HK$200 million deepfake scam
+    by: South China Morning Post
+    url: https://www.scmp.com/news/hong-kong/law-and-crime/article/3263151/uk-multinational-arup-confirmed-victim-hk200-million-deepfake-scam-used-digital-version-cfo-dupe
+    licence: Copyright South China Morning Post
+    use: consulted
+    accessed: "2026-12-30"
+  - id: nist-800-61r3
+    title: SP 800-61 Revision 3, Incident Response Recommendations and Considerations for Cybersecurity Risk Management
+    by: National Institute of Standards and Technology
+    url: https://csrc.nist.gov/pubs/sp/800/61/r3/final
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: gdpr
+    title: Regulation (EU) 2016/679, General Data Protection Regulation
+    by: European Union
+    url: https://eur-lex.europa.eu/eli/reg/2016/679/oj
+    licence: European Union legislation, reuse permitted with attribution
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ndpa-2023
+    title: Nigeria Data Protection Act, 2023
+    by: Federal Republic of Nigeria, copy published by ngCERT
+    url: https://cert.gov.ng/ngcert/resources/Nigeria_Data_Protection_Act_2023.pdf
+    licence: Nigerian legislation
+    use: consulted
+    accessed: "2026-12-30"
+  - id: solarwinds-krebs
+    title: SolarWinds Hack Could Affect 18K Customers
+    by: Brian Krebs, KrebsOnSecurity
+    url: https://krebsonsecurity.com/2020/12/solarwinds-hack-could-affect-18k-customers/
+    licence: Copyright the author
+    use: consulted
+    accessed: "2026-12-30"
+  - id: maersk-sipa
+    title: NotPetya case study, SIPA-21-022.1
+    by: Sean Steinberg, Adam Stepan and Kyle Neary, Columbia University
+    url: https://www.sipa.columbia.edu/sites/default/files/2022-11/NotPetya%20Final.pdf
+    licence: Copyright Columbia University
+    use: consulted
+    accessed: "2026-12-30"
+  - id: maersk-cost
+    title: Shipping company Maersk says June cyberattack could cost it up to $300 million
+    by: CNBC
+    url: https://www.cnbc.com/amp/2017/08/16/maersk-says-notpetya-cyberattack-could-cost-300-million.html
+    licence: Copyright CNBC
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cma-1990
+    title: Computer Misuse Act 1990
+    by: UK Parliament, legislation.gov.uk
+    url: https://www.legislation.gov.uk/ukpga/1990/18/contents
+    licence: Open Government Licence
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cameroon-2010
+    title: The Law No. 2010/012 of 21 December 2010 on Cybersecurity and Cybercriminality in Cameroon
+    by: Digital Watch Observatory
+    url: https://dig.watch/resource/the-law-no-2010-012-of-21-december-2010-on-cybersecurity-and-cybercriminality-in-cameroon
+    licence: Copyright Digital Watch Observatory
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cameroon-2024
+    title: Data Protection Laws of the World, Cameroon
+    by: DLA Piper
+    url: https://www.dlapiperdataprotection.com/?c=CM&t=law
+    licence: Copyright DLA Piper
+    use: consulted
+    accessed: "2026-12-30"
+  - id: kenya-dpa
+    title: The Data Protection Act, No. 24 of 2019
+    by: Republic of Kenya, copy published by the Office of the Data Protection Commissioner
+    url: https://www.odpc.go.ke/wp-content/uploads/2024/02/TheDataProtectionAct__No24of2019.pdf
+    licence: Kenyan legislation
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc9116
+    title: RFC 9116, A File Format to Aid in Security Vulnerability Disclosure
+    by: Internet Engineering Task Force
+    url: https://www.rfc-editor.org/rfc/rfc9116
+    licence: Copyright IETF Trust
+    use: consulted
+    accessed: "2026-12-30"
+  - id: isc2-ethics
+    title: ISC2 Code of Ethics
+    by: ISC2
+    url: https://www.isc2.org/ethics
+    licence: Copyright ISC2
+    use: consulted
+    accessed: "2026-12-30"
