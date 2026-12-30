@@ -36,42 +36,42 @@ quiz:
   - q: A tokenizer was trained on English text. What happens to text in a script it rarely saw?
     options:
       - It is rejected with an error
-      - It is translated into English first
       - It is split into many small pieces, often single bytes
+      - It is translated into English first
       - It is stored as a single token for the whole sentence
-    answer: 2
+    answer: 1
     why: Few merges apply to unfamiliar sequences, so the text falls apart into small units and needs far more tokens for the same content.
   - q: Why can two languages cost different amounts to process with the same hosted model?
     options:
-      - Providers charge a fee for each language
       - The same meaning can need many more tokens in one language than in another
+      - Providers charge a fee for each language
       - Some languages are processed on slower computers by rule
       - Non-English text is always translated twice
-    answer: 1
+    answer: 0
     why: Services charge per token, and token counts for equivalent text differ greatly between languages, so the price of the same content differs.
   - q: A model often miscounts the letters in a word. Which fact about tokenization helps explain this?
     options:
-      - The model receives tokens, not individual letters
-      - Tokenizers delete vowels to save space
       - Every word is one token, so words have no parts
+      - Tokenizers delete vowels to save space
+      - The model receives tokens, not individual letters
       - Letters are only visible during training
-    answer: 0
+    answer: 2
     why: A word may reach the model as one or two tokens. It has to have learned their spelling indirectly, which it does imperfectly.
   - q: Why should an application stop user text from being read as a special token?
     options:
       - Special tokens cost more than ordinary ones
       - Special tokens cannot be shown on a screen
-      - A user could otherwise imitate the markers that separate instructions from messages
       - The model would forget its vocabulary
-    answer: 2
+      - A user could otherwise imitate the markers that separate instructions from messages
+    answer: 3
     why: Special tokens mark structure such as whose turn it is. If typed text becomes a real special token, a user can forge a system instruction or end a message early.
   - q: You need the exact length of a long document in tokens before sending it to a model. What should you do?
     options:
       - Count its words and add ten per cent
       - Divide the number of characters by four
-      - Run the tokenizer for that model over the document
       - Ask a different model how long it is
-    answer: 2
+      - Run the tokenizer for that model over the document
+    answer: 3
     why: Rules of thumb are rough, especially outside English. Only the model's own tokenizer gives the real count.
 ---
 

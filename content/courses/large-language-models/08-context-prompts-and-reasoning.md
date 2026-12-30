@@ -20,34 +20,34 @@ quiz:
   - q: A user says, "As I told you yesterday, I farm two hectares." The application sends only today's message. What does the model know?
     options:
       - It remembers yesterday's conversation in its parameters
-      - Nothing about yesterday, because only what is in the current context is available
       - It looks the conversation up on the internet
+      - Nothing about yesterday, because only what is in the current context is available
       - It remembers if the temperature is low
-    answer: 1
+    answer: 2
     why: A model's parameters do not change during use. Any memory has to be stored by the application and put back into the context.
   - q: Why put reference material between clear markers in a prompt?
     options:
-      - It reduces the number of parameters
-      - Markers are required by all tokenizers
       - It makes clear what is data and what is instruction
+      - Markers are required by all tokenizers
+      - It reduces the number of parameters
       - It increases the temperature
-    answer: 2
+    answer: 0
     why: Separating data from instructions helps the model use the data as information. It reduces confusion but does not by itself prevent injected instructions.
   - q: A study of long inputs found that models often used information worst when it was placed where?
     options:
-      - In the middle of the context
+      - In the system prompt
       - At the very start
       - At the very end
-      - In the system prompt
-    answer: 0
+      - In the middle of the context
+    answer: 3
     why: Accuracy was often highest when the relevant passage was near the beginning or the end, and lower in the middle.
   - q: What did adding the sentence "Let's think step by step" do in a 2022 study on arithmetic word problems?
     options:
       - It had no measurable effect
-      - It made the answers shorter
-      - It lowered accuracy sharply
       - It raised one model's accuracy from about 18 to about 79 per cent on one benchmark
-    answer: 3
+      - It lowered accuracy sharply
+      - It made the answers shorter
+    answer: 1
     why: Producing intermediate steps gave the model room to compute in pieces before committing to an answer.
   - q: A model's written reasoning gives a sensible method but never mentions a hint placed in the question, although the hint changed its answer. What does this show?
     options:
@@ -60,18 +60,18 @@ quiz:
   - q: When a conversation grows past the budget, which is a sensible thing to drop first?
     options:
       - The system instructions
-      - The new question
       - The oldest turns, or a summary in their place
+      - The new question
       - The end token
-    answer: 2
+    answer: 1
     why: Instructions and the current question are essential. Old turns usually matter least, and their important facts can be kept in a short summary.
   - q: You improve a prompt until it handles the three examples you tried. What should you do next?
     options:
-      - Test it on a larger set of realistic cases, including ones you did not use while writing it
+      - Delete the system prompt
       - Release it, since three successes prove it works
       - Raise the temperature
-      - Delete the system prompt
-    answer: 0
+      - Test it on a larger set of realistic cases, including ones you did not use while writing it
+    answer: 3
     why: A prompt tuned to a few examples can fail on others. A held-out test set shows whether the change is general.
 ---
 

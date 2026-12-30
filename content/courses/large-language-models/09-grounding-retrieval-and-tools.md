@@ -19,26 +19,26 @@ quiz:
   - q: Which best explains why a model may invent a plausible reference?
     options:
       - It is designed to mislead when unsure
-      - It generates likely text, and a likely-looking reference need not exist
       - References are removed from all training data
+      - It generates likely text, and a likely-looking reference need not exist
       - It can only copy references it has stored exactly
-    answer: 1
+    answer: 2
     why: The model produces what references usually look like. Without retrieval or checking, nothing ensures the specific one is real.
   - q: In retrieval-augmented generation, what happens before the model writes its answer?
     options:
       - The model is retrained on the documents
       - The documents are deleted to save space
-      - Relevant passages are found and placed in the context
       - The temperature is raised
-    answer: 2
+      - Relevant passages are found and placed in the context
+    answer: 3
     why: The model's parameters are unchanged. The application searches for relevant text and supplies it with the question.
   - q: In the chapter's program, why did "How should I keep my corn?" find nothing useful?
     options:
-      - It shared no words with the storage document, which speaks of drying and storing maize
+      - Corn is a special token
       - The program has no storage document
       - Questions cannot be searched
-      - Corn is a special token
-    answer: 0
+      - It shared no words with the storage document, which speaks of drying and storing maize
+    answer: 3
     why: Matching words misses synonyms and other forms. Searching by meaning, or adding synonyms, would help.
   - q: When a model asks for a tool to be called, who actually runs it?
     options:
@@ -50,19 +50,19 @@ quiz:
     why: The model only writes a request. Code decides whether it is allowed and valid, runs it and returns the result.
   - q: A model asks to call a function that does not exist. What should the application do?
     options:
-      - Create the function
       - Return an error the model can read, and run nothing
+      - Create the function
       - Run the closest match
       - Stop the whole service
-    answer: 1
+    answer: 0
     why: Requests are untrusted input. Unknown names and wrong arguments should be rejected safely and reported back.
   - q: A tribunal held that an airline was responsible for what its website chatbot told a customer. What follows for design?
     options:
       - Chatbots may say anything if a page elsewhere is correct
-      - Only the model maker is ever responsible
       - What an assistant says should be treated as the organisation's own statement and checked accordingly
+      - Only the model maker is ever responsible
       - Assistants should never mention prices
-    answer: 2
+    answer: 1
     why: The airline argued the chatbot was separate and lost. The organisation that deploys an assistant answers for its statements.
   - q: An answer cites a passage that was retrieved. What still needs checking?
     options:

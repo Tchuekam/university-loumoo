@@ -20,10 +20,10 @@ quiz:
   - q: The assistant gives last month's prices. Which remedy fits best?
     options:
       - Fine-tune the model on the current price list
-      - Supply the current prices to the model for each request
       - Raise the temperature
+      - Supply the current prices to the model for each request
       - Add more attention heads
-    answer: 1
+    answer: 2
     why: Figures that change belong in data the application supplies. Training them into the model would be slow, unreliable and out of date again next week.
   - q: In LoRA, what is trained?
     options:
@@ -35,43 +35,43 @@ quiz:
     why: The original weights stay fixed, and the small matrices capture the change, far fewer numbers to store and update.
   - q: In the chapter's experiment, the rank 1 adapter left a large loss. Why?
     options:
-      - The change that was needed had rank 2, which rank 1 cannot express
       - The learning rate was zero
+      - The change that was needed had rank 2, which rank 1 cannot express
       - The inputs were missing
       - Adapters cannot reduce loss
-    answer: 0
+    answer: 1
     why: The rank of the adapter limits what kind of change it can make. Rank 2 matched the needed change exactly.
   - q: Why split data by a normalised form of the question, not at random by row?
     options:
-      - Random splits are illegal
+      - So that near-identical questions cannot land in both training and test sets
       - To make the training set larger
       - To sort questions alphabetically
-      - So that near-identical questions cannot land in both training and test sets
-    answer: 3
+      - Random splits are illegal
+    answer: 0
     why: A test question that was effectively seen in training flatters the model and hides how it will do on new ones.
   - q: What did a 2024 study find about fine-tuning on facts the model did not already know?
     options:
       - New facts were learned instantly and reliably
-      - Such examples were learned more slowly and, once fitted, increased invented answers
       - It had no effect on behaviour
+      - Such examples were learned more slowly and, once fitted, increased invented answers
       - It made the model smaller
-    answer: 1
+    answer: 2
     why: The authors concluded that fine-tuning suits teaching a model to use what it knows rather than adding facts.
   - q: After fine-tuning on harmless customer service examples, what should still be checked?
     options:
       - Nothing, harmless data cannot change behaviour
       - Only the file size
-      - Safety behaviour, because studies found ordinary fine-tuning could weaken it
       - Only the training loss
-    answer: 2
+      - Safety behaviour, because studies found ordinary fine-tuning could weaken it
+    answer: 3
     why: Changing weights can disturb behaviour learned in earlier training, even when the new data is innocent.
   - q: What is the right comparison before adopting a fine-tuned model?
     options:
-      - A good prompt on the unmodified model, measured on the same held-out test set
+      - How long training took
       - The fine-tuned model's score on its own training data
       - The number of adapter parameters
-      - How long training took
-    answer: 0
+      - A good prompt on the unmodified model, measured on the same held-out test set
+    answer: 3
     why: Fine-tuning is worth its cost only if it beats the simpler option on data neither has seen.
 ---
 

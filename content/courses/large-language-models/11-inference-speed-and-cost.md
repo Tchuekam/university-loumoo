@@ -28,18 +28,18 @@ quiz:
   - q: Why is a KV cache kept?
     options:
       - To store the training data
-      - To remember users between conversations
       - To avoid recomputing the keys and values of earlier tokens at every step
+      - To remember users between conversations
       - To make the model smaller on disk
-    answer: 2
+    answer: 1
     why: Each new token attends to all earlier ones. Keeping their keys and values turns repeated work into a memory look-up.
   - q: Doubling the number of tokens in a conversation does what to its cache size?
     options:
-      - Roughly doubles it
       - Leaves it unchanged
+      - Roughly doubles it
       - Halves it
       - Squares the number of layers
-    answer: 0
+    answer: 1
     why: The cache holds a fixed amount per token for every layer, so it grows in proportion to the length.
   - q: In continuous batching, what happens when one request finishes early?
     options:
@@ -52,26 +52,26 @@ quiz:
   - q: What does speculative decoding change about the output?
     options:
       - It makes the output shorter
-      - With the standard checking rule, nothing about its distribution, only how fast it is produced
       - It replaces the large model with the small one
+      - With the standard checking rule, nothing about its distribution, only how fast it is produced
       - It removes the need for sampling
-    answer: 1
+    answer: 2
     why: The large model checks every drafted token and rejects the ones it would not have produced, with a correction rule that keeps its own distribution.
   - q: A team serves very few requests a day. Which option is usually cheapest?
     options:
-      - Renting a graphics processor all month
-      - Buying a cluster
       - Paying a hosted service per token
+      - Buying a cluster
+      - Renting a graphics processor all month
       - Training its own model
-    answer: 2
+    answer: 0
     why: A rented or bought processor costs money whether it is busy or idle. At low volume, paying per use is normally far cheaper.
   - q: A provider reports a large speed gain for its serving software. What should you do before relying on it?
     options:
-      - Measure with your own model, request lengths and traffic
-      - Assume it applies to every workload
       - Double your batch size
+      - Assume it applies to every workload
+      - Measure with your own model, request lengths and traffic
       - Ignore latency altogether
-    answer: 0
+    answer: 2
     why: Gains depend heavily on prompt and reply lengths, hardware and load. A figure from one workload may not transfer to another.
 ---
 
@@ -107,7 +107,11 @@ As an illustration with invented figures, a first token after 0.6 seconds follow
 Chapter 4 showed that each token attends to all the tokens before it, using their keys and values. These do not change once computed, so a serving system stores them in the **KV cache** and computes only the new token at each step. The price is memory:
 
 $$
-\text{bytes} = 2 \times \text{layers} \times \text{key-value heads} \times \text{head size} \times \text{tokens} \times \text{bytes per number}
+\begin{gathered}
+\text{bytes} = 2 \times \text{layers} \times \text{KV heads} \\
+{} \times \, \text{head size} \times \text{tokens} \\
+{} \times \, \text{bytes per number}
+\end{gathered}
 $$
 
 The 8 billion parameter Llama 3 model has 32 layers, and its 32 attention heads share 8 sets of keys and values, each 128 numbers wide, the grouped-query arrangement of chapter 4.

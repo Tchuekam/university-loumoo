@@ -35,11 +35,11 @@ quiz:
     why: A bigram model multiplies the probabilities of neighbouring pairs, so one unseen pair makes the whole product zero.
   - q: Model A has a perplexity of 12 on a test text and model B a perplexity of 30 on the same text. What can you conclude?
     options:
-      - Model A found the text less surprising than model B did
+      - Model A was trained on the test text
       - Model A will answer questions more truthfully
       - Model B has fewer parameters
-      - Model A was trained on the test text
-    answer: 0
+      - Model A found the text less surprising than model B did
+    answer: 3
     why: Lower perplexity means the model assigned higher probability to the text. It says nothing by itself about truthfulness or size.
   - q: What did neural language models add that counting could not?
     options:
@@ -59,11 +59,11 @@ quiz:
     why: Rewriting depends on skill with language, which models have. The other tasks need current or private facts, or exact arithmetic, which call for tools.
   - q: Why can a model state something false in confident, well-formed sentences?
     options:
-      - It is trained to produce likely text, which need not be true
-      - It chooses to mislead when a question is hard
       - Its parameters are deleted during long conversations
+      - It chooses to mislead when a question is hard
+      - It is trained to produce likely text, which need not be true
       - It can only produce text that appeared in its training data
-    answer: 0
+    answer: 2
     why: The training objective rewards likely continuations. Where the model lacks reliable knowledge, a likely-sounding guess can still be fluent.
   - q: In the course's example assistant for a farmers' cooperative, which piece is the language model?
     options:
@@ -152,8 +152,10 @@ To compare models we need a number. The natural one asks how much probability a 
 **Perplexity** turns the average log probability back into an interpretable quantity:
 
 $$
-\text{perplexity} = \exp\!\left(-\frac{1}{N}\sum_{i=1}^{N} \log p(w_i \mid w_1, \dots, w_{i-1})\right)
+\text{PPL} = \exp\!\left(-\frac{1}{N}\sum_{i=1}^{N} \log p_i\right)
 $$
+
+Here PPL stands for perplexity, \(N\) is the number of words and \(p_i\) is the probability the model gave to word \(i\) after the words before it.
 
 A perplexity of 1 would mean the model was certain of every word and always right. A perplexity of 100 means it was about as uncertain as if it had to choose evenly among 100 words at each step. Comparisons are meaningful only between models measured on the same text with the same way of splitting it into tokens.
 

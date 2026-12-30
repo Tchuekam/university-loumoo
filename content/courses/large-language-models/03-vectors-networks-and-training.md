@@ -20,18 +20,18 @@ quiz:
   - q: What is an embedding in a language model?
     options:
       - A list of the sentences in which a word appeared
-      - A learned vector of numbers that stands for a token
       - The position of a token in the vocabulary
+      - A learned vector of numbers that stands for a token
       - A rule of grammar attached to a word
-    answer: 1
+    answer: 2
     why: Each token has its own vector. The numbers are not written by hand but adjusted during training along with the rest of the network.
   - q: A network scores three words 2.0, 1.0 and 0.1. What does softmax do with these scores?
     options:
       - Picks the highest and discards the others
       - Divides each by their sum, which is 3.1
-      - Exponentiates each and divides by the total, giving probabilities that add to one
       - Ranks them and assigns one half, one third and one sixth
-    answer: 2
+      - Exponentiates each and divides by the total, giving probabilities that add to one
+    answer: 3
     why: Softmax raises e to each score and normalises. Here the result is about 0.66, 0.24 and 0.10, and all probabilities are positive whatever the scores.
   - q: The correct next word received probability 0.8 from one model and 0.1 from another. Which has the larger cross-entropy loss on this example?
     options:
@@ -45,17 +45,17 @@ quiz:
     options:
       - The network is rebuilt with more layers
       - Every parameter is set to a new random value
-      - The training text is rewritten to be easier
       - Each parameter moves a little in the direction that reduces the loss
-    answer: 3
+      - The training text is rewritten to be easier
+    answer: 2
     why: The gradient says how the loss changes with each parameter, and each is moved slightly against it.
   - q: In the chapter's experiment, the loss kept falling while the model's prediction for an unseen sequence got worse. What is this called?
     options:
-      - Tokenization
       - Overfitting
+      - Tokenization
       - Softmax saturation
       - Quantization
-    answer: 1
+    answer: 0
     why: Longer training fitted the accidental gaps in eighteen examples. Success on the training data stopped meaning success on anything new.
   - q: Why can a neural model give a sensible probability to a word pair it never saw, when a counting model cannot?
     options:
@@ -67,11 +67,11 @@ quiz:
     why: Parameters are reused across examples, so evidence about one word in one setting affects predictions in others.
   - q: Why is some data held back and never used for training?
     options:
-      - To measure how the model does on text it has not learned from
+      - To give the model a rest between epochs
       - To make training run faster
       - Because softmax cannot process all of it
-      - To give the model a rest between epochs
-    answer: 0
+      - To measure how the model does on text it has not learned from
+    answer: 3
     why: Loss on training data can fall simply through memorising. Only unseen data shows whether the model generalises.
 ---
 

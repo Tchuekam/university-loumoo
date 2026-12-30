@@ -11,7 +11,7 @@ computing:
   - { id: ai-fundamentals, title: Artificial Intelligence Fundamentals, level: 1, status: planned }
   - { id: machine-learning, title: Machine Learning Foundations, level: 2, status: planned }
   - { id: deep-learning, title: Deep Learning, level: 3, status: planned, after: [machine-learning] }
-  - { id: large-language-models, title: Large Language Models, level: 2, status: draft }
+  - { id: large-language-models, title: Large Language Models, level: 2, status: published }
   - { id: prompt-engineering, title: Prompt Engineering, level: 1, status: planned }
   - { id: ai-engineering, title: AI Engineering, level: 2, status: planned, after: [large-language-models] }
   - { id: rag-knowledge-systems, title: Retrieval and Knowledge Systems, level: 2, status: planned }

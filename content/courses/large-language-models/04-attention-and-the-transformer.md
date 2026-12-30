@@ -20,43 +20,43 @@ sources: [vaswani-2017, jm-slp3, devlin-2019, nayak-2019, su-2021, tenney-2019, 
 quiz:
   - q: What determines how much one position attends to another?
     options:
-      - The distance between them alone
       - The match between the first position's query and the second's key
+      - The distance between them alone
       - The number of letters in each word
       - A list of grammar rules supplied by the developer
-    answer: 1
+    answer: 0
     why: The dot product of query and key gives a score, and softmax over the scores gives the weights. Position can influence the vectors, but no rule of distance decides by itself.
   - q: In the chapter's example, "meets" puts 0.84 of its attention on "cooperative". What does its output mostly consist of?
     options:
-      - The value vector of "cooperative"
+      - The query vector of "the"
       - The key vector of "meets"
       - The average of all four value vectors in equal parts
-      - The query vector of "the"
-    answer: 0
+      - The value vector of "cooperative"
+    answer: 3
     why: The output is the weighted sum of value vectors, so a weight of 0.84 makes that value dominate.
   - q: Why are attention scores divided by the square root of the key length?
     options:
       - To make the program run faster
       - To prevent later positions from being read
-      - To stop large scores from pushing softmax into giving nearly all weight to one position
       - To turn the weights into whole numbers
-    answer: 2
+      - To stop large scores from pushing softmax into giving nearly all weight to one position
+    answer: 3
     why: Dot products of longer vectors spread more widely. Without scaling, softmax saturates and gradients become very small.
   - q: What does the causal mask achieve during training?
     options:
-      - It hides rare words from the model
+      - Each position predicts the next token using only earlier ones, so a whole text trains many predictions at once
       - It lets the model learn from future tokens first
       - It removes the need for positional information
-      - Each position predicts the next token using only earlier ones, so a whole text trains many predictions at once
-    answer: 3
+      - It hides rare words from the model
+    answer: 0
     why: With later positions hidden, every position is a valid next-token example, and they can all be computed in parallel.
   - q: A transformer had no positional information at all. What would it be unable to tell apart well?
     options:
       - Words in different languages
-      - "Sentences with the same words in a different order, such as who paid whom"
-      - Capital and small letters
       - Short and long vocabularies
-    answer: 1
+      - Capital and small letters
+      - "Sentences with the same words in a different order, such as who paid whom"
+    answer: 3
     why: Attention matches content, not place. Without position, and apart from the effect of the mask, order carries no signal.
   - q: What is the purpose of a residual connection?
     options:
@@ -68,11 +68,11 @@ quiz:
     why: Adding the input back makes deep stacks trainable, because information and gradients have a direct path.
   - q: A context of 10,000 tokens is made ten times longer. Roughly how much more work does plain attention do over the whole text?
     options:
-      - About a hundred times as much
+      - The same amount
       - About ten times as much
       - About twice as much
-      - The same amount
-    answer: 0
+      - About a hundred times as much
+    answer: 3
     why: Every position is compared with every earlier one, so the number of pairs grows with the square of the length.
 ---
 
@@ -89,7 +89,10 @@ Consider "The cooperative still meets". To predict what follows, or simply to re
 The relevance of position j to position i is the dot product of i's query and j's key. Softmax turns the scores for position i into weights that add to one, and the output is the weighted sum of the values. Written for all positions at once, with queries, keys and values stacked into matrices, this is the formula from the 2017 paper:
 
 $$
-\text{Attention}(Q, K, V) = \text{softmax}\!\left(\frac{QK^{\top}}{\sqrt{d_k}}\right) V
+\begin{gathered}
+\text{Attention}(Q, K, V) = \\
+\text{softmax}\!\left(\frac{QK^{\top}}{\sqrt{d_k}}\right) V
+\end{gathered}
 $$
 
 where \(d_k\) is the length of each key.

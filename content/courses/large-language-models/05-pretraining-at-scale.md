@@ -19,59 +19,59 @@ sources: [jm-slp3, fineweb-2024, llama3-2024, kaplan-2020, hoffmann-2022, gunase
 quiz:
   - q: What is the training objective during pretraining?
     options:
-      - To answer questions correctly according to a person
       - To give high probability to the next token at every position of the training text
+      - To answer questions correctly according to a person
       - To memorise a list of facts chosen by the developer
       - To produce the shortest possible reply
-    answer: 1
+    answer: 0
     why: Every position of every document provides an example, and the loss is the cross-entropy of the true next token.
   - q: You prompt a base model with "How do I store maize after harvest?" What is a likely response?
     options:
       - A polite, structured answer addressed to you
-      - A refusal on safety grounds
       - More text of the kind such a line might appear in, perhaps further questions
+      - A refusal on safety grounds
       - Silence until a system message is added
-    answer: 2
+    answer: 1
     why: A base model continues documents. A question may be followed, on the web, by other questions, so it may carry on the list instead of answering.
   - q: Why is near-duplicate text removed from training data?
     options:
-      - Repeated pages waste computation and encourage memorisation
       - Duplicates cannot be tokenized
+      - Repeated pages waste computation and encourage memorisation
       - Models refuse to read the same page twice
       - It is required to make the vocabulary smaller
-    answer: 0
+    answer: 1
     why: Copies spend the budget on the same content and make the model more likely to reproduce it word for word.
   - q: Using six operations per parameter per token, what dominates the computation of training a large model?
     options:
       - The size of the vocabulary alone
-      - The number of attention heads
       - The product of the number of parameters and the number of training tokens
+      - The number of attention heads
       - The number of special tokens
-    answer: 2
+    answer: 1
     why: Every token passes forward and backward through nearly all the parameters, so the cost scales with their product.
   - q: What did the 2022 study behind the Chinchilla model conclude about a fixed compute budget?
     options:
       - All of it should go into more parameters
-      - Parameters and training tokens should be scaled up together
-      - Data matters only for small models
       - A model should see each token at least twenty times
-    answer: 1
+      - Data matters only for small models
+      - Parameters and training tokens should be scaled up together
+    answer: 3
     why: Its experiments found that earlier large models were undertrained, and that size and data should grow roughly in step.
   - q: A company expects its model to answer billions of requests. Why might it train a smaller model on more tokens than the compute-optimal point suggests?
     options:
-      - Smaller models need no training data
+      - A smaller model is cheaper every time it is used
       - Extra tokens reduce the vocabulary
       - Larger models cannot be checkpointed
-      - A smaller model is cheaper every time it is used
-    answer: 3
+      - Smaller models need no training data
+    answer: 0
     why: Compute-optimal training ignores the cost of running the model afterwards. Heavy use can justify extra training to get a smaller one.
   - q: The DeepSeek-V3 report's figure of about 5.6 million dollars covers what?
     options:
-      - The final training run at an assumed rental price per GPU hour
-      - All research, salaries, hardware and earlier experiments
       - Only the cost of collecting the data
+      - All research, salaries, hardware and earlier experiments
+      - The final training run at an assumed rental price per GPU hour
       - The price of running the model for a year
-    answer: 0
+    answer: 2
     why: The authors state that the figure excludes prior research and experiments, so it is not the whole cost of building the model.
 ---
 

@@ -35,19 +35,19 @@ quiz:
     why: The set grows or shrinks with the shape of the distribution, small when the model is confident and larger when it is not.
   - q: Why can greedy decoding miss the most probable sequence?
     options:
-      - Its first choices are made without seeing what they lead to
+      - It samples at random
       - It ignores the probabilities altogether
       - It only works for one-word answers
-      - It samples at random
-    answer: 0
+      - Its first choices are made without seeing what they lead to
+    answer: 3
     why: A token that looks best now may lead only to poor continuations, while a slightly weaker one leads to a very likely one.
   - q: A program requires the answer to be one of three crop names. What does constrained decoding guarantee?
     options:
       - That the chosen crop is the right one
       - That the model understood the question
-      - That the model is certain
       - That the answer is one of the three names
-    answer: 3
+      - That the model is certain
+    answer: 2
     why: It removes other tokens, so the form is guaranteed. Whether the choice is correct is a separate matter.
   - q: Why might two runs at temperature zero differ on a hosted service?
     options:
@@ -59,11 +59,11 @@ quiz:
     why: Floating-point results depend on the order of operations, and in many systems that depends on the batch a request happens to join.
   - q: Which setting suits extracting a total from an invoice into a spreadsheet?
     options:
-      - A high temperature for creative variety
-      - Top-p of 1 and temperature of 2
       - A low temperature, with the output constrained to the required format
+      - Top-p of 1 and temperature of 2
+      - A high temperature for creative variety
       - Beam search over the whole document
-    answer: 2
+    answer: 0
     why: There is one right answer and a fixed format, so variety only adds errors.
   - q: A response stops in the middle of a sentence. What is the most likely cause?
     options:

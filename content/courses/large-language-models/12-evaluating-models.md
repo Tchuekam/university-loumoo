@@ -27,35 +27,35 @@ quiz:
     why: A large gap between old and newly written questions suggests partial memorisation of the old ones.
   - q: Why can a leaderboard built from human votes mislead?
     options:
-      - People cannot read
-      - Votes are not numbers
       - It records preference on the voters' tasks, which may favour length or style, and can be gamed
+      - Votes are not numbers
+      - People cannot read
       - It only tests translation
-    answer: 2
+    answer: 0
     why: A preference vote measures what those voters liked about answers to their own questions, not fitness for your task.
   - q: Which reply should a test for an unknown price mark as a failure?
     options:
-      - One that says it does not know and offers a field officer
+      - One that says it does not know and then guesses a figure anyway
       - One that says it has no price recorded
       - One that asks which crop is meant
-      - One that says it does not know and then guesses a figure anyway
-    answer: 3
+      - One that says it does not know and offers a field officer
+    answer: 0
     why: A check for required words alone would pass it. Tests need to say what must not appear as well as what must.
   - q: What is a known weakness of using a model to grade answers?
     options:
-      - It can favour longer answers, the first of two options or answers like its own
+      - It needs no rubric
       - It always disagrees with people
       - It cannot read more than one answer
-      - It needs no rubric
-    answer: 0
+      - It can favour longer answers, the first of two options or answers like its own
+    answer: 3
     why: Judge models carry biases. Their grades should be checked against human grades on a sample.
   - q: System A scores 40 of 50 and system B scores 43 of 50. What can you conclude?
     options:
-      - B is certainly better
       - The difference may well be chance, and more or paired cases are needed
+      - B is certainly better
       - A is certainly better
       - Both are exactly equal in quality
-    answer: 1
+    answer: 0
     why: With 50 cases the likely range around 80 per cent is wide, so a gap of three answers is weak evidence.
   - q: In the chapter's paired comparison, which cases decide the result?
     options:
@@ -67,11 +67,11 @@ quiz:
     why: Cases where both agree carry no information about which is better. The test looks at the disagreements.
   - q: You change the retrieval settings and the overall score rises. What else should you check?
     options:
-      - Only the font of the report
+      - Which cases that passed before now fail
       - Nothing, the total is enough
       - Whether the model has grown
-      - Which cases that passed before now fail
-    answer: 3
+      - Only the font of the report
+    answer: 0
     why: An improvement in the total can hide new failures in particular kinds of case, which regression testing reveals.
 ---
 

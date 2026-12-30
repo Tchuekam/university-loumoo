@@ -27,27 +27,27 @@ quiz:
     why: Most knowledge comes from pretraining. Tuning on request and response examples mainly teaches the form and manner of a useful reply.
   - q: In RLHF, what is the reward model trained on?
     options:
-      - The base model's training documents
-      - A list of forbidden words
       - Judgements of which of two responses is better
+      - A list of forbidden words
+      - The base model's training documents
       - Exam questions with one right answer
-    answer: 2
+    answer: 0
     why: People, or sometimes another model, compare pairs of answers, and the reward model learns to score the preferred one higher.
   - q: Why does RLHF usually penalise the model for moving far from its instruction-tuned version?
     options:
-      - To stop it from finding odd outputs that fool the reward model
+      - To keep the knowledge cutoff unchanged
       - To reduce the size of the vocabulary
       - To make training take longer
-      - To keep the knowledge cutoff unchanged
-    answer: 0
+      - To stop it from finding odd outputs that fool the reward model
+    answer: 3
     why: The reward model is only reliable near the kind of text it was trained on. Straying far invites reward hacking.
   - q: In the chapter's example, why did a wrong, agreeable, long answer score higher than a correct, blunt one?
     options:
-      - The program has an arithmetic error
+      - The raters' liking for agreement and length together outweighed their liking for correctness
       - Correct answers were never preferred by the raters
       - The reward model was not trained at all
-      - The raters' liking for agreement and length together outweighed their liking for correctness
-    answer: 3
+      - The program has an arithmetic error
+    answer: 0
     why: Correctness had the largest single weight, but two smaller biases added together exceeded it.
   - q: How does direct preference optimisation differ from classic RLHF?
     options:
@@ -59,19 +59,19 @@ quiz:
     why: It optimises the same underlying goal but turns it into a classification-style loss on the preferred and rejected answers.
   - q: In training against written principles, such as constitutional AI, who produces much of the feedback?
     options:
-      - No one, the principles are applied by hand to every answer
-      - Members of the public voting online
       - A model, guided by the principles
+      - Members of the public voting online
+      - No one, the principles are applied by hand to every answer
       - The operating system
-    answer: 2
+    answer: 0
     why: A model critiques and revises answers and compares alternatives according to the written principles, reducing the need for human labels of harmful content.
   - q: Which is a reasonable expectation after safety and preference training?
     options:
-      - The model will never state anything false
+      - The model behaves better on average but can still err and can sometimes be manipulated
       - The model can no longer be misused
       - The model knows today's news
-      - The model behaves better on average but can still err and can sometimes be manipulated
-    answer: 3
+      - The model will never state anything false
+    answer: 0
     why: Training shifts behaviour, it does not guarantee it. Errors, biases and ways around safeguards remain.
 ---
 
