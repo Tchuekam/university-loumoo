@@ -34,19 +34,19 @@ sources:
 quiz:
   - q: In Johnson and Goldstein's experiment on organ donation, which arrangement produced clearly lower consent?
     options:
-      - Requiring people to opt in.
       - Requiring people to opt out.
+      - Requiring people to opt in.
       - Asking with no default.
       - All three produced the same consent.
-    answer: 0
+    answer: 1
     why: Opting out and choosing without a default gave similar rates, while opting in gave a much lower one.
   - q: What did Scheibehenne and colleagues find across their 50 experiments on choice overload?
     options:
-      - More options always reduce buying.
       - An average effect close to zero, with large differences between studies.
+      - More options always reduce buying.
       - More options always increase satisfaction.
       - The effect appears only with jam.
-    answer: 1
+    answer: 0
     why: The question is therefore under which conditions more choice hurts.
   - q: Adding an option that is worse than the standard unit in every way, but not worse than the small one in every way, is an attempt to produce
     options:
@@ -58,19 +58,19 @@ quiz:
     why: The dominated option is meant to make the one that dominates it look better.
   - q: What did DellaVigna and Linos report about trials run by two large nudge units?
     options:
-      - The changes had no effect at all.
+      - The average effect was real but much smaller than in published academic studies.
       - The effects were larger than those in academic journals.
       - Behaviour changed by about half.
-      - The average effect was real but much smaller than in published academic studies.
-    answer: 3
+      - The changes had no effect at all.
+    answer: 0
     why: Selective publication accounted for much of the difference.
   - q: A firm wants customers to reorder filter elements. Which change removes the most friction without steering them unfairly?
     options:
       - Charging the element automatically unless they cancel in person.
-      - Letting them order with one short message after seeing the price.
       - Hiding the price until delivery.
+      - Letting them order with one short message after seeing the price.
       - Asking them to fill in their full details each time.
-    answer: 1
+    answer: 2
     why: It removes effort while leaving the decision and its cost in plain view.
 ---
 

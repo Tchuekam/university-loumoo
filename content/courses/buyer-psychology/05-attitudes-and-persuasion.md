@@ -27,10 +27,10 @@ quiz:
   - q: A buyer approves of clean water but does not buy a filter because she thinks she could not keep it clean. Which part of planned behaviour is the obstacle?
     options:
       - Attitude towards the action.
-      - Perceived behavioural control.
-      - Subjective norm.
       - Intention of the seller.
-    answer: 1
+      - Subjective norm.
+      - Perceived behavioural control.
+    answer: 3
     why: She doubts her ability to carry out the action.
   - q: When is persuasion most likely to work through the central route?
     options:
@@ -42,27 +42,27 @@ quiz:
     why: Careful scrutiny requires both motivation and ability.
   - q: Which statement about attitudes predicts an action best?
     options:
-      - A general liking for health.
+      - An evaluation of buying this filter for this home in the coming month.
       - An opinion about the company's country.
       - A liking for the colour green.
-      - An evaluation of buying this filter for this home in the coming month.
-    answer: 3
+      - A general liking for health.
+    answer: 0
     why: Attitudes measured at the same level of detail as the action correspond with it more closely.
   - q: A buyer who has just paid for a filter reads about its advantages and ignores a critical comment. What is a likely explanation?
     options:
-      - She is reducing dissonance after committing herself.
       - She cannot read.
+      - She is reducing dissonance after committing herself.
       - She has forgotten the purchase.
       - The central route has failed.
-    answer: 0
+    answer: 1
     why: Seeking support and discounting doubts protects the decision already made.
   - q: Which change is likely to last longest and resist counter-arguments best?
     options:
-      - One produced by a catchy tune.
-      - One produced by a celebrity's photograph.
       - One produced by thinking through good reasons.
+      - One produced by a celebrity's photograph.
+      - One produced by a catchy tune.
       - One produced by the size of the poster.
-    answer: 2
+    answer: 0
     why: Attitudes formed through elaboration tend to persist and to guide behaviour more.
 ---
 

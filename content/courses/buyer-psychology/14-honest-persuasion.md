@@ -36,35 +36,35 @@ quiz:
     why: Methods that depend on the buyer not seeing them bypass judgment.
   - q: Which of these is an example of a dark pattern?
     options:
-      - A paid extra already ticked on an order form.
+      - A summary of terms before payment.
       - A price printed in large type.
       - A clear button for cancelling.
-      - A summary of terms before payment.
-    answer: 0
+      - A paid extra already ticked on an order form.
+    answer: 3
     why: It takes money for something the buyer did not actively choose.
   - q: The International Chamber of Commerce's marketing code asks that communications be
     options:
-      - short, loud, memorable and frequent.
-      - approved by a government before use.
       - legal, decent, honest and truthful.
+      - approved by a government before use.
+      - short, loud, memorable and frequent.
       - written only in one language.
-    answer: 2
+    answer: 0
     why: These are the code's basic principles, alongside a sense of social responsibility.
   - q: A seller wants to claim that a filter removes all germs but has not tested it. What should happen?
     options:
-      - The claim can be made if competitors make it.
+      - The claim should not be made.
       - The claim can be made with small print.
       - The claim can be made until someone complains.
-      - The claim should not be made.
-    answer: 3
+      - The claim can be made if competitors make it.
+    answer: 0
     why: There is no evidence for it, and general findings about such filters show it cannot be promised.
   - q: Why does a person who has just suffered a family illness need particular care from a seller of health products?
     options:
-      - They have less money.
       - Fear and urgency can make them less able to weigh claims and alternatives.
+      - They have less money.
       - They cannot read.
       - They never complain.
-    answer: 1
+    answer: 0
     why: The situation itself reduces the ability to protect one's interests, so claims must be even more careful.
 ---
 

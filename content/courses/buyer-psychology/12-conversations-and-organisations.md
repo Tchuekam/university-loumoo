@@ -28,10 +28,10 @@ quiz:
   - q: Which is the best description of adaptive selling?
     options:
       - Delivering the same memorised pitch to every visitor.
-      - Changing the approach according to what is learned about the buyer and the situation.
-      - Lowering the price until the buyer agrees.
       - Speaking for longer than the buyer.
-    answer: 1
+      - Lowering the price until the buyer agrees.
+      - Changing the approach according to what is learned about the buyer and the situation.
+    answer: 3
     why: The behaviour is adjusted to information gathered during and across conversations.
   - q: Freedman and Fraser found that people who had first agreed to a small request were
     options:
@@ -43,27 +43,27 @@ quiz:
     why: Agreeing once made a related larger request more acceptable.
   - q: In a school purchase, the secretary decides which messages and visitors reach the head teacher. Which role is that?
     options:
-      - User.
-      - Decider.
       - Gatekeeper.
+      - Decider.
+      - User.
       - Buyer.
-    answer: 2
+    answer: 0
     why: A gatekeeper controls the flow of information to others in the buying centre.
   - q: Which use of urgency is honest?
     options:
       - Saying that only two units remain when there are thirty.
       - Saying the offer ends tonight and repeating it next week.
-      - Giving a date after which the price really does change.
       - Saying that neighbours are about to buy when none has said so.
-    answer: 2
+      - Giving a date after which the price really does change.
+    answer: 3
     why: It states a true fact the buyer may use, without inventing pressure.
   - q: A buyer says, "It is too expensive." What should the seller usually do first?
     options:
       - Offer a discount at once.
-      - Explain why the price is fair.
-      - End the conversation.
       - Find out what the buyer means, such as compared with what or whether the whole sum at once is the difficulty.
-    answer: 3
+      - End the conversation.
+      - Explain why the price is fair.
+    answer: 1
     why: The same words can express different obstacles with different remedies.
 ---
 

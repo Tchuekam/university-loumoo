@@ -31,26 +31,26 @@ quiz:
   - q: According to work on the affect heuristic, when people feel favourably towards something they tend to judge it as
     options:
       - riskier and more beneficial.
-      - less risky and more beneficial.
       - riskier and less beneficial.
+      - less risky and more beneficial.
       - neither risky nor beneficial.
-    answer: 1
+    answer: 2
     why: A good feeling lowers the judged risk and raises the judged benefit together.
   - q: A buyer worries that relatives will laugh at the purchase. Which kind of risk is this?
     options:
       - Financial.
       - Physical.
-      - Social.
       - Performance.
-    answer: 2
+      - Social.
+    answer: 3
     why: The feared loss is standing with other people.
   - q: A seller tells a buyer about a limit of the product although it may cost the sale. Which part of trust does this chiefly support?
     options:
-      - Integrity.
+      - Price.
       - Ability.
       - The buyer's general propensity to trust.
-      - Price.
-    answer: 0
+      - Integrity.
+    answer: 3
     why: It shows that the seller keeps to honesty when it is costly.
   - q: What did the large review of fear appeals by Tannenbaum and colleagues find?
     options:

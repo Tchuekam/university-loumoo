@@ -28,10 +28,10 @@ quiz:
   - q: In the experiment with a person in a gorilla suit, what were observers doing when many of them missed it?
     options:
       - Sleeping.
-      - Counting passes made by one team of players.
-      - Looking away from the screen.
       - Searching for a gorilla.
-    answer: 1
+      - Looking away from the screen.
+      - Counting passes made by one team of players.
+    answer: 3
     why: Attention absorbed by a task can leave an obvious event unnoticed.
   - q: Roughly how many chunks did Cowan argue short-term storage is limited to?
     options:
@@ -45,25 +45,25 @@ quiz:
     options:
       - in absolute terms only.
       - compared with what other sellers charge.
-      - relative to the starting level.
       - compared with the buyer's income.
-    answer: 2
+      - relative to the starting level.
+    answer: 3
     why: The difference threshold grows roughly in proportion to the size of the original stimulus.
   - q: What happened when people tasted the same wine presented with a higher price?
     options:
-      - They could tell it was the same wine.
+      - They reported it as more pleasant.
       - They rated it as less pleasant.
       - Their ratings did not change.
-      - They reported it as more pleasant.
-    answer: 3
+      - They could tell it was the same wine.
+    answer: 0
     why: The price shaped the expectation, and the expectation shaped the reported experience.
   - q: A leaflet lists nine benefits in equal type. What is the most likely result?
     options:
       - Readers remember all nine.
-      - Little stands out and few points are retained.
       - Readers remember the last five.
+      - Little stands out and few points are retained.
       - Readers trust the seller more.
-    answer: 1
+    answer: 2
     why: Without a focal point, limited attention and memory are spread too thinly.
 ---
 

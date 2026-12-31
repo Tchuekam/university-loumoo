@@ -35,35 +35,35 @@ quiz:
     why: It asks about a recent, specific event rather than a hypothetical or an opinion that has been suggested.
   - q: Why is it risky to rely only on what buyers say about their reasons?
     options:
-      - People always lie to researchers.
       - People may not know what influenced them.
+      - People always lie to researchers.
       - Interviews cost too much.
       - Reasons never affect purchases.
-    answer: 1
+    answer: 0
     why: Studies have found that people can give confident reasons that miss a factor that did influence them.
   - q: A seller tries a new pitch on mornings and the old one on afternoons. What is wrong with the comparison?
     options:
-      - Time of day is mixed up with the pitch, so either could explain a difference.
-      - Nothing is wrong.
       - The samples are random.
+      - Nothing is wrong.
+      - Time of day is mixed up with the pitch, so either could explain a difference.
       - Mornings are always better.
-    answer: 0
+    answer: 2
     why: A fair comparison varies only the thing being tested.
   - q: Two approaches sell at 13 and 27 per cent in 45 visits each, with a p-value of about 0.11. What is the best reading?
     options:
-      - The second approach is proven to be twice as good.
+      - The difference is promising but could plausibly be chance, so more visits are needed.
       - The approaches are certainly identical.
       - The first approach should be banned.
-      - The difference is promising but could plausibly be chance, so more visits are needed.
-    answer: 3
+      - The second approach is proven to be twice as good.
+    answer: 0
     why: With so few visits the range of plausible differences includes no difference at all.
   - q: Which practice respects research participants?
     options:
       - Presenting a sales visit as a neutral survey.
-      - Saying who is asking and why, and accepting a refusal.
       - Recording conversations without mentioning it.
+      - Saying who is asking and why, and accepting a refusal.
       - Keeping every detail collected for as long as possible.
-    answer: 1
+    answer: 2
     why: Honest purpose and free consent are basic duties in research.
 ---
 

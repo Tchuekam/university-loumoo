@@ -29,43 +29,43 @@ sources:
 quiz:
   - q: A family starts to wonder whether their water is making the children ill. Which stage of the buying process is this?
     options:
-      - Need recognition.
+      - Post-purchase behaviour.
       - Evaluation of alternatives.
       - Purchase decision.
-      - Post-purchase behaviour.
-    answer: 0
+      - Need recognition.
+    answer: 3
     why: They have noticed a gap between their situation and the one they want.
   - q: A purchase matters a great deal to the buyer, but the options seem much alike. Which pattern of buying is most likely?
     options:
       - Habitual buying.
-      - Dissonance-reducing buying.
-      - Variety-seeking buying.
       - No purchase is possible.
-    answer: 1
+      - Variety-seeking buying.
+      - Dissonance-reducing buying.
+    answer: 3
     why: High involvement with few perceived differences leads to quick choice followed by a search for reassurance.
   - q: According to the expectation-disconfirmation account, a buyer's satisfaction depends mainly on
     options:
       - the price alone.
       - the number of advertisements seen.
-      - how experience compares with what was expected.
       - the seller's appearance.
-    answer: 2
+      - how experience compares with what was expected.
+    answer: 3
     why: The same performance can please or disappoint depending on what was expected.
   - q: A patient remembers a painful procedure mostly by its worst moment and how it ended. Which idea does this illustrate?
     options:
       - The affect heuristic.
-      - The compromise effect.
-      - The left-digit effect.
       - The peak-end rule.
-    answer: 3
+      - The left-digit effect.
+      - The compromise effect.
+    answer: 1
     why: Retrospective judgments give heavy weight to the peak and the end and little to duration.
   - q: Which change most helps a household turn filling the filter into a habit?
     options:
       - Filling it at a different hour each day.
-      - Tying it to something done every day, such as fetching water in the morning.
       - Sending a long leaflet.
+      - Tying it to something done every day, such as fetching water in the morning.
       - Lowering the price of the next element.
-    answer: 1
+    answer: 2
     why: A stable cue in the same setting is what lets an action become automatic.
 ---
 
@@ -169,7 +169,7 @@ This puts the seller's promises in a new light. A claim raises the standard agai
 | What was said | What happens | Likely result |
 | --- | --- | --- |
 | "Very fast" | Slow drip | Disappointment and distrust |
-| "Fill it at night and there is enough by morning" | Exactly that | Satisfaction and a credible seller |
+| "Fill it in the evening and it is ready at breakfast" | Exactly that | Satisfaction and a credible seller |
 | "It may taste slightly different at first" | It does, then it passes | Reassurance rather than alarm |
 
 ## What is remembered

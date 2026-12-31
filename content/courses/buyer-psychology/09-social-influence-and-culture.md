@@ -41,9 +41,9 @@ quiz:
     options:
       - The one appealing to care for the environment in general.
       - The one offering a payment.
-      - The one stating that most other guests reuse their towels.
       - No sign at all.
-    answer: 2
+      - The one stating that most other guests reuse their towels.
+    answer: 3
     why: In the first experiment the statement of what others do produced higher reuse than the standard appeal.
   - q: According to the framework used by Bearden and Etzel, where is other people's influence on the choice of brand likely to be strongest?
     options:
@@ -56,18 +56,18 @@ quiz:
   - q: A grandmother who has always boiled the water says a filter is unnecessary, and the family hesitates. Which role is she playing?
     options:
       - The buyer.
-      - The user only.
-      - The initiator.
       - An influencer.
-    answer: 3
+      - The initiator.
+      - The user only.
+    answer: 1
     why: She shapes the decision without necessarily paying or making it.
   - q: Which feature of a new product lets a household experience it before committing?
     options:
       - Complexity.
-      - Trialability.
-      - Price.
       - Compatibility.
-    answer: 1
+      - Price.
+      - Trialability.
+    answer: 3
     why: The more easily something can be tried on a small scale, the lower the risk of adopting it.
 ---
 

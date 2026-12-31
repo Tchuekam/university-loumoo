@@ -30,43 +30,43 @@ sources:
 quiz:
   - q: Which of these belongs to the sacrifice side of perceived value?
     options:
-      - The clear taste of filtered water.
       - The time spent cleaning the element.
+      - The clear taste of filtered water.
       - The respect of visitors.
       - The saving in charcoal.
-    answer: 1
+    answer: 0
     why: Time and effort are costs a buyer gives up, as well as money.
   - q: In the lives-saved version of the 1981 disease problem, most people chose
     options:
-      - the sure saving of 200 people.
       - the gamble.
+      - the sure saving of 200 people.
       - to refuse to choose.
       - the option with more deaths.
-    answer: 0
+    answer: 1
     why: Described as gains, the certain option was preferred; described as deaths, preferences reversed.
   - q: A shopper is annoyed to pay 1,000 francs for a drink at a hotel that she would gladly buy for 500 at a stall, though it is the same drink and she is thirsty. Which idea explains the annoyance?
     options:
       - The mere exposure effect.
-      - Classical conditioning.
       - Transaction utility.
+      - Classical conditioning.
       - A conjunctive rule.
-    answer: 2
+    answer: 1
     why: The deal seems poor compared with a reference price, whatever the drink is worth to her.
   - q: What condition did the study of nine-ending prices identify for the left-digit effect?
     options:
-      - The price must be in dollars.
+      - The leftmost digit must change.
       - The product must be a luxury.
       - The buyer must be in a hurry.
-      - The leftmost digit must change.
-    answer: 3
+      - The price must be in dollars.
+    answer: 0
     why: 2.99 against 3.00 changes the first digit, which is what drives the effect.
   - q: What did Gal and Rucker argue about loss aversion?
     options:
       - That it is stronger than previously believed.
-      - That the evidence does not support it as a general rule.
       - That it applies only to lives.
+      - That the evidence does not support it as a general rule.
       - That it has never been tested.
-    answer: 1
+    answer: 2
     why: They concluded that losses are not on balance more impactful than gains, a claim others have disputed in part.
 ---
 

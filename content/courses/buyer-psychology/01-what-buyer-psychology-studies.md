@@ -29,34 +29,34 @@ quiz:
   - q: A mother chooses and pays for school shoes that her son will wear. Who is the consumer?
     options:
       - The mother, because she pays.
-      - The son, because he uses the shoes.
       - The shopkeeper.
+      - The son, because he uses the shoes.
       - Neither of them.
-    answer: 1
+    answer: 2
     why: The consumer is the user; the buyer is whoever decides and pays, and the two can differ.
   - q: What did Simon propose about how people choose?
     options:
       - They compare every option on every attribute.
-      - They choose at random when information is missing.
       - They often search until they find an option that is good enough.
+      - They choose at random when information is missing.
       - They always choose the cheapest option.
-    answer: 2
+    answer: 1
     why: Limits on information and computation lead people to satisfice rather than maximise.
   - q: How should the labels System 1 and System 2 be understood?
     options:
-      - As a convenient description of fast and slow thinking, not as two parts of the brain.
       - As two separate organs that can be targeted by advertising.
+      - As a convenient description of fast and slow thinking, not as two parts of the brain.
       - As proof that buyers never reason carefully.
       - As a measure of intelligence.
-    answer: 0
+    answer: 1
     why: Kahneman presents them as useful characters in a story about two styles of thought.
   - q: In the study of identical items laid out in a row, how did shoppers explain their preference for the one on the right?
     options:
       - They said they preferred whatever was on the right.
-      - They gave reasons about the items and did not mention position.
       - They refused to give any reason.
+      - They gave reasons about the items and did not mention position.
       - They said the items were identical.
-    answer: 1
+    answer: 2
     why: People can offer confident reasons that leave out what actually influenced them.
   - q: Why might an intervention work less well when a firm applies it than a published study suggests?
     options:

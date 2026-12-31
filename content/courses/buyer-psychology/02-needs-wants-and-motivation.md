@@ -28,18 +28,18 @@ quiz:
   - q: A family needs drinking water and wants it cold, in sachets, but cannot afford them every day. What is missing for demand?
     options:
       - A need.
-      - The ability to pay.
       - A want.
+      - The ability to pay.
       - A brand.
-    answer: 1
+    answer: 2
     why: Demand requires a want that the person is able and willing to pay for.
   - q: What did Wahba and Bridwell conclude from their review of research on Maslow's hierarchy?
     options:
       - It was confirmed in every study.
-      - It applied only to managers.
       - The evidence gave it only partial support.
+      - It applied only to managers.
       - It had never been studied.
-    answer: 2
+    answer: 1
     why: Factor and ranking studies did not consistently show the proposed order.
   - q: Which three needs does self-determination theory identify?
     options:
@@ -52,18 +52,18 @@ quiz:
   - q: In the milkshake example, what did looking at the job reveal?
     options:
       - That buyers were mostly children.
-      - That price was the only reason to buy.
-      - That the shake was bought for flavour alone.
       - That many morning buyers wanted something to occupy a long commute and keep them going.
-    answer: 3
+      - That the shake was bought for flavour alone.
+      - That price was the only reason to buy.
+    answer: 1
     why: The situation and the progress sought explained purchases better than the buyer's age or income.
   - q: A buyer likes what a filter would save but fears it may not clean the water. What kind of conflict is this?
     options:
       - Approach and approach.
       - Avoidance and avoidance.
-      - Approach and avoidance.
       - No conflict at all.
-    answer: 2
+      - Approach and avoidance.
+    answer: 3
     why: The same choice both attracts and repels.
 ---
 

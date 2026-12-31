@@ -28,42 +28,42 @@ quiz:
   - q: A buyer will not consider any phone that lacks two SIM card slots, whatever its other merits. Which kind of rule is this?
     options:
       - Compensatory.
-      - Non-compensatory.
-      - Weighted additive.
       - Random.
-    answer: 1
+      - Weighted additive.
+      - Non-compensatory.
+    answer: 3
     why: No strength elsewhere can make up for the missing feature.
   - q: In a weighted additive comparison, what do the weights represent?
     options:
-      - The price of each option.
-      - The order in which options were seen.
       - How important each attribute is to the buyer.
+      - The order in which options were seen.
+      - The price of each option.
       - The number of sellers.
-    answer: 2
+    answer: 0
     why: Each attribute's score counts in proportion to its importance.
   - q: After hearing of one cracked filter, a buyer thinks filters crack often. Which shortcut is at work?
     options:
       - Representativeness.
-      - Satisficing.
-      - The lexicographic rule.
       - Availability.
-    answer: 3
+      - The lexicographic rule.
+      - Satisficing.
+    answer: 1
     why: A vivid case that comes easily to mind is taken as a sign of frequency.
   - q: Why does being in the consideration set matter so much?
     options:
-      - An option that is not considered cannot be chosen.
-      - Options in the set are always bought.
       - It lowers the price.
+      - Options in the set are always bought.
+      - An option that is not considered cannot be chosen.
       - It removes the need for quality.
-    answer: 0
+    answer: 2
     why: The later comparison happens only among those options.
   - q: When is a buyer more likely to use a simple rule than a careful weighing?
     options:
-      - When the purchase is large and there is plenty of time.
       - When there are many options, little time or little at stake.
+      - When the purchase is large and there is plenty of time.
       - When the buyer is an expert with a single option.
       - Only when prices are identical.
-    answer: 1
+    answer: 0
     why: Effort is saved when it is scarce or when the decision matters little.
 ---
 

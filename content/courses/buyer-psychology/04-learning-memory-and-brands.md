@@ -29,26 +29,26 @@ quiz:
   - q: A shop plays the same short tune whenever it advertises fresh bread, and later the tune alone brings bread to mind. This is closest to
     options:
       - operant conditioning.
-      - classical conditioning.
       - recognition.
+      - classical conditioning.
       - satisficing.
-    answer: 1
+    answer: 2
     why: Two things experienced together become associated.
   - q: A buyer repeats a purchase because the last unit worked well and saved money. Which process is this?
     options:
-      - Operant conditioning, since the consequence rewards the action.
       - Classical conditioning, since it involves music.
+      - Operant conditioning, since the consequence rewards the action.
       - The mere exposure effect alone.
       - Observational learning.
-    answer: 0
+    answer: 1
     why: A rewarding consequence makes the behaviour more likely.
   - q: A shopper cannot name any water filter brand but says "that one" on seeing it. What does the shopper have?
     options:
       - Recall only.
       - Neither recall nor recognition.
-      - Brand loyalty.
       - Recognition without recall.
-    answer: 3
+      - Brand loyalty.
+    answer: 2
     why: The brand is identified when shown but not produced from memory.
   - q: What did Zajonc propose about repeated exposure?
     options:
@@ -62,9 +62,9 @@ quiz:
     options:
       - the money spent on advertising.
       - the number of shops that stock a brand.
-      - the difference that brand knowledge makes to how people respond to the brand's marketing.
       - the price of the brand's shares.
-    answer: 2
+      - the difference that brand knowledge makes to how people respond to the brand's marketing.
+    answer: 3
     why: Equity shows in how reactions differ between a known brand and an otherwise identical unnamed one.
 ---
 
