@@ -1,0 +1,800 @@
+code: AI 220
+title: Large Language Models
+school: computing
+discipline: Artificial Intelligence
+level: Intermediate
+motif: blocks
+summary: How language models turn text into predictions, how they are trained and adapted, and how to build systems on them that can be measured and trusted.
+
+description:
+  - A large language model predicts the next piece of text. This course follows that one idea from a table of word counts to the transformer, through pretraining and the stages that turn a text predictor into an assistant, to the practical work of prompting, grounding, fine-tuning, serving and evaluating a system built on one.
+  - Each chapter explains a mechanism, shows it working in short Python programs you can run without any model or account, and examines a documented case of what happened when it mattered. A single invented example, an assistant for a farmers' cooperative, runs through the course, and the final project asks you to build one of your own and show how well it behaves.
+
+prerequisites:
+  - Python basics, including functions, lists and dictionaries, as taught in Programming Fundamentals.
+  - School mathematics. Probability, logarithms and vectors are introduced as they are needed; no earlier machine learning is assumed.
+
+outcomes:
+  - Explain how text becomes tokens, how a transformer predicts the next one and how training shapes what a model can do.
+  - Write and run small implementations of tokenisation, attention, sampling and retrieval, and predict how they behave.
+  - Design prompts, retrieval and tool use that keep answers tied to current information, and check them in code.
+  - Decide when fine-tuning is worth its cost and explain what low-rank adaptation and quantisation change.
+  - Estimate the delay, memory and cost of serving a model from stated assumptions.
+  - Evaluate a system on its own task with realistic cases, honest grading and a sense of what chance can explain.
+  - Identify security, privacy, legal and social risks and apply controls that do not rely on the model behaving.
+
+project:
+  title: An assistant you can defend
+  hours: 20
+  brief: |
+    Build a small assistant that answers questions for a real or invented organisation, such as a cooperative, a school
+    or a clinic reception. It may use a hosted model or an open-weight one. It must answer from information you supply,
+    say when it does not know and never reveal another person's data.
+
+    The aim is not the most capable assistant. It is one whose behaviour you have measured and can explain: what it gets
+    right, how often, where it fails and what stops a failure from causing harm.
+  deliverables:
+    - The code, with a README that explains how to run it and records the model and version used.
+    - The documents or data it answers from, each with an owner and a date, containing no real personal information.
+    - An evaluation set of at least 60 cases with expected and forbidden behaviour, the grading code and results for each kind of case and each language.
+    - A comparison of two versions, such as before and after adding retrieval, with a count of the cases where they differ.
+    - A short risk register, the attacks you tried and what stopped each, and a monthly cost estimate with its assumptions.
+  rubric:
+    - criterion: Grounding and correctness
+      weight: 30
+      excellent: Answers come from supplied information, unknowns are declined without guessing and facts are checked wherever code can check them.
+    - criterion: Evaluation
+      weight: 30
+      excellent: Cases are realistic and include hard, unanswerable and hostile ones, and results are reported by group with counts and honest limits.
+    - criterion: Safety and privacy
+      weight: 25
+      excellent: Permissions are enforced in code, attacks and their outcomes are documented and handover to a person is clear.
+    - criterion: Explanation and cost
+      weight: 15
+      excellent: Another person could run it and see why each choice was made, with delay and cost measured or estimated openly.
+
+exam:
+  - q: "What is a model's knowledge cutoff?"
+    options:
+      - "The longest text it can read at once"
+      - "The smallest probability it can represent"
+      - "The point at which it stops a reply"
+      - "The date after which it has seen no training data"
+    answer: 3
+    why: "Later events are unknown to the model unless they are supplied in its context."
+  - q: "Which statement about open-weight and hosted models is accurate?"
+    options:
+      - "A hosted model never receives your data"
+      - "An open-weight model can be run on your own hardware, under its licence"
+      - "An open-weight model is always free of licence terms"
+      - "A hosted model cannot change without your agreement"
+    answer: 1
+    why: "Open weights can be downloaded and run by anyone with suitable hardware, subject to the maker's licence."
+  - q: "What is the job of a chat template?"
+    options:
+      - "To choose the colours of the chat window"
+      - "To list the words a model may not use"
+      - "To mark, with special tokens, who said what in a conversation"
+      - "To set the learning rate during training"
+    answer: 2
+    why: "The template turns a conversation into the single sequence of tokens a model reads."
+  - q: "A system prompt grows by 1,000 tokens. What happens inside a fixed context window?"
+    options:
+      - "The window grows by 1,000 tokens"
+      - "Fewer tokens are left for the conversation and the reply"
+      - "The model's parameters increase"
+      - "Nothing, because system prompts are free"
+    answer: 1
+    why: "Input and output share the window, and every part of the prompt occupies it."
+  - q: "What is a parameter in a neural language model?"
+    options:
+      - "A rule written by a programmer"
+      - "A setting the user chooses for each request"
+      - "A word in the vocabulary"
+      - "A number, learned in training, that helps determine how the network computes"
+    answer: 3
+    why: "Training adjusts these numbers; settings such as temperature are chosen separately at use time."
+  - q: "Why can word embeddings reflect social stereotypes?"
+    options:
+      - "They are learned from how words are used in text, including its stereotypes"
+      - "They have too few dimensions to be fair"
+      - "They are designed to do so"
+      - "Stereotypes appear only when the temperature is high"
+    answer: 0
+    why: "Words that keep similar company end up close together, whatever the reason they appear together."
+  - q: "Why does a transformer use several attention heads?"
+    options:
+      - "Different heads can weigh different relationships between positions"
+      - "To remove the need for trained weights"
+      - "So that only one of them is used for any sentence"
+      - "To replace the tokenizer"
+    answer: 0
+    why: "Each head has its own projections, so it can attend to a different kind of connection."
+  - q: "Why do many decoders share each key and value head among several query heads?"
+    options:
+      - "To make the model forget earlier words"
+      - "To remove positional information"
+      - "To reduce the memory of the cache and speed up decoding"
+      - "To add words to the vocabulary"
+    answer: 2
+    why: "Grouped-query attention stores fewer keys and values for every token."
+  - q: "Why are checkpoints saved during a long training run?"
+    options:
+      - "Because at that scale failures happen, and work must resume from a saved state"
+      - "To shrink the training data"
+      - "To stop the model learning further"
+      - "To translate the data into other languages"
+    answer: 0
+    why: "Hardware and software faults are frequent across thousands of processors."
+  - q: "A team wants a model that handles two local languages well. What in pretraining matters most for that?"
+    options:
+      - "The number of decimal places in each weight"
+      - "The order of the files on disk"
+      - "The name given to the model"
+      - "How much good text in those languages is in the training mixture"
+    answer: 3
+    why: "A model given little text in a language has little to learn it from."
+  - q: "What is distillation?"
+    options:
+      - "Removing rare tokens from the vocabulary"
+      - "Training a smaller model on the outputs of a larger one"
+      - "Compressing the training data into one file"
+      - "Running two models and averaging their speed"
+    answer: 1
+    why: "The student learns from the teacher's outputs, including its mistakes."
+  - q: "Why might a model tuned on human preferences state wrong things with confidence?"
+    options:
+      - "Preference training deletes all factual knowledge"
+      - "It happens only at high temperature"
+      - "The model can no longer produce hedged sentences"
+      - "Raters often favour confident, agreeable answers, and tuning adds no missing knowledge"
+    answer: 3
+    why: "The reward follows what raters like, which is not the same as what is true."
+  - q: "Which statement about beam search is true?"
+    options:
+      - "It keeps several partial sequences and can beat a greedy choice"
+      - "It always finds the most probable sequence possible"
+      - "It picks tokens completely at random"
+      - "It is a method of splitting text into tokens"
+    answer: 0
+    why: "Keeping alternatives alive can find a sequence whose first word was not the favourite."
+  - q: "When does taking the most common of several sampled answers tend to help?"
+    options:
+      - "When the model makes the same mistake every time"
+      - "When answers can be compared exactly and errors vary between samples"
+      - "When only one sample can be drawn"
+      - "When each answer is a long essay"
+    answer: 1
+    why: "Varied errors are outvoted; a consistent error is not."
+  - q: "A provider discounts requests that begin with a prefix it has just processed. Where should stable instructions go?"
+    options:
+      - "In a separate request with no question"
+      - "After the user's question"
+      - "At the start of the request"
+      - "Scattered through the conversation"
+    answer: 2
+    why: "Only an identical beginning can be reused, so the unchanging parts come first."
+  - q: "Why ask a model to return the exact sentence it relied on, along with its answer?"
+    options:
+      - "It makes the reply shorter"
+      - "Software can check that the sentence exists in the source and holds the answer"
+      - "It removes the need to supply documents"
+      - "It guarantees that the answer is true"
+    answer: 1
+    why: "The check is narrow but catches invented sources, which plain reading might miss."
+  - q: "For a question about this week's prices, what follows if retrieval misses the right passage?"
+    options:
+      - "The model can only guess or decline, however capable it is"
+      - "The model retrains itself on the missing passage"
+      - "The request fails to reach the model"
+      - "Nothing changes, since prices are in the parameters"
+    answer: 0
+    why: "Current figures are not in the model, so they must reach the context to be used."
+  - q: "A model asks to run a refund tool for one million francs. What should the application do?"
+    options:
+      - "Run it, since the model asked"
+      - "Ask the model whether it is sure, then run it"
+      - "Raise the temperature and ask again"
+      - "Check permissions and limits in code and require a person's approval"
+    answer: 3
+    why: "A tool request is untrusted input, and money needs controls outside the model."
+  - q: "Which problem is fine-tuning least suited to?"
+    options:
+      - "Teaching a small model an unusual output format"
+      - "Making replies follow a house style"
+      - "Keeping answers current when prices change every week"
+      - "Handling a specialised kind of input"
+    answer: 2
+    why: "Changing facts belong in data supplied at the time of the request."
+  - q: "What does quantisation do?"
+    options:
+      - "Stores numbers in fewer bits, saving memory at some cost in precision"
+      - "Adds layers to the network"
+      - "Deletes old training data"
+      - "Splits text into smaller tokens"
+    answer: 0
+    why: "Fewer bits per number means less memory and often faster decoding, with a quality cost to be measured."
+  - q: "A service holds long conversations with many people at once. Which resource often limits how many?"
+    options:
+      - "The number of words in the vocabulary"
+      - "The length of the model's name"
+      - "Memory for the KV cache"
+      - "The size of the user's screen"
+    answer: 2
+    why: "Each conversation keeps keys and values for every token at every layer."
+  - q: "Why can users of a busy service wait far longer than the model needs to produce a reply?"
+    options:
+      - "The model reads each reply twice"
+      - "Tokens become longer under load"
+      - "Requests queue, and waiting grows sharply as capacity is nearly used up"
+      - "The cache is deleted before each reply"
+    answer: 2
+    why: "Waiting depends on how close the server is to fully busy, not only on the speed of one reply."
+  - q: "Why put questions your sources cannot answer into an evaluation set?"
+    options:
+      - "To lower the average score on purpose"
+      - "To see whether the system says so instead of inventing an answer"
+      - "Because every model fails them"
+      - "To measure how long the tokenizer takes"
+    answer: 1
+    why: "Declining correctly is a behaviour of its own and must be tested."
+  - q: "Two versions score 80 and 84 per cent on the same 200 cases. What is the sensible next step?"
+    options:
+      - "Release the newer one without further checks"
+      - "Discard the test set and write another"
+      - "Read the cases where they differ and test whether the gap exceeds chance"
+      - "Keep the older one permanently"
+    answer: 2
+    why: "A small gap can be luck, and the disagreements show what got better and what got worse."
+  - q: "Which design best limits the damage of an injected instruction in a document-summarising assistant?"
+    options:
+      - "No tools that send or change anything, and no access to private records"
+      - "A firm sentence telling the model never to obey documents"
+      - "A block on the words 'ignore previous instructions'"
+      - "A larger model"
+    answer: 0
+    why: "What the assistant cannot do, no injected text can make it do."
+  - q: "Before sending personal information to a hosted model, what must you know?"
+    options:
+      - "Only the price per token"
+      - "Only the model's score on a public benchmark"
+      - "Nothing, if the provider is large"
+      - "Who receives it, how long it is kept, how it may be used and whether the law allows it"
+    answer: 3
+    why: "Sending data to a provider is a transfer with legal and practical consequences."
+
+resources:
+  - title: Speech and Language Processing, third edition draft
+    by: Daniel Jurafsky and James H. Martin
+    url: https://web.stanford.edu/~jurafsky/slp3/
+    kind: Book
+    note: A free, regularly updated textbook. The chapters on language models, neural networks, transformers and post-training go further than this course.
+  - title: The Hugging Face LLM Course
+    by: Hugging Face
+    url: https://huggingface.co/learn/llm-course/chapter1/1
+    kind: Course
+    note: Practical lessons with open models and libraries, the natural next step for running and fine-tuning models yourself.
+  - title: CS336, Language Modeling from Scratch
+    by: Stanford University
+    url: https://cs336.stanford.edu/spring2025
+    kind: Course
+    note: Lecture material and assignments that build a language model end to end. It assumes confident programming and mathematics.
+  - title: "Let's build GPT: from scratch, in code, spelled out"
+    by: Andrej Karpathy
+    url: https://www.youtube.com/watch?v=kCc8FmEb1nY
+    kind: Video
+    note: Just under two hours building a small transformer in Python. Watch after chapter 4.
+  - title: Deep Dive into LLMs like ChatGPT
+    by: Andrej Karpathy
+    url: https://www.youtube.com/watch?v=7xTGNNLPyMI
+    kind: Video
+    note: A long, clear tour from pretraining to reasoning models for a general audience. Useful before or after chapters 5 and 6.
+  - title: Attention in transformers, step by step
+    by: 3Blue1Brown
+    url: https://www.3blue1brown.com/lessons/attention
+    kind: Video
+    note: An animated explanation of queries, keys and values that complements chapter 4.
+  - title: OWASP Top 10 for LLM Applications 2026
+    by: OWASP GenAI Security Project
+    url: https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/README.md
+    kind: Reference
+    note: The main risks in language model applications with mitigations. Read alongside chapter 13 and before shipping anything.
+
+sources:
+  - id: jm-slp3
+    title: Speech and Language Processing, third edition draft
+    by: Daniel Jurafsky and James H. Martin
+    url: https://web.stanford.edu/~jurafsky/slp3/
+    licence: "authors' copyright, free to read"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: shannon-1948
+    title: A Mathematical Theory of Communication
+    by: "Claude E. Shannon, Bell System Technical Journal, 1948"
+    url: https://ieeexplore.ieee.org/abstract/document/6773024
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: bengio-2003
+    title: A Neural Probabilistic Language Model
+    by: "Y. Bengio and colleagues, Journal of Machine Learning Research, 2003"
+    url: https://www.jmlr.org/papers/v3/bengio03a.html
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: vaswani-2017
+    title: Attention Is All You Need
+    by: "A. Vaswani and colleagues, 2017"
+    url: https://arxiv.org/abs/1706.03762
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: brown-2020
+    title: Language Models are Few-Shot Learners
+    by: "T. Brown and colleagues, 2020"
+    url: https://arxiv.org/abs/2005.14165
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: kalai-2025
+    title: Why Language Models Hallucinate
+    by: "A. Kalai, O. Nachum, E. Zhang and S. Vempala, 2025"
+    url: https://arxiv.org/abs/2509.04664
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: hf-llm-course
+    title: The Hugging Face LLM Course
+    by: Hugging Face
+    url: https://huggingface.co/learn/llm-course/chapter1/1
+    licence: "Apache 2.0"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: sennrich-2016
+    title: Neural Machine Translation of Rare Words with Subword Units
+    by: "R. Sennrich, B. Haddow and A. Birch, 2016"
+    url: https://arxiv.org/abs/1508.07909
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: petrov-2023
+    title: "Language Model Tokenizers Introduce Unfairness Between Languages"
+    by: "A. Petrov and colleagues, 2023"
+    url: https://arxiv.org/abs/2305.15425
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ahia-2023
+    title: "Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models"
+    by: "O. Ahia and colleagues, EMNLP 2023"
+    url: https://aclanthology.org/2023.emnlp-main.614
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: glitch-tokens
+    title: "SolidGoldMagikarp (plus, prompt generation)"
+    by: "Jessica Rumbelow and Matthew Watkins, 2023"
+    url: https://www.greaterwrong.com/posts/aPeJE8bSo6rAFoLqg/solidgoldmagikarp-plus-prompt-generation
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mikolov-2013
+    title: Linguistic Regularities in Continuous Space Word Representations
+    by: "T. Mikolov, W. Yih and G. Zweig, NAACL 2013"
+    url: https://aclanthology.org/N13-1090/
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: bolukbasi-2016
+    title: "Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings"
+    by: "T. Bolukbasi and colleagues, 2016"
+    url: https://arxiv.org/abs/1607.06520
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: nissim-2020
+    title: "Fair Is Better than Sensational: Man Is to Doctor as Woman Is to Doctor"
+    by: "M. Nissim, R. van Noord and R. van der Goot, Computational Linguistics, 2020"
+    url: https://arxiv.org/abs/1905.09866
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: karpathy-gpt
+    title: "Let's build GPT: from scratch, in code, spelled out"
+    by: Andrej Karpathy
+    url: https://www.youtube.com/watch?v=kCc8FmEb1nY
+    licence: "standard YouTube licence"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: devlin-2019
+    title: "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding"
+    by: "J. Devlin and colleagues, 2019"
+    url: https://arxiv.org/abs/1810.04805
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: nayak-2019
+    title: Understanding searches better than ever before
+    by: "Pandu Nayak, Google, 2019"
+    url: https://blog.google/products/search/search-language-understanding-bert/
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: su-2021
+    title: "RoFormer: Enhanced Transformer with Rotary Position Embedding"
+    by: "J. Su and colleagues, 2021"
+    url: https://arxiv.org/abs/2104.09864
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: tenney-2019
+    title: BERT Rediscovers the Classical NLP Pipeline
+    by: "I. Tenney, D. Das and E. Pavlick, 2019"
+    url: https://arxiv.org/abs/1905.05950
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ainslie-2023
+    title: "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints"
+    by: "J. Ainslie and colleagues, EMNLP 2023"
+    url: https://arxiv.org/abs/2305.13245
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: dao-2022
+    title: "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness"
+    by: "T. Dao and colleagues, 2022"
+    url: https://arxiv.org/abs/2205.14135
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: deepseek-2024
+    title: DeepSeek-V3 Technical Report
+    by: "DeepSeek-AI, 2024"
+    url: https://arxiv.org/abs/2412.19437
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: jain-2019
+    title: Attention is not Explanation
+    by: "S. Jain and B. Wallace, 2019"
+    url: https://arxiv.org/abs/1902.10186
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: wiegreffe-2019
+    title: Attention is not not Explanation
+    by: "S. Wiegreffe and Y. Pinter, 2019"
+    url: https://arxiv.org/abs/1908.04626
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: b31-attention
+    title: Attention in transformers, step by step
+    by: 3Blue1Brown
+    url: https://www.3blue1brown.com/lessons/attention
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: fineweb-2024
+    title: "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale"
+    by: "G. Penedo and colleagues, 2024"
+    url: https://arxiv.org/abs/2406.17557
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: llama3-2024
+    title: The Llama 3 Herd of Models
+    by: "Llama Team, Meta, 2024"
+    url: https://arxiv.org/abs/2407.21783
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: kaplan-2020
+    title: Scaling Laws for Neural Language Models
+    by: "J. Kaplan and colleagues, 2020"
+    url: https://arxiv.org/abs/2001.08361
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: hoffmann-2022
+    title: Training Compute-Optimal Large Language Models
+    by: "J. Hoffmann and colleagues, 2022"
+    url: https://arxiv.org/abs/2203.15556
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: gunasekar-2023
+    title: Textbooks Are All You Need
+    by: "S. Gunasekar and colleagues, 2023"
+    url: https://arxiv.org/abs/2306.11644
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: shumailov-2024
+    title: AI models collapse when trained on recursively generated data
+    by: "I. Shumailov and colleagues, Nature, 2024"
+    url: https://www.nature.com/articles/s41586-024-07566-y
+    licence: "open access"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cs336
+    title: CS336, Language Modeling from Scratch
+    by: Stanford University
+    url: https://cs336.stanford.edu/spring2025
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ouyang-2022
+    title: Training language models to follow instructions with human feedback
+    by: "L. Ouyang and colleagues, 2022"
+    url: https://arxiv.org/abs/2203.02155
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: zhou-2023
+    title: "LIMA: Less Is More for Alignment"
+    by: "C. Zhou and colleagues, 2023"
+    url: https://arxiv.org/abs/2305.11206
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rafailov-2023
+    title: "Direct Preference Optimization: Your Language Model is Secretly a Reward Model"
+    by: "R. Rafailov and colleagues, 2023"
+    url: https://arxiv.org/abs/2305.18290
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: bai-2022
+    title: "Constitutional AI: Harmlessness from AI Feedback"
+    by: "Y. Bai and colleagues, 2022"
+    url: https://arxiv.org/abs/2212.08073
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: deepseek-r1-2025
+    title: "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning"
+    by: "DeepSeek-AI, 2025"
+    url: https://arxiv.org/abs/2501.12948
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: openai-sycophancy-2025
+    title: Expanding on what we missed with sycophancy
+    by: "OpenAI, 2025"
+    url: https://openai.com/index/expanding-on-sycophancy/
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: time-2023
+    title: "OpenAI Used Kenyan Workers on Less Than $2 Per Hour to Make ChatGPT Less Toxic"
+    by: "Billy Perrigo, TIME, 2023"
+    url: https://time.com/6247678/openai-chatgpt-kenya-workers/
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: holtzman-2020
+    title: The Curious Case of Neural Text Degeneration
+    by: "A. Holtzman and colleagues, 2020"
+    url: https://arxiv.org/abs/1904.09751
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: willard-2023
+    title: Efficient Guided Generation for Large Language Models
+    by: "B. Willard and R. Louf, 2023"
+    url: https://arxiv.org/abs/2307.09702
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: wang-2022
+    title: Self-Consistency Improves Chain of Thought Reasoning in Language Models
+    by: "X. Wang and colleagues, 2022"
+    url: https://arxiv.org/abs/2203.11171
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: thinking-machines-2025
+    title: Defeating Nondeterminism in LLM Inference
+    by: "Horace He and Thinking Machines Lab, 2025"
+    url: https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: liu-2024
+    title: "Lost in the Middle: How Language Models Use Long Contexts"
+    by: "N. Liu and colleagues, TACL, 2024"
+    url: https://arxiv.org/abs/2307.03172
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: wei-2022
+    title: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models
+    by: "J. Wei and colleagues, 2022"
+    url: https://arxiv.org/abs/2201.11903
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: kojima-2022
+    title: Large Language Models are Zero-Shot Reasoners
+    by: "T. Kojima and colleagues, 2022"
+    url: https://arxiv.org/abs/2205.11916
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: turpin-2023
+    title: "Language Models Don't Always Say What They Think"
+    by: "M. Turpin and colleagues, 2023"
+    url: https://arxiv.org/abs/2305.04388
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: chen-2025
+    title: "Reasoning Models Don't Always Say What They Think"
+    by: "Y. Chen and colleagues, Anthropic, 2025"
+    url: https://arxiv.org/abs/2505.05410
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: lewis-2020
+    title: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks
+    by: "P. Lewis and colleagues, NeurIPS 2020"
+    url: https://arxiv.org/abs/2005.11401
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mata-2023
+    title: "Mata v. Avianca, opinion and order on sanctions"
+    by: "US District Court, Southern District of New York, 2023"
+    url: https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2022cv01461/575368/54
+    licence: "public record"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: moffatt-2024
+    title: "Moffatt v. Air Canada, 2024 BCCRT 149"
+    by: British Columbia Civil Resolution Tribunal
+    url: https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do
+    licence: "public record"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: hu-2021
+    title: "LoRA: Low-Rank Adaptation of Large Language Models"
+    by: "E. Hu and colleagues, 2021"
+    url: https://arxiv.org/abs/2106.09685
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: dettmers-2023
+    title: "QLoRA: Efficient Finetuning of Quantized LLMs"
+    by: "T. Dettmers and colleagues, 2023"
+    url: https://arxiv.org/abs/2305.14314
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: gekhman-2024
+    title: Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations?
+    by: "Z. Gekhman and colleagues, EMNLP 2024"
+    url: https://arxiv.org/abs/2405.05904
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: qi-2023
+    title: "Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To"
+    by: "X. Qi and colleagues, ICLR 2024"
+    url: https://arxiv.org/abs/2310.03693
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: wu-2023
+    title: "BloombergGPT: A Large Language Model for Finance"
+    by: "S. Wu and colleagues, Bloomberg, 2023"
+    url: https://arxiv.org/abs/2303.17564
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: li-2023
+    title: "Are ChatGPT and GPT-4 General-Purpose Solvers for Financial Text Analytics?"
+    by: "X. Li and colleagues, EMNLP 2023 industry track"
+    url: https://arxiv.org/abs/2305.05862
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: orca-2022
+    title: "Orca: A Distributed Serving System for Transformer-Based Generative Models"
+    by: "G. Yu and colleagues, OSDI 2022"
+    url: https://www.usenix.org/conference/osdi22/presentation/yu
+    licence: "open access"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: kwon-2023
+    title: Efficient Memory Management for Large Language Model Serving with PagedAttention
+    by: "W. Kwon and colleagues, SOSP 2023"
+    url: https://arxiv.org/abs/2309.06180
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: leviathan-2023
+    title: Fast Inference from Transformers via Speculative Decoding
+    by: "Y. Leviathan, M. Kalman and Y. Matias, ICML 2023"
+    url: https://arxiv.org/abs/2211.17192
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: gsm1k-2024
+    title: A Careful Examination of Large Language Model Performance on Grade School Arithmetic
+    by: "H. Zhang and colleagues, Scale AI, 2024"
+    url: https://arxiv.org/abs/2405.00332
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: leaderboard-2025
+    title: The Leaderboard Illusion
+    by: "S. Singh and colleagues, 2025"
+    url: https://arxiv.org/abs/2504.20879
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: judge-2023
+    title: Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena
+    by: "L. Zheng and colleagues, NeurIPS 2023"
+    url: https://arxiv.org/abs/2306.05685
+    licence: "authors' copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: owasp-llm-2026
+    title: OWASP Top 10 for LLM Applications 2026
+    by: OWASP GenAI Security Project
+    url: https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/README.md
+    licence: "CC BY-SA 4.0"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: samsung-2023
+    title: "Samsung bans staff's AI use after spotting ChatGPT data leak"
+    by: "Bloomberg, 2 May 2023"
+    url: https://bloomberg.com/news/articles/2023-05-02/samsung-bans-chatgpt-and-other-generative-ai-use-by-staff-after-leak
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cameroon-law-2024
+    title: "Data protection in Cameroon, on Law No. 2024/017"
+    by: DLA Piper
+    url: https://www.dlapiperdataprotection.com/?c=CM&t=law
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: bartz-ruling-2025
+    title: Federal judge rules AI training is fair use in Anthropic copyright case
+    by: "Publishers Weekly, 2025"
+    url: https://www.publishersweekly.com/pw/by-topic/digital/copyright/article/98089-federal-judge-rules-ai-training-is-fair-use-in-anthropic-copyright-case.html
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: bartz-approval-2026
+    title: Court grants final approval of the Anthropic copyright settlement
+    by: "The Authors Guild, 2026"
+    url: https://authorsguild.org/news/court-grants-final-approval-anthropic-copyright-settlement/
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: eu-omnibus-2026
+    title: "Regulation (EU) 2026/1744, the Digital Omnibus on AI"
+    by: European Union
+    url: https://eur-lex.europa.eu/eli/reg/2026/1744/oj
+    licence: "reuse permitted with attribution"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: iroko-2025
+    title: "IrokoBench: A New Benchmark for African Languages in the Age of Large Language Models"
+    by: "D. Adelani and colleagues, NAACL 2025"
+    url: https://aclanthology.org/2025.naacl-long.139
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: iea-2025
+    title: "Energy and AI, executive summary"
+    by: International Energy Agency
+    url: https://www.iea.org/reports/energy-and-ai/executive-summary
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"

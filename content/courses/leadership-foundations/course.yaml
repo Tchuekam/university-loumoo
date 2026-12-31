@@ -1,0 +1,707 @@
+code: LDR 101
+title: Leadership
+school: leadership
+discipline: Leadership
+level: Introductory
+motif: steps
+summary: Move from doing good work to helping others do it. Set direction, build trust, decide well and hold to standards under pressure.
+
+description:
+  - Leading starts when results depend on other people's work. This course follows one invented case, a small solar installation firm in Garoua, where an experienced technician is asked to lead a crew of seven, including a senior colleague who wanted the post and an apprentice who has mostly been told to watch. The problems are the ordinary ones of any team, in a workshop, an office, a clinic or a classroom.
+  - You learn what leadership is and how it differs from management, how to know your own habits, how to choose a style, build trust and motivate, set goals and delegate, give feedback, build a team, handle conflict, decide, lead change, act ethically in a crisis and keep yourself going. Research is used where it helps and its limits are stated. The exercises and the final project apply each idea to a team you belong to.
+
+prerequisites:
+  - None. The course suits people who are about to lead a team, or who already lead without a title.
+  - A group you belong to, at work, in study or in the community, for the exercises and the project.
+
+outcomes:
+  - Explain what leadership adds to management and judge which the situation needs.
+  - Describe your own values, strengths and habits under pressure and manage them.
+  - Choose a way of leading that fits the task and the people, and build trust so that concerns and mistakes are raised early.
+  - Set goals, delegate with the right support and give feedback that helps people improve.
+  - Build a team, handle disagreement fairly and decide with care proportionate to the stakes.
+  - Lead a change that lasts, hold to safety and ethical standards under pressure and respond honestly in a crisis.
+  - Work inclusively across differences and protect your own energy and learning.
+
+project:
+  title: A leadership project with a real group
+  hours: 30
+  brief: |
+    Choose a group you belong to and have some responsibility in, such as a work team, a study group, a club or a
+    community association. Ask its members' permission to use it for this project, and do not record personal or
+    sensitive details about anyone without consent.
+
+    Spend the first week listening. Then choose one real difficulty the group recognises, such as late handovers,
+    unclear roles, uneven workload or a standard that slips. Agree one goal with a measure, plan your own
+    contribution and the change you will try, run it for at least three weeks, and ask for feedback from members
+    at the start and the end. Keep a short weekly reflection.
+
+    Hand in a report of not more than about 2,500 words that sets out the situation, what you tried, what happened,
+    what you would do differently and what the group will keep. Failure is acceptable if it is examined honestly.
+  deliverables:
+    - A short account of the group and what you heard in the first week, with names removed.
+    - A goal with a measure, the plan for the change and a note of the risks, including any that affect people unfairly.
+    - Weekly reflections for at least three weeks, showing what you noticed and adjusted.
+    - Feedback from at least two members at the start and the end, with their agreement to include it.
+    - A final report of what happened, what the group will keep and your plan for the next six months.
+  rubric:
+    - criterion: Listening and diagnosis
+      weight: 20
+      excellent: The difficulty is one the group recognises, stated with evidence and separated from assumptions about people.
+    - criterion: Goal and plan
+      weight: 20
+      excellent: The goal is specific and measurable, the plan is realistic and risks of unfair or harmful effects are named.
+    - criterion: Conduct of the work
+      weight: 25
+      excellent: Actions fit the situation and the people, members are involved and agreements are kept or openly revised.
+    - criterion: Use of evidence and feedback
+      weight: 20
+      excellent: Measures and members' comments are used honestly, including results that do not flatter.
+    - criterion: Reflection and next steps
+      weight: 15
+      excellent: Reflections identify your own part, draw specific lessons and turn them into a realistic plan.
+
+exam:
+  - q: "A workshop runs on time and within budget but has no idea where it should be in a year. What is missing?"
+    options:
+      - "Management"
+      - "Leadership that sets a direction and brings people with it"
+      - "A larger budget"
+      - "Stricter checking of daily work"
+    answer: 1
+    why: "Management keeps work reliable, while leadership gives it a useful direction."
+  - q: "A manager's instruction is obeyed to the letter but with no effort beyond it. Which outcome of influence is this?"
+    options:
+      - "Commitment"
+      - "Compliance"
+      - "Resistance"
+      - "Delegation"
+    answer: 1
+    why: "Compliance means doing what is asked without buying into the aim."
+  - q: "A leader learns from several colleagues that they find them abrupt, although the leader had not noticed. In the Johari window this information moves from which area?"
+    options:
+      - "Hidden"
+      - "Unknown"
+      - "Open"
+      - "Blind"
+    answer: 3
+    why: "Others could see it and the leader could not, which is the blind area until it is fed back."
+  - q: "A plan of the form 'if a customer complains on the roof, then I will note it and reply after the job' is useful mainly because it"
+    options:
+      - "Removes the need for any goal"
+      - "Transfers the problem to someone else"
+      - "Guarantees that the customer is satisfied"
+      - "Decides the response in advance so that the situation itself prompts it"
+    answer: 3
+    why: "An if-then plan links a foreseen situation to an action chosen in calm conditions."
+  - q: "An experienced installer is asked to plan a repair with a clear goal and someone to turn to. An anxious newcomer is left alone on a roof with the same task. How do the two differ?"
+    options:
+      - "Both are delegation"
+      - "Both are abandonment"
+      - "The first is delegation and the second leaves a person without the support they need"
+      - "The first is micromanagement"
+    answer: 2
+    why: "Delegation includes a goal and access to help; leaving someone unsupported is something else."
+  - q: "Which of these is a likely limit of relying on a single favourite leadership style?"
+    options:
+      - "It cannot be noticed by others"
+      - "It makes meetings shorter in every case"
+      - "It will suit some situations badly, such as urgent danger or an expert team"
+      - "It guarantees fairness"
+    answer: 2
+    why: "Different tasks and levels of readiness call for different amounts of direction and involvement."
+  - q: "Team members rarely mention near misses. What is the most useful first move for a leader?"
+    options:
+      - "Thank people who report, admit own mistakes and fix causes without blame"
+      - "Tell the team that they should be braver"
+      - "Ask only the most confident person"
+      - "Fine anyone whose near miss is discovered"
+    answer: 0
+    why: "People speak up when doing so is safe and leads to something."
+  - q: "Which of these is part of trustworthiness in Mayer, Davis and Schoorman's model?"
+    options:
+      - "Popularity"
+      - "Physical presence"
+      - "Length of service"
+      - "Integrity, meaning adherence to principles the other finds acceptable"
+    answer: 3
+    why: "Ability, benevolence and integrity are the three qualities people weigh."
+  - q: "Praise is given unexpectedly to someone who enjoys a task. What does research on rewards suggest?"
+    options:
+      - "It always destroys interest"
+      - "Sincere praise often increases interest, unlike expected tangible rewards tied to the task"
+      - "It has no effect on anyone"
+      - "It works only if paid in cash"
+    answer: 1
+    why: "Reviews of experiments found that praise tends to help, while expected tangible rewards can undermine interest."
+  - q: "A job gives a worker little variety and no information about how well it went. Which change would the job characteristics model suggest?"
+    options:
+      - "Add a wider range of skills and direct feedback from the work"
+      - "Remove all choice"
+      - "Separate the worker from the customer"
+      - "Increase the number of rules"
+    answer: 0
+    why: "Skill variety and feedback are among the features that shape how work is experienced."
+  - q: "A crew is rewarded only for the number of installations. Which risk does research on goals warn of?"
+    options:
+      - "People will set no goals"
+      - "Quality will automatically rise"
+      - "Other things, such as safety or quality, may be neglected to hit the number"
+      - "Nobody will notice the target"
+    answer: 2
+    why: "A narrow goal can crowd out what it does not measure."
+  - q: "Which is a sign that a task has been delegated well?"
+    options:
+      - "The leader checks every step every hour"
+      - "The task is described only by its name"
+      - "The person knows the result wanted, the limits, the authority they have and when to check in"
+      - "The person is told to work it out alone"
+    answer: 2
+    why: "Clear results, limits and check points let someone own the work safely."
+  - q: "Which sentence follows the situation, behaviour and impact pattern?"
+    options:
+      - "At this morning's briefing you interrupted Ruth twice, and she stopped giving the roof figures"
+      - "Everyone thinks you never listen"
+      - "You are careless"
+      - "Please try harder next time"
+    answer: 0
+    why: "It names when, what was done and what followed, without judging character."
+  - q: "What did a large review of feedback interventions find?"
+    options:
+      - "Only written feedback works"
+      - "Feedback always improves performance"
+      - "Feedback never matters"
+      - "Feedback sometimes lowered performance, particularly when attention went to the self rather than the task"
+    answer: 3
+    why: "Kluger and DeNisi found wide variation, including cases where feedback made results worse."
+  - q: "A team depends on one person to commission battery systems. What should the skills matrix lead to?"
+    options:
+      - "Banning holidays for that person"
+      - "Cross-training at least one more person, starting with a planned job"
+      - "Hiding the gap from the manager"
+      - "Ranking the others"
+    answer: 1
+    why: "The matrix shows single points of failure so that they can be taught before they hurt."
+  - q: "Which approach treats a workplace dispute as something to be negotiated that should instead follow a formal procedure?"
+    options:
+      - "Asking a harassed colleague to meet the harasser halfway"
+      - "Choosing which supplier to use"
+      - "Deciding the time of the briefing"
+      - "Agreeing who books roof access"
+    answer: 0
+    why: "Harassment requires protection and formal action, not compromise."
+  - q: "Two people argue over who should drive the van. Both want to avoid late evenings. Which move follows principled negotiation?"
+    options:
+      - "Ask each why it matters and look for options such as a rota or a change of start time"
+      - "Decide by who shouts loudest"
+      - "Give the van to the longest serving member without asking"
+      - "Stop using the van"
+    answer: 0
+    why: "Interests behind positions often allow solutions that serve both."
+  - q: "A choice can be undone cheaply next week. What is the sensible level of care?"
+    options:
+      - "A month of analysis"
+      - "A formal vote of the whole firm"
+      - "Refuse to decide"
+      - "Try it, with a date to check how it went"
+    answer: 3
+    why: "Reversible choices are learned best by trying them with a check."
+  - q: "A crew keeps taking a shortcut that has so far caused no accident, and now treats it as normal. What is this called?"
+    options:
+      - "Normalisation of deviance"
+      - "Cross-training"
+      - "Psychological detachment"
+      - "Delegation"
+    answer: 0
+    why: "Departures that bring no immediate harm can come to seem acceptable."
+  - q: "Experienced judgement is most likely to be trustworthy where"
+    options:
+      - "Events are random and results are never checked"
+      - "The person is very confident"
+      - "The setting has regular patterns and there has been practice with prompt feedback"
+      - "The stakes are high"
+    answer: 2
+    why: "Kahneman and Klein concluded that both conditions matter more than confidence."
+  - q: "Management announces a new system, but experienced staff adopt it only when watched. Which reading of this is most useful first?"
+    options:
+      - "Punish the slowest"
+      - "Ask what they stand to lose or cannot yet do, and fix what is real"
+      - "Abandon the change"
+      - "Send a longer announcement"
+    answer: 1
+    why: "Resistance often carries information about costs, skills or doubts."
+  - q: "A leader declares a change a success after the first good week and stops checking. What is the main danger?"
+    options:
+      - "Old habits return because the change has not been built into routines"
+      - "Staff will adopt it faster"
+      - "Costs fall to zero"
+      - "Resistance disappears"
+    answer: 0
+    why: "Changes last when they are embedded and followed up."
+  - q: "A customer is waiting and a required test has not been done. Which response keeps both honesty and the relationship?"
+    options:
+      - "Report the test as passed and do it later"
+      - "Say nothing and hand over"
+      - "Ask the customer to sign away the risk"
+      - "Do not energise, explain the reason and offer a definite time to finish"
+    answer: 3
+    why: "An honest refusal with an alternative protects people without leaving the customer in doubt."
+  - q: "A system was installed wrongly because a drawing was out of date and nobody checked. In a just culture review, what comes first?"
+    options:
+      - "Dismissal of the installer"
+      - "A written warning for the team"
+      - "Understanding why a reasonable person acted so, and fixing the drawing and check"
+      - "Silence about the event"
+    answer: 2
+    why: "Errors call for care of the person and changes to the conditions that produced them."
+  - q: "A leader finds that several of the crew work late every week and dread Monday. What should the leader look at first?"
+    options:
+      - "How to make people more resilient without changing anything"
+      - "The workload, staffing and priorities that create the pressure"
+      - "Who is weakest"
+      - "Whether to ban complaints"
+    answer: 1
+    why: "Chronic stress usually has causes in the work that advice to cope does not remove."
+
+resources:
+  - title: Principles of Management, chapter on leadership
+    url: https://openstax.org/books/principles-management/pages/13-1-the-nature-of-leadership
+    by: OpenStax
+    kind: Book
+    note: A free, openly licensed textbook that covers leadership, motivation and groups.
+  - title: Turn the Ship Around!
+    url: https://www.penguinrandomhouse.com/books/314163/turn-the-ship-around-by-l-david-marquet/
+    by: L. David Marquet
+    kind: Book
+    note: A submarine captain's account of giving control to the people doing the work.
+  - title: Getting to Yes
+    url: https://www.penguinrandomhouse.com/books/324551/getting-to-yes-by-roger-fisher/9780143118756/
+    by: Roger Fisher, William Ury and Bruce Patton
+    kind: Book
+    note: The standard account of principled negotiation.
+  - title: Guide to team effectiveness
+    url: https://rework.withgoogle.com/intl/en/guides/understand-team-effectiveness
+    by: Google re:Work
+    kind: Reading
+    note: What one company learned about the conditions that make teams work.
+  - title: Building a psychologically safe workplace
+    url: https://www.youtube.com/watch?v=LhoLuui9gX8
+    by: Amy Edmondson, TEDxHGSE
+    kind: Video
+    note: A short talk on why people stay silent and what leaders can do about it.
+  - title: "Listen, learn ... then lead"
+    url: https://www.ted.com/talks/stanley_mcchrystal
+    by: Stanley McChrystal, TED
+    kind: Video
+    note: A former general on leading people whose work and experience differ from your own.
+  - title: Dare to disagree
+    url: https://www.ted.com/talks/margaret_heffernan_dare_to_disagree
+    by: Margaret Heffernan, TED
+    kind: Video
+    note: A talk on why good disagreement matters and what it takes to hear it.
+  - title: Principled negotiation
+    url: https://www.pon.harvard.edu/daily/negotiation-skills-daily/principled-negotiation-focus-interests-create-value/
+    by: Program on Negotiation at Harvard Law School
+    kind: Reference
+    note: A plain summary of focusing on interests to create value.
+
+sources:
+  - id: kotter-1990
+    title: What leaders really do
+    by: John P. Kotter, Harvard Business Review
+    url: https://pubmed.ncbi.nlm.nih.gov/10104518/
+    licence: © Harvard Business Publishing
+    use: consulted
+    accessed: "2026-12-30"
+  - id: openstax-13
+    title: "The nature of leadership (Principles of Management, 13.1)"
+    by: OpenStax
+    url: https://openstax.org/books/principles-management/pages/13-1-the-nature-of-leadership
+    licence: CC BY 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: grove-hom
+    title: High Output Management
+    by: Andrew S. Grove, Vintage Books
+    url: https://www.penguinrandomhouse.com/books/72467/high-output-management-by-andrew-s-grove/
+    licence: © Penguin Random House
+    use: consulted
+    accessed: "2026-12-30"
+  - id: openstax-ob-13
+    title: "Power in interpersonal relations (Organizational Behavior, 13.1)"
+    by: OpenStax
+    url: https://openstax.org/books/organizational-behavior/pages/13-1-power-in-interpersonal-relations
+    licence: CC BY 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: yukl-1996
+    title: Antecedents of influence outcomes
+    by: Gary Yukl and colleagues, Journal of Applied Psychology (1996)
+    url: https://doi.org/10.1037/0021-9010.81.3.309
+    licence: © American Psychological Association
+    use: consulted
+    accessed: "2026-12-30"
+  - id: drucker-oneself
+    title: Managing Oneself
+    by: Peter F. Drucker, Harvard Business Review Press
+    url: https://www.oreilly.com/library/view/managing-oneself/9781633691018/Title.html
+    licence: © Harvard Business School Publishing
+    use: consulted
+    accessed: "2026-12-30"
+  - id: johari-hee
+    title: The Johari window
+    by: Health Education England
+    url: https://www.hee.nhs.uk/sites/default/files/documents/Johari%20window.pdf
+    licence: © NHS Health Education England
+    use: consulted
+    accessed: "2026-12-30"
+  - id: goleman-1998
+    title: What makes a leader?
+    by: Daniel Goleman, Harvard Business Review
+    url: https://pubmed.ncbi.nlm.nih.gov/10187249
+    licence: © Harvard Business Publishing
+    use: consulted
+    accessed: "2026-12-30"
+  - id: gollwitzer-1999
+    title: "Implementation intentions: strong effects of simple plans"
+    by: Peter M. Gollwitzer, American Psychologist (1999)
+    url: https://www.socmot.uni-konstanz.de/publications/implementation-intentions-strong-effects-simple-plans
+    licence: © American Psychological Association
+    use: consulted
+    accessed: "2026-12-30"
+  - id: lewin-review
+    title: "Ronald Lippitt: the master of planned change"
+    by: David B. Szabla, The Palgrave Handbook of Organizational Change Thinkers (2017)
+    url: https://link.springer.com/referenceworkentry/10.1007/978-3-319-52878-6_15
+    licence: © Springer Nature
+    use: consulted
+    accessed: "2026-12-30"
+  - id: goleman-2000
+    title: Leadership that gets results
+    by: Daniel Goleman, Harvard Business Review
+    url: https://store.hbr.org/product/leadership-that-gets-results/r00204?sku=R00204-PDF-ENG
+    licence: © Harvard Business School Publishing
+    use: consulted
+    accessed: "2026-12-30"
+  - id: continuum-sage
+    title: Leadership continuum theory
+    by: Encyclopedia of Management Theory, SAGE
+    url: https://sk.sagepub.com/ency/edvol/embed/encyclopedia-of-management-theory/chpt/leadership-continuum-theory
+    licence: © SAGE Publications
+    use: consulted
+    accessed: "2026-12-30"
+  - id: slt-wiki
+    title: Situational leadership theory
+    by: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Situational_leadership_theory
+    licence: CC BY-SA 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: servant-wiki
+    title: Servant leadership
+    by: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Servant_leadership
+    licence: CC BY-SA 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: edmondson-1999
+    title: Psychological safety and learning behavior in work teams
+    by: Amy Edmondson, Administrative Science Quarterly (1999)
+    url: https://journals.sagepub.com/doi/10.2307/2666999
+    licence: © SAGE Publications
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rework-teams
+    title: Understand team effectiveness
+    by: Google re:Work
+    url: https://rework.withgoogle.com/intl/en/guides/understand-team-effectiveness
+    licence: © Google
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mayer-1995
+    title: An integrative model of organizational trust
+    by: Roger C. Mayer, James H. Davis and F. David Schoorman, Academy of Management Review (1995)
+    url: https://doi.org/10.2307/258792
+    licence: © Academy of Management
+    use: consulted
+    accessed: "2026-12-30"
+  - id: openstax-14
+    title: "Content theories of motivation (Principles of Management, 14.2)"
+    by: OpenStax
+    url: https://openstax.org/books/principles-management/pages/14-2-content-theories-of-motivation
+    licence: CC BY 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ryan-deci-2000
+    title: Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being
+    by: Richard M. Ryan and Edward L. Deci, American Psychologist (2000)
+    url: https://pubmed.ncbi.nlm.nih.gov/11392867/
+    licence: © American Psychological Association
+    use: consulted
+    accessed: "2026-12-30"
+  - id: herzberg-hbr
+    title: "One more time: how do you motivate employees?"
+    by: Frederick Herzberg, Harvard Business Review
+    url: https://www.oreilly.com/library/view/hbrs-10-must/9781422172049/Text/07_One_More_Time__How_Do_You_Motiva.html
+    licence: © Harvard Business School Publishing
+    use: consulted
+    accessed: "2026-12-30"
+  - id: jcm-wiki
+    title: Job characteristic theory
+    by: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Job_characteristics_model
+    licence: CC BY-SA 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: deci-1999
+    title: A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation
+    by: Edward L. Deci, Richard Koestner and Richard M. Ryan, Psychological Bulletin (1999)
+    url: https://pubmed.ncbi.nlm.nih.gov/10589297/
+    licence: © American Psychological Association
+    use: consulted
+    accessed: "2026-12-30"
+  - id: amabile-2011
+    title: How small wins unleash creativity
+    by: HBS Working Knowledge, on the work of Teresa Amabile and Steven Kramer
+    url: https://www.library.hbs.edu/working-knowledge/how-small-wins-unleash-creativity
+    licence: © President and Fellows of Harvard College
+    use: consulted
+    accessed: "2026-12-30"
+  - id: locke-latham-2002
+    title: "Building a practically useful theory of goal setting and task motivation: a 35-year odyssey"
+    by: Edwin A. Locke and Gary P. Latham, American Psychologist (2002)
+    url: https://doi.org/10.1037/0003-066X.57.9.705
+    licence: © American Psychological Association
+    use: consulted
+    accessed: "2026-12-30"
+  - id: goals-gone-wild
+    title: "Goals gone wild: the systematic side effects of over-prescribing goal setting"
+    by: Lisa Ordóñez, Maurice Schweitzer, Adam Galinsky and Max Bazerman, Harvard Kennedy School
+    url: https://www.hks.harvard.edu/publications/goals-gone-wild-systematic-side-effects-overprescribing-goal-setting
+    licence: © the authors
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ccl-sbi
+    title: "How to use Situation-Behavior-Impact (SBI) to explore intent vs. impact"
+    by: Center for Creative Leadership
+    url: https://www.ccl.org/articles/leading-effectively-articles/closing-the-gap-between-intent-vs-impact-sbii/
+    licence: © Center for Creative Leadership
+    use: consulted
+    accessed: "2026-12-30"
+  - id: grow-wiki
+    title: GROW model
+    by: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/GROW_model
+    licence: CC BY-SA 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: kluger-1996
+    title: "The effects of feedback interventions on performance: a historical review, a meta-analysis and a preliminary feedback intervention theory"
+    by: Avraham N. Kluger and Angelo DeNisi, Psychological Bulletin (1996)
+    url: https://cris.huji.ac.il/en/publications/the-effects-of-feedback-interventions-on-performance-a-historical/
+    licence: © American Psychological Association
+    use: consulted
+    accessed: "2026-12-30"
+  - id: tuckman-classic
+    title: "Citation Classic commentary on developmental sequence in small groups"
+    by: Bruce W. Tuckman, Current Contents (1984)
+    url: https://garfield.library.upenn.edu/classics1984/A1984TD25600001.pdf
+    licence: © Institute for Scientific Information
+    use: consulted
+    accessed: "2026-12-30"
+  - id: bauer-onboarding
+    title: "Onboarding new employees: maximizing success"
+    by: Talya N. Bauer, SHRM Foundation (2010)
+    url: https://studentaffairs.uga.edu/wp-content/uploads/2021/08/Onboarding-New-Employees.pdf
+    licence: © SHRM Foundation
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rework-managers
+    title: "Following the data: the research behind great managers"
+    by: Google re:Work
+    url: https://rework.withgoogle.com/intl/en/guides/following-the-data-the-research-behind-great-managers
+    licence: © Google
+    use: consulted
+    accessed: "2026-12-30"
+  - id: hackman-2002
+    title: "Leading Teams: setting the stage for great performances"
+    by: J. Richard Hackman, Harvard Business School Press (2002)
+    url: https://books.google.com/books/about/Leading_Teams.html?id=wkgxCgAAQBAJ
+    licence: © Harvard Business School Publishing
+    use: consulted
+    accessed: "2026-12-30"
+  - id: dedreu-2003
+    title: Task versus relationship conflict, team performance, and team member satisfaction
+    by: Carsten K. W. De Dreu and Laurie R. Weingart, Journal of Applied Psychology (2003)
+    url: https://pubmed.ncbi.nlm.nih.gov/12940412/
+    licence: © American Psychological Association
+    use: consulted
+    accessed: "2026-12-30"
+  - id: dewit-2012
+    title: "The paradox of intragroup conflict: a meta-analysis"
+    by: Frank de Wit, Lindred Greer and Karen Jehn, Journal of Applied Psychology (2012)
+    url: https://doi.org/10.1037/a0024844
+    licence: © American Psychological Association
+    use: consulted
+    accessed: "2026-12-30"
+  - id: yuan-2026
+    title: "The paradox of team conflict revisited: an updated meta-analysis of the team conflict-team performance relationships"
+    by: Zhenyu Yuan, Jingfeng Yin and Jiaqing Sun, Journal of Applied Psychology (2026)
+    url: https://researchonline.lse.ac.uk/id/eprint/129181
+    licence: CC BY 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: tki-wiki
+    title: Thomas-Kilmann conflict mode instrument
+    by: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Thomas%E2%80%93Kilmann_Conflict_Mode_Instrument
+    licence: CC BY-SA 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: pon-principled
+    title: "Principled negotiation: focus on interests to create value"
+    by: Program on Negotiation at Harvard Law School
+    url: https://www.pon.harvard.edu/daily/negotiation-skills-daily/principled-negotiation-focus-interests-create-value/
+    licence: © President and Fellows of Harvard College
+    use: consulted
+    accessed: "2026-12-30"
+  - id: vroom-yetton-wiki
+    title: Vroom-Yetton decision model
+    by: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Vroom%E2%80%93Yetton_decision_model
+    licence: CC BY-SA 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: klein-premortem
+    title: Performing a project premortem
+    by: Gary Klein, Harvard Business Review (2007)
+    url: https://hbr.org/2007/09/performing-a-project-premortem
+    licence: © Harvard Business School Publishing
+    use: consulted
+    accessed: "2026-12-30"
+  - id: janis-groupthink
+    title: Groupthink
+    by: EBSCO Research Starters
+    url: https://www.ebsco.com/research-starters/social-sciences-and-humanities/groupthink
+    licence: © EBSCO
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rogers-commission
+    title: Report of the Presidential Commission on the Space Shuttle Challenger Accident, chapter V
+    by: NASA History Office
+    url: https://www.nasa.gov/history/rogersrep/v1ch5.htm
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: vaughan-columbia
+    title: "How the Challenger disaster became a case study of the normalization of deviance"
+    by: Paul Hond, Columbia Magazine
+    url: https://magazine.columbia.edu/article/challenger-disaster-normalization-deviance
+    licence: © Columbia University
+    use: consulted
+    accessed: "2026-12-30"
+  - id: kahneman-klein
+    title: "Conditions for intuitive expertise: a failure to disagree"
+    by: Daniel Kahneman and Gary Klein, American Psychologist (2009)
+    url: https://pubmed.ncbi.nlm.nih.gov/19739881/
+    licence: © American Psychological Association
+    use: consulted
+    accessed: "2026-12-30"
+  - id: kotter-1995
+    title: "Leading change: why transformation efforts fail"
+    by: John P. Kotter, Harvard Business Review (1995)
+    url: https://psnet.ahrq.gov/node/34659/psn-pdf
+    licence: © Harvard Business School Publishing
+    use: consulted
+    accessed: "2026-12-30"
+  - id: heifetz-1997
+    title: The work of leadership
+    by: Ronald A. Heifetz and Donald L. Laurie, Harvard Business Review
+    url: https://www.oreilly.com/library/view/hbrs-10-must/9781422172025/Text/08_The_Work.html
+    licence: © Harvard Business School Publishing
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mulally-fortune
+    title: The tipping point in Ford's turnaround
+    by: Fortune
+    url: https://fortune.com/2010/12/20/the-tipping-point-in-fords-turnaround/
+    licence: © Fortune Media
+    use: consulted
+    accessed: "2026-12-30"
+  - id: brown-2005
+    title: "Ethical leadership: a social learning perspective for construct development and testing"
+    by: Michael E. Brown, Linda K. Treviño and David A. Harrison, Organizational Behavior and Human Decision Processes (2005)
+    url: https://pure.psu.edu/en/publications/ethical-leadership-a-social-learning-perspective-for-construct-de/
+    licence: © Elsevier
+    use: consulted
+    accessed: "2026-12-30"
+  - id: iec-62446
+    title: "IEC 62446-1: photovoltaic systems, requirements for testing, documentation and maintenance (preview)"
+    by: International Electrotechnical Commission
+    url: https://www.vde-verlag.de/iec-normen/preview-pdf/info_iec62446-1%7Bed1.1%7Db.pdf
+    licence: © IEC
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ilo-c155
+    title: Occupational Safety and Health Convention, 1981 (No. 155)
+    by: International Labour Organization
+    url: https://ilo.org/resource/other/occupational-safety-and-health-convention-no-155-fundamental-convention
+    licence: © ILO
+    use: consulted
+    accessed: "2026-12-30"
+  - id: marx-psnet
+    title: In conversation with David Marx, on just culture
+    by: PSNet, Agency for Healthcare Research and Quality
+    url: https://psnet.ahrq.gov/perspective/conversation-withdavid-marx-jd
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: tylenol-pbs
+    title: The Tylenol murders of 1982
+    by: PBS NewsHour
+    url: https://www.pbs.org/newshour/health/tylenol-murders-1982
+    licence: © PBS NewsHour
+    use: consulted
+    accessed: "2026-12-30"
+  - id: tylenol-wharton
+    title: Tylenol and the legacy of J&J's James Burke
+    by: Knowledge at Wharton
+    url: https://knowledge.wharton.upenn.edu/article/tylenol-and-the-legacy-of-jjs-james-burke/
+    licence: © The Wharton School
+    use: consulted
+    accessed: "2026-12-30"
+  - id: tylenol-wiki
+    title: Chicago Tylenol murders
+    by: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Chicago_Tylenol_murders
+    licence: CC BY-SA 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: globe-openstax
+    title: "The GLOBE framework (Principles of Management, 6.3)"
+    by: OpenStax
+    url: https://openstax.org/books/principles-management/pages/6-3-the-globe-framework
+    licence: CC BY 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: who-burnout
+    title: "Burn-out an occupational phenomenon: International Classification of Diseases"
+    by: World Health Organization
+    url: https://www.who.int/news-room/detail/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases
+    licence: © World Health Organization
+    use: consulted
+    accessed: "2026-12-30"
+  - id: nobel-maathai
+    title: Wangari Maathai, biographical
+    by: The Nobel Prize
+    url: https://www.nobelprize.org/prizes/peace/2004/maathai/biographical/
+    licence: © The Nobel Foundation
+    use: consulted
+    accessed: "2026-12-30"
+  - id: nation-maathai
+    title: How Prof Maathai relentlessly fought the state to save Uhuru Park and Karura Forest
+    by: Nation
+    url: https://nation.africa/kenya/news/gender/prof-maathai-relentlessly-fought-state-to-save-uhuru-park-karura-forest-248616
+    licence: © Nation Media Group
+    use: consulted
+    accessed: "2026-12-30"

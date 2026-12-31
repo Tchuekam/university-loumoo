@@ -1,0 +1,385 @@
+code: SE 101
+title: Programming Fundamentals
+school: software
+discipline: Software Engineering
+level: Introductory
+motif: indent
+summary: Learn to program from first principles in Python, from a first script to tested, well-designed programs.
+
+description:
+  - Programming is the skill of describing a task precisely enough that a machine can carry it out. This course starts with a single line of code and builds, one idea at a time, to programs that keep data, handle mistakes, are split into modules and are checked by tests. It uses Python, a language with a readable syntax and a large standard library, but the ideas carry over to other languages.
+  - Every chapter pairs explanation with code you can run, shows exactly what that code prints, examines a real failure from the history of computing and ends with exercises. The final project is a small program that someone else could actually use.
+
+prerequisites:
+  - No programming experience. Comfort with installing software, creating folders and saving files.
+  - A computer running Windows, macOS or Linux on which you can install Python 3.10 or newer.
+
+outcomes:
+  - Read and write Python programs that use values, decisions, loops, functions and collections.
+  - Predict what a program will do before running it, and trace it when the prediction is wrong.
+  - Store data in text, CSV and JSON files without losing or corrupting it.
+  - Find the cause of a bug from a traceback and methodical experiments, and write tests that keep it fixed.
+  - Organise code into modules and classes with clear responsibilities.
+  - Choose data structures and algorithms with a realistic sense of how their cost grows with the input.
+
+project:
+  title: A study planner people can rely on
+  hours: 14
+  brief: |
+    Build a command-line study planner. It keeps a list of tasks, each with a title, a module and a due date, lets you
+    add tasks and mark them done, and shows what is due soon. It must remember everything between runs.
+
+    Treat it as a tool that a friend will trust with their deadlines. Bad input must produce a clear message rather than
+    a traceback, saving must not lose data if the program is interrupted, and the rules about dates and completion must
+    be covered by tests that run without asking anyone to type anything.
+  deliverables:
+    - Source code split into at least two modules, with a README that shows the commands and their expected output.
+    - Data saved as JSON, written so that a failure during saving cannot leave a damaged file.
+    - A test file using unittest that covers typical, boundary and invalid input.
+    - A short design note saying what the program stores, which function or class owns each rule and what you would change next.
+  rubric:
+    - criterion: Correctness and tests
+      weight: 35
+      excellent: The planner behaves correctly, including on awkward input, and the tests would catch a change that broke it.
+    - criterion: Design
+      weight: 25
+      excellent: Small functions or classes with clear names, each rule in one place and data kept apart from the user interface.
+    - criterion: Handling failure
+      weight: 20
+      excellent: Missing or damaged files and mistyped input produce helpful messages, and no data is lost.
+    - criterion: Readability and explanation
+      weight: 20
+      excellent: A newcomer could run it from the README, and the code and design note explain the decisions that are not obvious.
+
+exam:
+  - q: "A script has a syntax error on its last line. What happens when you run it?"
+    options:
+      - "The lines above it run, then Python reports the error"
+      - "Python reports the error and runs none of the script"
+      - "Python skips the faulty line and runs the rest"
+      - "The error appears only if the program reaches that line"
+    answer: 1
+    why: "Python reads the whole file before running any of it, so a mistake in the form of the code stops everything."
+  - q: "A program reads 7 with input() and computes value * 3 without converting it. What is the result?"
+    options:
+      - "The string 777"
+      - "A TypeError"
+      - "21"
+      - "The integer 777"
+    answer: 0
+    why: "input() returns text, and multiplying a string repeats it. Convert with int() before doing arithmetic."
+  - q: "A shop stores prices as whole numbers of pence rather than as fractions of a pound. What is the main reason?"
+    options:
+      - "Python cannot print two decimal places"
+      - "Floating-point numbers cannot be larger than 100"
+      - "Integers take no memory"
+      - "Integer arithmetic is exact, so totals do not drift by fractions of a penny"
+    answer: 3
+    why: "Most decimal fractions have no exact binary form, so sums of floats can be slightly wrong."
+  - q: "Given s = \"  Hello World  \", which expression gives hello-world?"
+    options:
+      - "\"-\".join(s.lower().split())"
+      - "s.strip().lower().split(\"-\")"
+      - "\"-\".join(s)"
+      - "s.lower().replace(\" \", \"-\")"
+    answer: 0
+    why: "split() with no argument discards surrounding and repeated spaces, and join puts a hyphen between the words."
+  - q: "A program should warn when a temperature is below 0 or above 40. Which condition is correct?"
+    options:
+      - "temp < 0 or temp > 40"
+      - "temp < 0, temp > 40"
+      - "temp < 0 and temp > 40"
+      - "0 > temp > 40"
+    answer: 0
+    why: "No number is both below 0 and above 40, so either part being true must be enough."
+  - q: "What does it mean for an access check to fail closed?"
+    options:
+      - "Each user is let in once and then refused"
+      - "The program closes when someone is refused"
+      - "Errors are never written to a log"
+      - "Any unexpected situation ends in access being refused, not granted"
+    answer: 3
+    why: "Code that grants access only on a positive result cannot be opened by a mistake or a missing value."
+  - q: "A loop must find both the sum and the largest value of a list. How many passes over the list does it need?"
+    options:
+      - "Two, one for each result"
+      - "One more than the number of results"
+      - "None, because Python keeps both automatically"
+      - "One, updating both variables on each item"
+    answer: 3
+    why: "Each pass can update several accumulators at once."
+  - q: "With n = 10, a loop runs while n > 1, halving n with n //= 2 and then printing it. What is printed?"
+    options:
+      - "10, 5, 2"
+      - "5, 2, 1"
+      - "5, 2"
+      - "5, 2.5, 1.25"
+    answer: 1
+    why: "Floor division gives 5, then 2, then 1; the condition is then false."
+  - q: "Why is a function that returns its result usually more useful than one that only prints it?"
+    options:
+      - "Functions are not allowed to print"
+      - "Returned values use less memory than printed ones"
+      - "The caller can store, test or reuse a returned value"
+      - "A function that prints cannot take arguments"
+    answer: 2
+    why: "A printed value is only shown. A returned value can go into another calculation or a test."
+  - q: "Which statement about a function's local variables is true?"
+    options:
+      - "They remain available after the function returns"
+      - "All functions in a file share them"
+      - "Each call has its own, which disappear when the call ends"
+      - "Each must be declared with global"
+    answer: 2
+    why: "Local names belong to one call, which is why one function cannot disturb another by accident."
+  - q: "After rows = [[0] * 3] * 2 and then rows[0][0] = 1, what is rows?"
+    options:
+      - "[[1, 0, 0], [0, 0, 0]]"
+      - "[[1, 1, 1], [0, 0, 0]]"
+      - "[1, 0, 0]"
+      - "[[1, 0, 0], [1, 0, 0]]"
+    answer: 3
+    why: "The outer multiplication repeats one inner list, so both rows are the same object."
+  - q: "Which line gives a new list of (name, score) tuples, highest score first, leaving the original alone?"
+    options:
+      - "scores.sort()"
+      - "scores.reverse()"
+      - "sorted(scores, key=lambda pair: pair[1], reverse=True)"
+      - "sorted(scores)[::-1]"
+    answer: 2
+    why: "sorted returns a new list, the key selects the score and reverse puts the largest first."
+  - q: "You must find the codes that appear in both of two large collections. Which approach is clearest and fastest?"
+    options:
+      - "Store them as dictionary values and search the values"
+      - "Compare every item of one list with every item of the other"
+      - "Print both sorted lists and look"
+      - "Turn both into sets and take their intersection"
+    answer: 3
+    why: "Set membership takes roughly constant time, and & states the intention directly."
+  - q: "What happens when d = {\"a\": 1} is followed by d[\"b\"]?"
+    options:
+      - "It gives None"
+      - "It adds b with the value 0"
+      - "A KeyError is raised"
+      - "It gives 0"
+    answer: 2
+    why: "Square brackets require the key to exist. Use get when a missing key is normal."
+  - q: "A program saves by opening its only data file with mode w and writing. The power fails partway. What is the risk?"
+    options:
+      - "Nothing, because Python keeps a copy"
+      - "The file cannot be opened until the computer restarts"
+      - "The file is left empty or half written, and the old data is gone"
+      - "The data is written twice"
+    answer: 2
+    why: "Opening with w empties the file first. Write a temporary file and rename it over the original."
+  - q: "Which format suits a list of loans, each with its own list of notes?"
+    options:
+      - "JSON, because it holds lists inside objects"
+      - "A text file with one word per line"
+      - "A picture of a spreadsheet"
+      - "CSV, because it is the simplest"
+    answer: 0
+    why: "CSV is a flat table. JSON keeps nested structure and most types."
+  - q: "A function is given a negative number of days and must refuse. What is the clearest way?"
+    options:
+      - "Return -1 and hope the caller checks"
+      - "Raise a ValueError with a message saying what was wrong"
+      - "Print a warning and continue with zero"
+      - "Wrap the caller in a bare except"
+    answer: 1
+    why: "An exception cannot be ignored by accident and explains the problem where it happens."
+  - q: "Why add a test when you fix a bug?"
+    options:
+      - "It makes the program run faster"
+      - "It will show at once if the same fault returns"
+      - "It removes the need to read tracebacks"
+      - "Python will not run the file without one"
+    answer: 1
+    why: "A test that fails without the fix and passes with it guards against the fault coming back."
+  - q: "Why record the exact versions of a project's dependencies?"
+    options:
+      - "So that the same versions can be installed again later and elsewhere"
+      - "So that packages download faster"
+      - "So that their licences no longer apply"
+      - "So that Python can run without an interpreter"
+    answer: 0
+    why: "A new release can change behaviour. Pinned versions make the environment repeatable."
+  - q: "A savings account must never go below zero. Where should that rule live?"
+    options:
+      - "In the class, in the methods that change the balance"
+      - "In every piece of code that uses an account"
+      - "In a comment at the top of the file"
+      - "Only in the user documentation"
+    answer: 0
+    why: "A rule enforced where the data changes cannot be forgotten by a caller."
+  - q: "A linear search takes 1 second on 1 million items. About how long will it take on 10 million?"
+    options:
+      - "1 second"
+      - "2 seconds"
+      - "10 seconds"
+      - "100 seconds"
+    answer: 2
+    why: "Linear work grows in proportion to the input, so ten times the data takes about ten times as long."
+  - q: "Which problem suits recursion most naturally?"
+    options:
+      - "Adding two numbers"
+      - "Visiting folders that contain folders that contain files"
+      - "Printing one string"
+      - "Reading one line of input"
+    answer: 1
+    why: "A folder holds smaller copies of the same problem, to a depth that is not known in advance."
+
+resources:
+  - title: "Harvard CS50's Introduction to Programming with Python (full course)"
+    url: https://www.youtube.com/watch?v=nLRL_NcnK-4
+    by: David J. Malan, published by freeCodeCamp
+    kind: Video
+    note: A long, lively lecture course that covers much of the same ground from a second voice.
+  - title: "6.100L Lecture 1: Introduction to Computer Science and Programming"
+    url: https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-1-version-2_mp4/
+    by: Ana Bell, MIT OpenCourseWare
+    kind: Video
+    note: The opening lecture of an MIT course, on what computation is and how to think about it.
+  - title: The Python Tutorial
+    url: https://docs.python.org/3/tutorial/
+    by: Python Software Foundation
+    kind: Reference
+    note: The official tour of the language, worth rereading after each part of the course.
+  - title: Think Python, third edition
+    url: https://allendowney.github.io/ThinkPython/
+    by: Allen B. Downey
+    kind: Book
+    note: A free online book with a gentle pace and many exercises.
+  - title: Introduction to Python Programming
+    url: https://openstax.org/details/books/introduction-python-programming
+    by: Udayan Das and colleagues, OpenStax
+    kind: Book
+    note: A free, openly licensed textbook with further practice questions.
+
+sources:
+  - id: python-tutorial
+    title: The Python Tutorial
+    by: Python Software Foundation
+    url: https://docs.python.org/3/tutorial/
+    licence: "PSF License; examples also Zero-Clause BSD"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: python-reference
+    title: The Python Language Reference
+    by: Python Software Foundation
+    url: https://docs.python.org/3/reference/
+    licence: "PSF License; examples also Zero-Clause BSD"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: python-library
+    title: The Python Standard Library
+    by: Python Software Foundation
+    url: https://docs.python.org/3/library/
+    licence: "PSF License; examples also Zero-Clause BSD"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: pep8
+    title: "PEP 8: Style Guide for Python Code"
+    by: G. van Rossum, B. Warsaw and A. Coghlan
+    url: https://peps.python.org/pep-0008/
+    licence: "see publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: moth
+    title: Log book with computer bug
+    by: Smithsonian National Museum of American History
+    url: https://www.si.edu/object/log-book-computer-bug:nmah_334663
+    licence: "see publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mco-report
+    title: Mars Climate Orbiter Mishap Investigation Board Phase I Report
+    by: NASA, 1999
+    url: https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf
+    licence: "US government work"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: y2k
+    title: "Senate: Y2K fixes worth the billions spent"
+    by: Computerworld
+    url: https://www.computerworld.com/article/1377517/senate-y2k-fixes-worth-the-billions-spent.html
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: applebug
+    title: "Apple's SSL/TLS bug"
+    by: Adam Langley, ImperialViolet, 2014
+    url: https://www.imperialviolet.org/2014/02/22/applebug.html
+    licence: "author's copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: nvd-goto-fail
+    title: CVE-2014-1266
+    by: National Vulnerability Database, NIST
+    url: https://nvd.nist.gov/vuln/detail/CVE-2014-1266
+    licence: "US government work"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: zune
+    title: Zune bug explained in detail
+    by: TechCrunch, 31 December 2008
+    url: https://techcrunch.com/2008/12/31/zune-bug-explained-in-detail/amp/
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ariane
+    title: Ariane 5 Flight 501 Failure, report by the Inquiry Board
+    by: J. L. Lions and the Inquiry Board, 1996
+    url: https://www-users.cse.umn.edu/~arnold/disasters/ariane5rep.html
+    licence: "see publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cisa-heartbleed
+    title: OpenSSL "Heartbleed" vulnerability (TA14-098A)
+    by: Cybersecurity and Infrastructure Security Agency
+    url: https://www.cisa.gov/ncas/alerts/TA14-098A
+    licence: "US government work"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ocert
+    title: "oCERT-2011-003: multiple implementations denial-of-service via hash algorithm collision"
+    by: oCERT
+    url: https://ocert.org/advisories/ocert-2011-003
+    licence: "see publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: register-phe
+    title: "Excel: why using Microsoft's tool caused Covid-19 results to be lost"
+    by: The Register, 5 October 2020
+    url: https://www.theregister.com/2020/10/05/excel_england_coronavirus_contact_error/
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: reeves-pathfinder
+    title: What really happened on Mars?
+    by: Glenn Reeves, flight software lead, 1997
+    url: https://www.cs.cornell.edu/courses/cs614/1999sp/papers/pathfinder2.html
+    licence: "author's copyright"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: npm-leftpad
+    title: kik, left-pad, and npm
+    by: npm, March 2016
+    url: https://blog.npmjs.org/post/141577284765/kik-left-pad-and-npm.html
+    licence: "see publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: simula-turing
+    title: A.M. Turing Award, Ole-Johan Dahl
+    by: Association for Computing Machinery
+    url: https://amturing.acm.org/award_winners/dahl_6917600.cfm
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: bloch-search
+    title: "Extra, Extra - Read All About It: Nearly All Binary Searches and Mergesorts are Broken"
+    by: Joshua Bloch, Google Research, 2006
+    url: https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/
+    licence: "see publisher"
+    use: consulted
+    accessed: "2026-12-30"

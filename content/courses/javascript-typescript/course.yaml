@@ -1,0 +1,760 @@
+code: SE 120
+title: JavaScript and TypeScript
+school: software
+discipline: Software Engineering
+level: Introductory
+motif: loop
+summary: The language of the web from its first principles to typed, tested projects, with every example checked by running it.
+
+description:
+  - JavaScript runs in every web browser and on a great many servers, and TypeScript adds a type system that catches mistakes before the code runs. This course teaches both, from values and functions to asynchronous programming, the browser, data over the network and the setup of a typed project.
+  - Every program in the course is short enough to read and run, and each chapter examines a documented case of what happened when a detail mattered, from a sorting change in a browser engine to a few lines of code slipped into a payment page. One invented example, the records of a savings group of twelve members, runs through the chapters and becomes the final project.
+
+prerequisites:
+  - Comfort using a computer, files and a text editor.
+  - No programming experience is required, although readers who have taken Programming Fundamentals will move faster through the early chapters.
+
+outcomes:
+  - Write JavaScript that handles values, collections, text, dates and money correctly, and explain the surprising behaviour of the language.
+  - Structure programs with functions, objects, classes and modules, and choose the right collection for a job.
+  - Write asynchronous code that runs work concurrently, handles failures and avoids race conditions.
+  - Build an accessible web interface that reads and writes data safely.
+  - Test code, debug faults methodically and defend against common attacks on web applications.
+  - Use TypeScript to describe data and states precisely, and check untrusted input where it enters.
+  - Configure, run and maintain a TypeScript project with automated checks.
+
+project:
+  title: The savings group's record book
+  hours: 25
+  brief: |
+    Build a small web application that keeps the records of a rotating savings group, or of another group that shares money
+    on agreed rules, such as a household, a club or a class fund. It records members and contributions, shows who has paid
+    this month and who receives the pot next, and produces a statement that a member can read on a phone.
+
+    Write it in TypeScript. Money records must never be lost or counted twice, and a stranger must not be able to read or
+    change them. Use invented data only.
+  deliverables:
+    - The source code with a README that explains how to install, run, check and test it.
+    - A domain module with the group's rules, independent of screens and servers, with tests that cover edge cases such as the turn of the year and a repeated submission.
+    - A server with a few routes that validates everything it receives and recognises repeated payments by an idempotency key.
+    - A web page that works with a keyboard, inserts text safely and reports clearly when saving fails.
+    - A workflow that runs the type check and tests on every change, and a short note on security decisions and what remains unprotected.
+  rubric:
+    - criterion: Correct and robust records
+      weight: 30
+      excellent: Amounts, dates and membership rules are right in every tested case, repeated or partial requests cannot corrupt the records and errors are reported clearly.
+    - criterion: Types and structure
+      weight: 25
+      excellent: States are modelled so that nonsense cannot be written, data is validated at every boundary, no any remains and the rules live apart from the interface.
+    - criterion: Tests and checks
+      weight: 25
+      excellent: Tests describe behaviour including failures, run automatically from a clean copy and have caught at least one real fault that the author can describe.
+    - criterion: Interface and security
+      weight: 20
+      excellent: The page is usable by keyboard and screen reader, never treats data as HTML, keeps secrets off the client and states its remaining risks honestly.
+
+exam:
+  - q: "A web page stores a member's name with a letter and a combining accent, and a search for the precomposed form finds nothing. What fixes it?"
+    options:
+      - "Converting both strings to upper case"
+      - "Normalising both strings to the same form before comparing"
+      - "Using a longer variable name"
+      - "Sorting the list first"
+    answer: 1
+    why: "Visually identical text can be made of different code points until it is normalised."
+  - q: "A form's amount field is left empty and converted with `Number(field)`. What is the result?"
+    options:
+      - "NaN"
+      - "undefined"
+      - "0"
+      - "An error is thrown"
+    answer: 2
+    why: "An empty string converts to 0, so reject empty input before converting it."
+  - q: "Which expression keeps a late fee of 0 as a real value when providing a default?"
+    options:
+      - "fee && 500"
+      - "fee || 500"
+      - "fee ?? 500"
+      - "!fee ? 500 : fee"
+    answer: 2
+    why: "?? replaces only null and undefined, while the others treat 0 as missing."
+  - q: "A pot of 100,000 francs is shared among three members in whole francs. What must the program decide?"
+    options:
+      - "Which rounding library to install"
+      - "Whether to store the amounts as strings"
+      - "Who receives the franc left over"
+      - "Nothing, because the result is exact"
+    answer: 2
+    why: "Division of whole amounts leaves a remainder, and a stated rule must allocate it."
+  - q: "A function declared inside another returns, and is called later. What can it still use?"
+    options:
+      - "Only its own parameters"
+      - "Only global variables"
+      - "Nothing from where it was created"
+      - "The variables of the function in which it was created"
+    answer: 3
+    why: "This is a closure, which keeps the surrounding variables alive."
+  - q: "Which loop is the clearest way to visit every element of an array when you may need to stop early?"
+    options:
+      - "for...in"
+      - "for...of"
+      - "forEach"
+      - "map"
+    answer: 1
+    why: "for...of visits values and allows break and await, while forEach cannot be stopped early and does not wait for asynchronous work."
+  - q: "What does `structuredClone` do that spread syntax does not?"
+    options:
+      - "Copies functions"
+      - "Copies nested objects and arrays as well as the outer one"
+      - "Freezes the copy"
+      - "Shares memory between the copies"
+    answer: 1
+    why: "Spread copies one level; nested data stays shared."
+  - q: "Where is a method defined in a class body actually stored?"
+    options:
+      - "On the class's prototype, shared by all instances"
+      - "In the constructor's local variables"
+      - "On every object separately"
+      - "In the global object"
+    answer: 0
+    why: "Classes are built on prototypes, so methods are looked up there."
+  - q: "Which array method returns a sorted copy without changing the original?"
+    options:
+      - "toSorted"
+      - "reverse"
+      - "splice"
+      - "sort"
+    answer: 0
+    why: "The copying versions were added so that shared data need not be mutated."
+  - q: "Why build a Map from member to payments before looping over many members?"
+    options:
+      - "Maps sort their keys automatically"
+      - "Arrays cannot hold objects"
+      - "Maps use no memory"
+      - "Each lookup is then direct instead of a search through the whole list"
+    answer: 3
+    why: "An index turns repeated searching into single steps."
+  - q: "Which pattern is most likely to backtrack catastrophically on long input?"
+    options:
+      - "/^\\d{9}$/"
+      - "/^(a+)+$/"
+      - "/^[a-z]+$/"
+      - "/^abc$/"
+    answer: 1
+    why: "Nested repetition gives exponentially many ways to match before failing."
+  - q: "A due date of 5 March should show as 5 March to members in every time zone. How should it be stored?"
+    options:
+      - "As a formatted sentence"
+      - "As midnight local time on the server"
+      - "As a number of hours from today"
+      - "As a calendar date string such as 2026-03-05"
+    answer: 3
+    why: "A calendar date is not an instant and should not be converted between zones."
+  - q: "In a catch block, the error is not one you expected. What should you usually do?"
+    options:
+      - "Ignore it"
+      - "Replace it with null"
+      - "Log nothing and return success"
+      - "Throw it again so that it is not hidden"
+    answer: 3
+    why: "Handle what you can handle; let other failures be seen."
+  - q: "What is the purpose of writing a failing test before fixing a bug?"
+    options:
+      - "To delay the fix"
+      - "To make the test suite slower"
+      - "To prove the fault is understood and to stop it returning unnoticed"
+      - "To avoid reading the code"
+    answer: 2
+    why: "The test becomes a regression test once the fix makes it pass."
+  - q: "In what order do these print: a synchronous log, a setTimeout callback with 0 delay and a resolved promise's callback?"
+    options:
+      - "Synchronous, promise, timeout"
+      - "Synchronous, timeout, promise"
+      - "Promise, synchronous, timeout"
+      - "Timeout, promise, synchronous"
+    answer: 0
+    why: "Current code first, then microtasks, then the next task."
+  - q: "Three reminders must be sent and one failure should not hide the results of the others. Which combinator fits?"
+    options:
+      - "Promise.allSettled"
+      - "Promise.race"
+      - "Promise.all"
+      - "Promise.resolve"
+    answer: 0
+    why: "It reports every outcome and never rejects early."
+  - q: "Which command installs exactly what the lockfile records?"
+    options:
+      - "npm update"
+      - "npm ci"
+      - "npm publish"
+      - "npm init"
+    answer: 1
+    why: "It also fails if the lockfile and package.json disagree."
+  - q: "A build suddenly breaks because a small package deep in the dependency tree has been removed. What would have reduced the risk?"
+    options:
+      - "Using more dependencies"
+      - "Fewer, better-checked dependencies and a lockfile with a cached or vendored copy"
+      - "Installing the newest version of everything daily"
+      - "Deleting package.json"
+    answer: 1
+    why: "Indirect dependencies are part of the program, so keep them few and reproducible."
+  - q: "A comment from a user is shown with innerHTML. What is the risk?"
+    options:
+      - "The text will be centred"
+      - "The page will load more slowly"
+      - "The comment will be saved twice"
+      - "Markup in the comment can run script in other visitors' browsers"
+    answer: 3
+    why: "This is cross-site scripting; use textContent."
+  - q: "Why put one click listener on a list rather than one on each of its buttons?"
+    options:
+      - "It stops events from bubbling"
+      - "Buttons cannot have listeners"
+      - "It also covers buttons added later and keeps one function"
+      - "It disables the keyboard"
+    answer: 2
+    why: "Events bubble from the buttons to the list, which is delegation."
+  - q: "A server answers 500 to a fetch call that is not checked. What happens in the program?"
+    options:
+      - "An exception is thrown automatically"
+      - "The promise resolves and the program carries on as though it succeeded unless it checks ok"
+      - "The browser shows an alert"
+      - "The request is retried"
+    answer: 1
+    why: "fetch rejects only when no response arrives."
+  - q: "Which cookie attribute stops page scripts from reading a session cookie?"
+    options:
+      - "Secure"
+      - "SameSite"
+      - "HttpOnly"
+      - "Max-Age"
+    answer: 2
+    why: "Secure limits it to HTTPS and SameSite limits cross-site sending."
+  - q: "What can a strict Content Security Policy prevent?"
+    options:
+      - "A slow network"
+      - "Typing mistakes"
+      - "Running a script from a source the page did not allow"
+      - "All server errors"
+    answer: 2
+    why: "The browser refuses scripts and connections that the policy does not list."
+  - q: "What is the type of `const words = ['paid', 'late'] as const`?"
+    options:
+      - "A read-only tuple of exactly those two strings"
+      - "string[]"
+      - "any"
+      - "A single string"
+    answer: 0
+    why: "as const keeps the literal values and marks the array read-only."
+  - q: "Which statement about type checking and running TypeScript with Node is true?"
+    options:
+      - "Node checks types before running"
+      - "Types are converted into run-time checks"
+      - "Types must be removed by hand"
+      - "Node removes the types and runs the code without checking them"
+    answer: 3
+    why: "Run tsc separately, in the editor and in continuous integration."
+  - q: "A state is modelled as `{ loading: boolean; data?: string; error?: string }`. What is the main weakness?"
+    options:
+      - "It permits impossible combinations, such as loading with both data and an error"
+      - "It cannot hold strings"
+      - "It is slower to check"
+      - "It cannot be used in a function"
+    answer: 0
+    why: "A discriminated union allows only the states that exist."
+  - q: "JSON received from a server is typed with `as Payment`. What has been verified?"
+    options:
+      - "That every field has the right type"
+      - "That the amount is positive"
+      - "That the response came from your server"
+      - "Nothing; an assertion makes no run-time check"
+    answer: 3
+    why: "Validate with a predicate or a schema before trusting the data."
+  - q: "During a migration, which files are usually converted first?"
+    options:
+      - "The core of the domain that other modules depend on"
+      - "The largest screen"
+      - "The test fixtures only"
+      - "Files at random"
+    answer: 0
+    why: "Types there spread to everything that uses it."
+
+resources:
+  - title: JavaScript Guide
+    by: MDN Web Docs
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide
+    kind: Reference
+    note: The standard reference for the language, with a reference page for every method. Licensed for reuse under Creative Commons.
+  - title: Eloquent JavaScript
+    by: Marijn Haverbeke
+    url: https://eloquentjavascript.net/
+    kind: Book
+    note: A free book with exercises that goes deeper into programming ideas than a language reference.
+  - title: The TypeScript Handbook
+    by: Microsoft
+    url: https://www.typescriptlang.org/docs/handbook/intro.html
+    kind: Reference
+    note: The official guide to the type system, with a playground for trying examples in the browser.
+  - title: What the heck is the event loop anyway?
+    by: Philip Roberts, JSConf EU 2014
+    url: https://www.youtube.com/watch?v=8aGhZQkoFbQ
+    kind: Video
+    note: A visual explanation of the call stack, the queue and the event loop, to watch before or after chapter 8.
+  - title: In The Loop
+    by: Jake Archibald, JSConf.Asia 2018
+    url: https://www.youtube.com/watch?v=cCOL7MC4Pl0
+    kind: Video
+    note: Goes further into tasks, microtasks and how the browser decides when to draw.
+  - title: A 10x Faster TypeScript
+    by: Microsoft TypeScript team, March 2025
+    url: https://devblogs.microsoft.com/typescript/typescript-native-port/
+    kind: Reading
+    note: The announcement of the native compiler, with the reasons for the choice of Go and measurements on large projects.
+  - title: Node.js documentation
+    by: OpenJS Foundation
+    url: https://nodejs.org/api/
+    kind: Reference
+    note: The built-in modules used in the course, including the test runner, assertions, HTTP and running TypeScript.
+
+sources:
+  - id: hopl-js
+    title: "JavaScript: The First 20 Years"
+    by: "Allen Wirfs-Brock and Brendan Eich, Proceedings of the ACM on Programming Languages, 2020"
+    url: https://dl.acm.org/doi/10.1145/3386327
+    licence: CC BY 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ecma-262
+    title: ECMAScript Language Specification
+    by: Ecma International, TC39
+    url: https://tc39.es/ecma262/
+    licence: "Ecma International, free to read"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: tc39-process
+    title: The TC39 Process
+    by: Ecma International, TC39
+    url: https://tc39.es/process-document/
+    licence: "Ecma International, free to read"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: smooshgate
+    title: "#SmooshGate FAQ"
+    by: Mathias Bynens, Chrome for Developers
+    url: https://developer.chrome.com/blog/smooshgate
+    licence: CC BY 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: es2026-news
+    title: ECMAScript 2026 specification approved
+    by: InfoWorld
+    url: https://www.infoworld.com/article/4193461/ecmascript-2026-specification-approved.html
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mdn-guide
+    title: JavaScript Guide
+    by: Mozilla Contributors, MDN Web Docs
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide
+    licence: CC BY-SA 2.5 or later
+    use: consulted
+    accessed: "2026-12-30"
+  - id: eloquent-js
+    title: Eloquent JavaScript, fourth edition
+    by: Marijn Haverbeke
+    url: https://eloquentjavascript.net/
+    licence: CC BY-NC 3.0, code MIT
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mdn-equality
+    title: Equality comparisons and sameness
+    by: Mozilla Contributors, MDN Web Docs
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Equality_comparisons_and_sameness
+    licence: CC BY-SA 2.5 or later
+    use: consulted
+    accessed: "2026-12-30"
+  - id: x-ids
+    title: X IDs
+    by: X Developer Platform
+    url: https://docs.x.com/fundamentals/x-ids
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: snowflake-2010
+    title: Announcement of the move to Snowflake identifiers
+    by: Twitter development talk mailing list, 2010
+    url: https://groups.google.com/g/twitter-development-talk/c/ahbvo3VTIYI
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mdn-closures
+    title: Closures
+    by: Mozilla Contributors, MDN Web Docs
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures
+    licence: CC BY-SA 2.5 or later
+    use: consulted
+    accessed: "2026-12-30"
+  - id: glasser-2013
+    title: A surprising JavaScript memory leak found at Meteor
+    by: David Glasser, 2013, archived copy
+    url: https://webcf.waybackmachine.org/web/20240707065022/http://point.davidglasser.net/2013/06/27/surprising-javascript-memory-leak.html
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mdn-prototypes
+    title: Inheritance and the prototype chain
+    by: Mozilla Contributors, MDN Web Docs
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain
+    licence: CC BY-SA 2.5 or later
+    use: consulted
+    accessed: "2026-12-30"
+  - id: snyk-lodash
+    title: Severe prototype pollution security vulnerabilities affecting all versions of lodash
+    by: Snyk, 2019
+    url: https://snyk.io/blog/snyk-research-team-discovers-severe-prototype-pollution-security-vulnerabilities-affecting-all-versions-of-lodash/
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: nvd-10744
+    title: CVE-2019-10744
+    by: National Vulnerability Database, NIST
+    url: https://nvd.nist.gov/vuln/detail/CVE-2019-10744
+    licence: "US government work, public domain"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mdn-iteration
+    title: Iterators and generators
+    by: Mozilla Contributors, MDN Web Docs
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_generators
+    licence: CC BY-SA 2.5 or later
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mdn-set
+    title: Set
+    by: Mozilla Contributors, MDN Web Docs
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set
+    licence: CC BY-SA 2.5 or later
+    use: consulted
+    accessed: "2026-12-30"
+  - id: v8-sort
+    title: Getting things sorted in V8
+    by: V8 project, 2018
+    url: https://v8.dev/blog/array-sort
+    licence: CC BY 3.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: v8-stable-sort
+    title: Stable Array.prototype.sort
+    by: V8 project
+    url: https://v8.dev/features/stable-sort
+    licence: CC BY 3.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ecma-402
+    title: ECMAScript Internationalization API Specification
+    by: Ecma International, TC39
+    url: https://tc39.es/ecma402/
+    licence: "Ecma International, free to read"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: uax29
+    title: "Unicode Standard Annex 29: Unicode Text Segmentation"
+    by: Unicode Consortium
+    url: https://unicode.org/reports/tr29/
+    licence: "Unicode terms of use"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cloudflare-2019
+    title: Details of the Cloudflare outage on July 2, 2019
+    by: John Graham-Cumming, Cloudflare
+    url: https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mdn-temporal
+    title: Temporal
+    by: Mozilla Contributors, MDN Web Docs
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal
+    licence: CC BY-SA 2.5 or later
+    use: consulted
+    accessed: "2026-12-30"
+  - id: webkit-temporal
+    title: WebKit features for Safari 27.3
+    by: WebKit project, 2026
+    url: https://webkit.org/blog/18661/webkit-features-for-safari-27-3/
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: node-test
+    title: Test runner
+    by: Node.js documentation
+    url: https://nodejs.org/api/test.html
+    licence: MIT
+    use: consulted
+    accessed: "2026-12-30"
+  - id: node-assert
+    title: Assert
+    by: Node.js documentation
+    url: https://nodejs.org/api/assert.html
+    licence: MIT
+    use: consulted
+    accessed: "2026-12-30"
+  - id: azure-2012
+    title: Summary of Windows Azure Service Disruption on Feb 29th, 2012
+    by: Microsoft Azure blog
+    url: https://azure.microsoft.com/en-us/blog/summary-of-windows-azure-service-disruption-on-feb-29th-2012/
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: html-event-loop
+    title: "HTML Living Standard: Event loops"
+    by: WHATWG
+    url: https://html.spec.whatwg.org/multipage/webappapis.html#event-loops
+    licence: CC BY 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: node-errors
+    title: "Process: unhandledRejection"
+    by: Node.js documentation
+    url: https://nodejs.org/api/process.html#event-unhandledrejection
+    licence: MIT
+    use: consulted
+    accessed: "2026-12-30"
+  - id: node15
+    title: Node.js 15 release
+    by: IBM Developer, 2020
+    url: https://developer.ibm.com/blogs/nodejs-15-release-blog/
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mdn-modules
+    title: JavaScript modules
+    by: Mozilla Contributors, MDN Web Docs
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules
+    licence: CC BY-SA 2.5 or later
+    use: consulted
+    accessed: "2026-12-30"
+  - id: node-esm
+    title: ECMAScript modules
+    by: Node.js documentation
+    url: https://nodejs.org/api/esm.html
+    licence: MIT
+    use: consulted
+    accessed: "2026-12-30"
+  - id: npm-docs
+    title: package.json
+    by: npm documentation
+    url: https://docs.npmjs.com/cli/v11/configuring-npm/package-json
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: semver
+    title: Semantic Versioning 2.0.0
+    by: Tom Preston-Werner and contributors
+    url: https://semver.org/
+    licence: CC BY 3.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: npm-blog-leftpad
+    title: kik, left-pad, and npm
+    by: npm blog, 2016
+    url: https://blog.npmjs.org/post/141577284765/kik-left-pad-and-npm
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: left-pad
+    title: npm left-pad incident
+    by: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Npm_left-pad_incident
+    licence: CC BY-SA 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: chalk-2025
+    title: Developer falls for phishing email, popular npm packages compromised
+    by: The Register, 2025
+    url: https://www.theregister.com/2025/09/08/dev_falls_for_phishing_email
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cisa-shaihulud
+    title: Widespread Supply Chain Compromise Impacting npm Ecosystem
+    by: Cybersecurity and Infrastructure Security Agency, 2025
+    url: https://www.cisa.gov/news-events/alerts/2025/09/23/widespread-supply-chain-compromise-impacting-npm-ecosystem
+    licence: "US government work, public domain"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mdn-dom
+    title: Document Object Model
+    by: Mozilla Contributors, MDN Web Docs
+    url: https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model
+    licence: CC BY-SA 2.5 or later
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mdn-events
+    title: "EventTarget: addEventListener() method"
+    by: Mozilla Contributors, MDN Web Docs
+    url: https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener
+    licence: CC BY-SA 2.5 or later
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mdn-forms
+    title: FormData
+    by: Mozilla Contributors, MDN Web Docs
+    url: https://developer.mozilla.org/en-US/docs/Web/API/FormData
+    licence: CC BY-SA 2.5 or later
+    use: consulted
+    accessed: "2026-12-30"
+  - id: dom-standard
+    title: DOM Living Standard
+    by: WHATWG
+    url: https://dom.spec.whatwg.org/
+    licence: CC BY 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: samy
+    title: Samy (computer worm)
+    by: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Samy_(computer_worm)
+    licence: CC BY-SA 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: owasp-xss
+    title: Cross Site Scripting Prevention Cheat Sheet
+    by: OWASP
+    url: https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html
+    licence: CC BY-SA 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: wcag
+    title: Web Content Accessibility Guidelines 2.2
+    by: World Wide Web Consortium
+    url: https://www.w3.org/TR/WCAG22/
+    licence: W3C Document License
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mdn-fetch
+    title: Using the Fetch API
+    by: Mozilla Contributors, MDN Web Docs
+    url: https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
+    licence: CC BY-SA 2.5 or later
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rfc9110
+    title: "RFC 9110: HTTP Semantics"
+    by: Internet Engineering Task Force
+    url: https://www.rfc-editor.org/rfc/rfc9110
+    licence: "IETF Trust legal provisions"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mdn-cors
+    title: Cross-Origin Resource Sharing (CORS)
+    by: Mozilla Contributors, MDN Web Docs
+    url: https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS
+    licence: CC BY-SA 2.5 or later
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mdn-storage
+    title: Web Storage API
+    by: Mozilla Contributors, MDN Web Docs
+    url: https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API
+    licence: CC BY-SA 2.5 or later
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mdn-csp
+    title: Content Security Policy (CSP)
+    by: Mozilla Contributors, MDN Web Docs
+    url: https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP
+    licence: CC BY-SA 2.5 or later
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ba-fine
+    title: British Airways fined £20m for Magecart hack
+    by: The Register, 2020
+    url: https://www.theregister.com/security/2020/10/16/british-airways-fined-20m-for-magecart-hack-that-exposed-400k-folks-credit-card-details-to-crooks/616222
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ts-handbook
+    title: The TypeScript Handbook
+    by: Microsoft
+    url: https://www.typescriptlang.org/docs/handbook/intro.html
+    licence: "Microsoft, free to read"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ts-7
+    title: TypeScript 7.0 released
+    by: InfoQ, 2026
+    url: https://www.infoq.com/news/2026/08/typescript-7-released/
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ts-6
+    title: TypeScript 6.0 ships as the final JavaScript-based release
+    by: Visual Studio Magazine, 2026
+    url: https://visualstudiomagazine.com/articles/2026/03/23/typescript-6-0-ships-as-final-javascript-based-release-clears-path-for-go-native-7-0.aspx
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: node-ts
+    title: "Modules: TypeScript"
+    by: Node.js documentation
+    url: https://nodejs.org/api/typescript.html
+    licence: MIT
+    use: consulted
+    accessed: "2026-12-30"
+  - id: airbnb-ts
+    title: "Airbnb migration to TypeScript"
+    by: InfoQ, 2020
+    url: https://www.infoq.com/news/2020/08/airbnb-typescript-migration
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: gao-2017
+    title: "To Type or Not to Type: Quantifying Detectable Bugs in JavaScript"
+    by: "Zheng Gao, Christian Bird and Earl T. Barr, International Conference on Software Engineering, 2017"
+    url: https://discovery.ucl.ac.uk/id/eprint/10064729/1/typestudy.pdf
+    licence: "authors' copyright, free to read"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ts-narrowing
+    title: "TypeScript Handbook: Narrowing"
+    by: Microsoft
+    url: https://www.typescriptlang.org/docs/handbook/2/narrowing.html
+    licence: "Microsoft, free to read"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ts-utility
+    title: "TypeScript Handbook: Utility Types"
+    by: Microsoft
+    url: https://www.typescriptlang.org/docs/handbook/utility-types.html
+    licence: "Microsoft, free to read"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: zod
+    title: Zod documentation
+    by: Colin McDonnell and contributors
+    url: https://zod.dev/
+    licence: MIT
+    use: consulted
+    accessed: "2026-12-30"
+  - id: slack-ts
+    title: TypeScript at Slack
+    by: Felix Rieseberg, Slack Engineering, 2017
+    url: https://slack.engineering/typescript-at-slack/
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ts-tsconfig
+    title: TSConfig Reference
+    by: Microsoft
+    url: https://www.typescriptlang.org/tsconfig/
+    licence: "Microsoft, free to read"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: gh-actions
+    title: GitHub Actions documentation
+    by: GitHub
+    url: https://docs.github.com/en/actions
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-30"

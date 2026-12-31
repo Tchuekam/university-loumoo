@@ -1,0 +1,482 @@
+code: SAL 201
+title: B2B Sales
+school: sales
+discipline: Sales
+level: Intermediate
+motif: arc
+summary: Win and keep business customers by understanding how organisations decide, diagnosing real problems, proving value and selling with integrity.
+
+description:
+  - Selling to organisations is a discipline with its own methods. Several people take part in a decision, the money belongs to the organisation, the process follows rules and the relationship continues long after the signature. This course follows the whole path, from choosing whom to approach to renewing and growing an account, using Baobab Power, an invented firm that sells solar backup systems to clinics and hotels in Douala, as a running example.
+  - The course covers how organisations buy, account selection and research, prospecting, sales processes and pipeline arithmetic, discovery, qualification, business cases and pricing, demonstrations and proposals, objections and negotiation, procurement and contracts, onboarding and retention, and forecasting, incentives and ethics. Short programs check the calculations, and cases from several countries show what has worked and what has gone badly wrong. Laws and procurement rules change and differ between places, so check current requirements before relying on any of them.
+
+prerequisites:
+  - No sales experience is needed, though any experience of dealing with customers will help.
+  - Comfort with arithmetic and percentages. The short Python programs can be read without programming experience.
+  - A product or service to practise with, your own, your employer's with permission or the running example.
+
+outcomes:
+  - Analyse how an organisation buys, who takes part and what the group must do before it can decide.
+  - Choose and research accounts, and begin conversations lawfully and relevantly.
+  - Run discovery, qualify opportunities with evidence and manage a pipeline honestly.
+  - Build a business case with payback, net present value and sensitivity, and price it with care.
+  - Demonstrate, propose, negotiate and close using a plan agreed with the buyer.
+  - Keep and grow customers by delivering what was promised and measuring it.
+  - Forecast with stated uncertainty, and apply rules on bribery, gifts and conflicts of interest.
+
+project:
+  title: Plan and carry out a sales campaign for one product
+  hours: 35
+  brief: |
+    Choose a product or service that organisations buy, either your own, your employer's with written permission or the
+    Baobab Power example, and take one target segment through the whole sales process. Where you speak with real
+    organisations, say honestly who you are and why you are asking. If you are studying rather than selling, say so, make
+    no offer or commitment on anyone's behalf and record nothing personal that you do not need.
+
+    Work in order. Write an ideal customer profile and score ten accounts. Research two of them and map the likely buying
+    centre. Plan a contact sequence and hold at least three discovery conversations, with real buyers where possible and
+    otherwise with colleagues playing assigned roles. Qualify one opportunity, build its business case with a sensitivity
+    test and write a proposal. Prepare the negotiation and a mutual action plan, then the first ninety days after signature.
+    Finish with a forecast and a note on the ethical risks you saw and how you would handle them.
+  deliverables:
+    - An ideal customer profile, a scored account list and two account notes separating facts from hypotheses.
+    - A stakeholder map, a contact sequence and summaries of at least three discovery conversations.
+    - A qualification scorecard and a business case with assumptions, payback, net present value and sensitivity.
+    - A proposal with a one-page executive summary, a negotiation plan and a mutual action plan.
+    - A ninety-day onboarding plan, a forecast using two methods and a short ethics note.
+  rubric:
+    - criterion: Understanding of the customer
+      weight: 30
+      excellent: The profile, research and discovery show a specific problem, its measured cost and how a decision would really be made.
+    - criterion: Business case and reasoning
+      weight: 25
+      excellent: Assumptions are visible and sourced, the calculations are right and the sensitivity test changes what is recommended or what must be checked.
+    - criterion: Quality of the sales plan
+      weight: 25
+      excellent: Proposal, negotiation and action plans follow from discovery, involve the right people and name clear next steps.
+    - criterion: Honesty, ethics and clarity
+      weight: 20
+      excellent: Claims are accurate, people were treated with consent and care, risks are stated and the writing is clear.
+
+exam:
+  - q: A packaging maker's orders fall because people are buying fewer bottled drinks. Which feature of business demand does this show?
+    options:
+      - Price discrimination
+      - A straight rebuy
+      - Derived demand
+      - A trigger event for the drinks maker's staff
+    answer: 2
+    why: Demand for the packaging depends on demand for what the customer makes.
+  - q: Which person acts as a gatekeeper?
+    options:
+      - The finance manager who approves spending
+      - A nurse who uses the equipment
+      - The owner who signs the contract
+      - An assistant who decides which messages reach the director
+    answer: 3
+    why: A gatekeeper controls access to people or information.
+  - q: A company starts comparing cleaning suppliers again after repeated missed visits. What kind of buying situation is this?
+    options:
+      - A new task
+      - A modified rebuy
+      - A straight rebuy
+      - A public tender
+    answer: 1
+    why: A familiar purchase is being reconsidered because something went wrong.
+  - q: Which is a sign of a well-written ideal customer profile?
+    options:
+      - It includes every possible buyer
+      - It states checkable conditions, including who does not fit
+      - It lists famous companies
+      - It describes the seller's ambitions
+    answer: 1
+    why: A profile guides choice only if it can include and exclude accounts.
+  - q: A seller wants 6 sales and wins one qualified opportunity in three. How many qualified opportunities are needed?
+    options:
+      - "2"
+      - "9"
+      - "18"
+      - "36"
+    answer: 2
+    why: 6 divided by one third is 18.
+  - q: Which first message is most likely to earn a reply?
+    options:
+      - A short note linking a recent event to a likely problem and asking for fifteen minutes
+      - A full catalogue with every product attached
+      - A note saying "Following our conversation" when there was none
+      - A message saying the offer expires tonight
+    answer: 0
+    why: It is relevant, honest and easy to answer.
+  - q: An opportunity is marked at proposal stage, but the decider has never been involved. What is most likely wrong?
+    options:
+      - The price is too low
+      - The proposal is too short
+      - The stage's exit criteria were not really met
+      - The sales cycle is too short
+    answer: 2
+    why: A qualified opportunity should have a known way to reach the decider before a proposal is made.
+  - q: A pipeline holds deals of 10, 20 and 30 million FCFA with chances of 50, 25 and 10 per cent. What is the weighted value?
+    options:
+      - 60 million FCFA
+      - 20 million FCFA
+      - 28 million FCFA
+      - 13 million FCFA
+    answer: 3
+    why: 5 million plus 5 million plus 3 million is 13 million.
+  - q: Which is a need-payoff question?
+    options:
+      - How many staff work in the warehouse?
+      - If stock figures were right every morning, what could your team do differently?
+      - What goes wrong with your stock counts?
+      - What happens when a count is wrong?
+    answer: 1
+    why: It invites the buyer to describe the value of solving the problem.
+  - q: Why ask how the organisation bought its last large item?
+    options:
+      - It often reveals the real decision process, people and timing
+      - To show curiosity about old purchases
+      - To compare prices with the past
+      - It is required before any proposal
+    answer: 0
+    why: Past behaviour is usually more reliable than a description of the official procedure.
+  - q: In MEDDIC, someone inside the buyer who wants the change and acts to bring it about is the
+    options:
+      - coach
+      - economic buyer
+      - gatekeeper
+      - champion
+    answer: 3
+    why: A champion has both the wish and the influence to move the decision.
+  - q: A finance manager doubts an assumption in your business case. What is the best response?
+    options:
+      - Offer a discount instead
+      - Insist that it is correct
+      - Remove the business case
+      - Show where it came from and what the result would be with a less favourable figure
+    answer: 3
+    why: Visible sources and sensitivity let the buyer test the case.
+  - q: A system costs 6,000,000 FCFA and saves 250,000 FCFA a month. What is the payback period?
+    options:
+      - 4 months
+      - 41 months
+      - 24 months
+      - 15 months
+    answer: 2
+    why: 6,000,000 divided by 250,000 is 24.
+  - q: A free pilot ends with praise but no order. What was most likely missing from its terms?
+    options:
+      - A longer trial
+      - An agreed decision date and next step if the success criteria were met
+      - A larger discount
+      - More features
+    answer: 1
+    why: Without an agreed consequence, a successful pilot need not lead anywhere.
+  - q: What should an executive summary contain?
+    options:
+      - The seller's history and awards
+      - The problem, recommendation, price, value and decision sought
+      - Only the price
+      - Every technical detail
+    answer: 1
+    why: It must stand on its own for a reader who may see nothing else.
+  - q: A buyer asks for 10 per cent off. Which answer trades rather than gives?
+    options:
+      - Reduce the price if they pay half in advance
+      - Reduce the price because they asked
+      - Reduce the price and add free service
+      - Refuse to discuss it
+    answer: 0
+    why: Something of value is received in exchange.
+  - q: A negotiator's best alternative to agreement is weak. What should they do before negotiating?
+    options:
+      - Hide their reservation point from themselves
+      - Accept the first offer
+      - Work to improve the alternative
+      - Raise every price
+    answer: 2
+    why: A better alternative gives more freedom to decline bad terms.
+  - q: Which action during a public tender is legitimate?
+    options:
+      - Inviting an evaluator to dinner
+      - Asking an official for a competitor's price
+      - Sending a gift with the bid
+      - Asking a question through the published clarification channel
+    answer: 3
+    why: Official channels keep competition fair for all bidders.
+  - q: Why should a contract define acceptance?
+    options:
+      - To settle when work is confirmed as meeting requirements, on which payments and duties may depend
+      - To replace the warranty
+      - So that there is no payment
+      - To lengthen the document
+    answer: 0
+    why: Clear acceptance avoids disputes about whether the job is complete.
+  - q: Customers from a year ago paid 20 million FCFA then and 18 million now. What is net revenue retention?
+    options:
+      - 90 per cent
+      - 110 per cent
+      - 10 per cent
+      - 118 per cent
+    answer: 0
+    why: 18 divided by 20 is 90 per cent.
+  - q: Which commission design most encourages sales that customers keep and pay for?
+    options:
+      - Commission on gross profit as it is paid, recovered if the customer cancels early
+      - A bonus for the number of calls made
+      - A fixed percentage of revenue at signature
+      - Commission on every quotation sent
+    answer: 0
+    why: It rewards profit, payment and retention rather than activity or signature alone.
+  - q: A consultant offers to win a government contract for a large success fee and will not explain how. What should you do?
+    options:
+      - Agree, since the consultant takes the risk
+      - Agree but keep it out of the accounts
+      - Pay half now and half later
+      - Decline unless the services and payments are transparent, lawful and checked
+    answer: 3
+    why: Unexplained fees to intermediaries are a common route for bribes, and the principal can be liable.
+  - q: A clinic's director says a system is too risky to be the first to buy. Which form of proof addresses this most directly?
+    options:
+      - A longer brochure
+      - A reference visit to a similar organisation already using it
+      - A lower price with no other change
+      - More features in the demonstration
+    answer: 1
+    why: A peer's experience reduces the fear of being first.
+
+resources:
+  - title: "Sales and Marketing; How to Talk to Investors, lecture 19 of How to Start a Startup"
+    url: https://www.youtube.com/watch?v=SHAh6WKBgiE
+    by: Tyler Bosmeny and Y Combinator partners, Stanford CS183B
+    kind: Video
+    note: The first part gives a founder's account of the sales funnel and of early sales to organisations.
+  - title: Principles of Marketing, chapter 4, business markets and purchasing behaviour
+    url: https://openstax.org/books/principles-marketing/pages/4-1-the-business-to-business-b2b-market
+    by: OpenStax, Rice University
+    kind: Book
+    note: A free, openly licensed account of buying centres, buying situations and the business buying process.
+  - title: SPIN Selling
+    url: https://www.routledge.com/SPIN-Selling-1st-Edition/Rackham/p/book/9780566076893
+    by: Neil Rackham
+    kind: Book
+    note: The research and method behind the question sequence in Chapter 5.
+  - title: Getting to Yes, and articles on principled negotiation
+    url: https://www.pon.harvard.edu/tag/getting-to-yes
+    by: Program on Negotiation at Harvard Law School
+    kind: Reference
+    note: Further reading for Chapter 9 on interests, alternatives and objective criteria.
+  - title: We Don't Sell Saddles Here
+    url: https://medium.com/@stewart/we-dont-sell-saddles-here-4c59524d650d
+    by: Stewart Butterfield
+    kind: Reference
+    note: The short memo on selling what a product makes possible, discussed in Chapter 7.
+  - title: SaaS Metrics 2.0
+    url: https://www.forentrepreneurs.com/saas-metrics-2/
+    by: David Skok
+    kind: Reference
+    note: For sellers of subscriptions, the arithmetic of acquisition, retention and expansion.
+
+sources:
+  - id: openstax-marketing
+    title: Principles of Marketing, chapter 4, business markets and purchasing behaviour
+    by: OpenStax, Rice University
+    url: https://openstax.org/books/principles-marketing/pages/4-2-buyers-and-buying-situations-in-a-b2b-market
+    licence: Creative Commons (OpenStax)
+    use: consulted
+    accessed: "2026-12-30"
+  - id: gartner-buying
+    title: B2B Buying, how top sales and marketing officers optimise the journey
+    by: Gartner
+    url: https://www.gartner.com/en/sales/insights/b2b-buying-journey
+    licence: Copyright Gartner
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ceb-consensus
+    title: The revolution in B2B buying, how leading companies overcome the complexities of customer buying
+    by: CEB
+    url: https://www.multivu.com/players/English/7427254-ceb-challenge-align-prescribe-b2b-sales-strategy/docs/the-revolution-in-b2b-buying-%E2%80%93-how-leading-companies-overcome-the-complexities-of-customer-buying-1945904544.pdf
+    licence: Copyright CEB
+    use: consulted
+    accessed: "2026-12-30"
+  - id: xerox-model
+    title: The role of the business model in capturing value from innovation, evidence from Xerox Corporation's technology spin-off companies
+    by: Henry Chesbrough and Richard S. Rosenbloom, Industrial and Corporate Change
+    url: https://econpapers.repec.org/RePEc:oup:indcch:v:11:y:2002:i:3:p:529-555
+    licence: Copyright Oxford University Press
+    use: consulted
+    accessed: "2026-12-30"
+  - id: teamapt-rename
+    title: Will TeamApt's new name change its status?
+    by: TechCabal
+    url: https://techcabal.com/2023/01/21/will-teamapts-new-name-change-its-status/
+    licence: Copyright TechCabal
+    use: consulted
+    accessed: "2026-12-30"
+  - id: moniepoint-wiki
+    title: Moniepoint Inc
+    by: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Moniepoint_Inc
+    licence: Creative Commons Attribution-ShareAlike
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cameroon-data-law
+    title: Cameroon data protection law compliance
+    by: LEX Africa
+    url: https://lexafrica.com/2025/10/cameroon-data-protection-law-compliance/
+    licence: Copyright the publisher
+    use: consulted
+    accessed: "2026-12-30"
+  - id: lead-response
+    title: The short life of online sales leads
+    by: James B. Oldroyd, Kristina McElheran and David Elkington, Harvard Business Review
+    url: https://scholarsarchive.byu.edu/facpub/9711
+    licence: Copyright Harvard Business Publishing
+    use: consulted
+    accessed: "2026-12-30"
+  - id: graham-ds
+    title: Do Things that Don't Scale
+    by: Paul Graham
+    url: https://paulgraham.com/ds.html
+    licence: Copyright the author
+    use: consulted
+    accessed: "2026-12-30"
+  - id: forentrepreneurs-pr
+    title: Predictable Revenue
+    by: David Skok, forEntrepreneurs
+    url: https://www.forentrepreneurs.com/predictable-revenue
+    licence: Copyright the author
+    use: consulted
+    accessed: "2026-12-30"
+  - id: skok-saas
+    title: SaaS Metrics 2.0
+    by: David Skok, forEntrepreneurs
+    url: https://www.forentrepreneurs.com/saas-metrics-2/
+    licence: Copyright the author
+    use: consulted
+    accessed: "2026-12-30"
+  - id: spin-selling
+    title: SPIN Selling
+    by: Neil Rackham, publisher's description
+    url: https://www.routledge.com/SPIN-Selling-1st-Edition/Rackham/p/book/9780566076893
+    licence: Copyright the author and publisher
+    use: consulted
+    accessed: "2026-12-30"
+  - id: huthwaite-spin
+    title: The science behind SPIN Selling
+    by: Huthwaite International
+    url: https://www.huthwaiteinternational.com/hubfs/Whitepapers%20-%202025/Whitepaper%20PDFs/The%20Science%20behind%20SPIN%20Selling.pdf
+    licence: Copyright Huthwaite International
+    use: consulted
+    accessed: "2026-12-30"
+  - id: meddic-history
+    title: Who created MEDDIC?
+    by: MEDDICC, a training company
+    url: https://meddicc.com/resources/who-created-meddic
+    licence: Copyright MEDDICC
+    use: consulted
+    accessed: "2026-12-30"
+  - id: slack-saddles
+    title: We Don't Sell Saddles Here
+    by: Stewart Butterfield
+    url: https://medium.com/@stewart/we-dont-sell-saddles-here-4c59524d650d
+    licence: Copyright the author
+    use: consulted
+    accessed: "2026-12-30"
+  - id: nikola-doj
+    title: Trevor Milton sentenced to four years in prison for securities fraud scheme
+    by: US Attorney's Office, Southern District of New York
+    url: https://www.justice.gov/usao-sdny/pr/trevor-milton-sentenced-four-years-prison-securities-fraud-scheme
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: nikola-pardon
+    title: Nikola founder Trevor Milton pardoned
+    by: TechCrunch
+    url: https://techcrunch.com/2025/03/28/nikola-founder-trevor-milton-pardoned-by-trump/
+    licence: Copyright TechCrunch
+    use: consulted
+    accessed: "2026-12-30"
+  - id: getting-to-yes
+    title: Getting to Yes, articles by the Program on Negotiation
+    by: Program on Negotiation at Harvard Law School
+    url: https://www.pon.harvard.edu/tag/getting-to-yes
+    licence: Copyright President and Fellows of Harvard College
+    use: consulted
+    accessed: "2026-12-30"
+  - id: pon-batna
+    title: BATNA, articles by the Program on Negotiation
+    by: Program on Negotiation at Harvard Law School
+    url: https://www.pon.harvard.edu/tag/batna
+    licence: Copyright President and Fellows of Harvard College
+    use: consulted
+    accessed: "2026-12-30"
+  - id: pon-principled
+    title: Principled negotiation, focus on interests to create value
+    by: Program on Negotiation at Harvard Law School
+    url: https://www.pon.harvard.edu/daily/negotiation-skills-daily/principled-negotiation-focus-interests-create-value/
+    licence: Copyright President and Fellows of Harvard College
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cameroon-procurement
+    title: Code des marchés publics, Decree No. 2018/366 of 20 June 2018
+    by: Republic of Cameroon, published by the Ministry of Finance
+    url: https://minfi.gov.cm/wp-content/uploads/2023/06/INTEGRAL_Code_des_marches_publics_ULTIMATE.pdf
+    licence: Official legal text
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ohada-commercial
+    title: OHADA Uniform Act relating to general commercial law
+    by: OHADA, text published by Trans-Lex
+    url: https://trans-lex.org/552001
+    licence: Official legal text
+    use: consulted
+    accessed: "2026-12-30"
+  - id: walmart-pg-scm
+    title: Supply chain timeline, Procter & Gamble and continuous replenishment
+    by: Supply Chain Digest
+    url: https://www.scdigest.com/assets/On_Target/12-07-27-1.php
+    licence: Copyright Supply Chain Digest
+    use: consulted
+    accessed: "2026-12-30"
+  - id: walmart-pg-smr
+    title: Channel partnerships streamline distribution
+    by: MIT Sloan Management Review
+    url: https://sloanreview.mit.edu/?p=2674
+    licence: Copyright Massachusetts Institute of Technology
+    use: consulted
+    accessed: "2026-12-30"
+  - id: walmart-pg-paper
+    title: Supply-chain partnership between P&G and Wal-Mart
+    by: Michael Grean and Michael J. Shaw
+    url: https://econbiz.de/Record/supply-chain-partnership-between-p-g-and-wal-mart-grean-michael/10001748618
+    licence: Copyright the authors
+    use: consulted
+    accessed: "2026-12-30"
+  - id: snowflake-q3
+    title: Snowflake financial results for the third quarter of fiscal 2021
+    by: Snowflake Inc., filed with the US Securities and Exchange Commission
+    url: https://www.sec.gov/Archives/edgar/data/0001640147/000164014720000020/fy2021q3earnings.htm
+    licence: Public company filing
+    use: consulted
+    accessed: "2026-12-30"
+  - id: wells-fargo-doj
+    title: Wells Fargo agrees to pay 3 billion dollars to resolve criminal and civil investigations into sales practices
+    by: US Department of Justice
+    url: https://www.justice.gov/archives/opa/pr/wells-fargo-agrees-pay-3-billion-resolve-criminal-and-civil-investigations-sales-practices
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: bribery-act
+    title: Bribery Act 2010
+    by: Institute of Chartered Accountants in England and Wales
+    url: https://icaew.com/technical/trust-and-ethics/economic-crime/bribery-and-corruption/bribery-act-2010
+    licence: Copyright ICAEW
+    use: consulted
+    accessed: "2026-12-30"
+  - id: siemens-doj
+    title: Siemens AG and three subsidiaries plead guilty to Foreign Corrupt Practices Act violations
+    by: US Department of Justice
+    url: https://www.justice.gov/archive/opa/pr/2008/December/08-crm-1105.html
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"

@@ -1,0 +1,160 @@
+/* Design tokens. Every colour, size, radius and timing in the app comes from here. */
+
+:root {
+  color-scheme: light;
+
+  /* Surfaces */
+  --paper: #ffffff;
+  --paper-2: #f4f4f0;
+  --paper-3: #eaebe5;
+  --sand: #efe7d8;
+  --raised: #ffffff;
+
+  /* Text */
+  --ink: #111513;
+  --ink-2: #3f4743;
+  --ink-3: #66706b;
+  --line: #e4e6e0;
+
+  /* Brand: a deep library-lamp green */
+  --accent: #0e5a43;
+  --accent-press: #0a4534;
+  --on-accent: #ffffff;
+  --accent-soft: #e4efe9;
+
+  /* Semantic */
+  --warn: #9c4319;
+  --warn-soft: #fbebe2;
+  --danger: #a9261f;
+  --danger-soft: #fbe9e7;
+  --gold: #7d5a12;
+  --gold-soft: #f5ecd6;
+
+  --bar: rgb(255 255 255 / 0.96);
+  --backdrop: rgb(10 14 12 / 0.42);
+  --shadow-float: 0 12px 32px rgb(17 21 19 / 0.12), 0 2px 6px rgb(17 21 19 / 0.06);
+  --shadow-small: 0 1px 2px rgb(17 21 19 / 0.08), 0 4px 14px rgb(17 21 19 / 0.08);
+
+  /* Type */
+  --font-display: 'Newsreader Variable', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --font-ui: 'Schibsted Grotesk Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace;
+
+  --text-xs: 0.8125rem; /* 13px: the smallest text we use */
+  --text-s: 0.9375rem; /* 15px */
+  --text-m: 1rem; /* 16px */
+  --text-l: 1.125rem; /* 18px */
+  --title-s: 1.1875rem; /* 19px */
+
+  /* Space: 4px base */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.25rem;
+  --s-6: 1.5rem;
+  --s-7: 2rem;
+  --s-8: 2.5rem;
+  --s-9: 3.5rem;
+  --s-10: 4.5rem;
+
+  /* Shape */
+  --r-s: 10px;
+  --r-m: 16px;
+  --r-l: 22px;
+  --r-pill: 999px;
+
+  /* Layout */
+  --gutter: 1rem;
+  --grid-gap: 0.625rem;
+  --page-max: 80rem;
+  --tabbar-h: 4rem;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --bottom-space: calc(var(--tabbar-h) + var(--safe-bottom));
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-spring: cubic-bezier(0.34, 1.36, 0.5, 1);
+  --dur-1: 140ms;
+  --dur-2: 240ms;
+  --dur-3: 440ms;
+}
+
+@media (min-width: 45rem) {
+  :root {
+    --gutter: 1.75rem;
+    --grid-gap: 1rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --gutter: 2.5rem;
+    --grid-gap: 1.25rem;
+    --bottom-space: 6.5rem;
+  }
+}
+
+/* Phones held sideways: keep the navigation out of the way. */
+@media (max-height: 30rem) and (max-width: 63.99rem) {
+  :root {
+    --tabbar-h: 3.25rem;
+  }
+}
+
+/* Dark palette, applied by the Appearance setting. "system" follows the device. */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --paper: #0e1110;
+  --sand: #29241b;
+  --paper-2: #181c1a;
+  --paper-3: #222724;
+  --raised: #171b19;
+  --ink: #eef1ed;
+  --ink-2: #c3cac5;
+  --ink-3: #959e99;
+  --line: #262c29;
+  --accent: #82cdad;
+  --accent-press: #9cdbc1;
+  --on-accent: #05261a;
+  --accent-soft: #14291f;
+  --warn: #f2a37e;
+  --warn-soft: #33201a;
+  --danger: #ff9187;
+  --danger-soft: #361b19;
+  --gold: #e2c379;
+  --gold-soft: #2e2613;
+  --bar: rgb(14 17 16 / 0.96);
+  --backdrop: rgb(0 0 0 / 0.62);
+  --shadow-float: 0 14px 36px rgb(0 0 0 / 0.5), 0 0 0 1px rgb(255 255 255 / 0.06);
+  --shadow-small: 0 4px 14px rgb(0 0 0 / 0.4);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme='system'] {
+    color-scheme: dark;
+    --paper: #0e1110;
+    --sand: #29241b;
+    --paper-2: #181c1a;
+    --paper-3: #222724;
+    --raised: #171b19;
+    --ink: #eef1ed;
+    --ink-2: #c3cac5;
+    --ink-3: #959e99;
+    --line: #262c29;
+    --accent: #82cdad;
+    --accent-press: #9cdbc1;
+    --on-accent: #05261a;
+    --accent-soft: #14291f;
+    --warn: #f2a37e;
+    --warn-soft: #33201a;
+    --danger: #ff9187;
+    --danger-soft: #361b19;
+    --gold: #e2c379;
+    --gold-soft: #2e2613;
+    --bar: rgb(14 17 16 / 0.96);
+    --backdrop: rgb(0 0 0 / 0.62);
+    --shadow-float: 0 14px 36px rgb(0 0 0 / 0.5), 0 0 0 1px rgb(255 255 255 / 0.06);
+    --shadow-small: 0 4px 14px rgb(0 0 0 / 0.4);
+  }
+}

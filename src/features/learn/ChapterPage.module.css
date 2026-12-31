@@ -1,0 +1,293 @@
+.reader {
+  padding-bottom: calc(var(--bottom-space) + 7rem);
+}
+
+/* Stays in reach through a long chapter. */
+.top {
+  position: sticky;
+  z-index: 14;
+  top: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--s-4);
+  padding: calc(var(--s-3) + env(safe-area-inset-top, 0px)) var(--gutter) var(--s-3);
+  border-bottom: 1px solid var(--line);
+  background: var(--bar);
+  -webkit-backdrop-filter: blur(20px) saturate(1.4);
+  backdrop-filter: blur(20px) saturate(1.4);
+}
+
+.where {
+  display: grid;
+  flex: 1;
+  gap: var(--s-2);
+  min-width: 0;
+  max-width: 44rem;
+}
+
+.where p {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.contentsButton {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0;
+  border-radius: 50%;
+  background: var(--paper-2);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.layout {
+  padding: 0 var(--gutter);
+}
+
+.toc {
+  display: none;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+  max-width: 42rem;
+  margin: 0 auto;
+  padding-top: var(--s-8);
+}
+
+.summary {
+  margin-top: var(--s-2);
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+.objectives {
+  display: grid;
+  gap: var(--s-3);
+  margin: var(--s-4) 0 var(--s-3);
+  padding: var(--s-5);
+  border-radius: var(--r-m);
+  background: var(--paper-2);
+}
+
+.objectives ul {
+  display: grid;
+  gap: var(--s-3);
+}
+
+.objectives li {
+  display: flex;
+  gap: var(--s-3);
+  line-height: 1.5;
+}
+
+.objectives svg {
+  flex: none;
+  margin-top: 0.22rem;
+  color: var(--accent);
+}
+
+.h2 {
+  margin-bottom: var(--s-5);
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 460;
+  line-height: 1.15;
+}
+
+.terms,
+.check,
+.sources {
+  margin-top: var(--s-8);
+  padding-top: var(--s-7);
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 5rem;
+}
+
+.terms h2,
+.check h2 {
+  scroll-margin-top: 5rem;
+}
+
+.terms dl {
+  display: grid;
+  gap: var(--s-4);
+  margin: 0;
+}
+
+.terms dt {
+  font-weight: 700;
+}
+
+.terms dd {
+  margin: var(--s-1) 0 0;
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+
+.sources {
+  display: grid;
+  gap: var(--s-4);
+}
+
+.pager {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s-4);
+  margin-top: var(--s-8);
+  padding-top: var(--s-5);
+  border-top: 1px solid var(--line);
+}
+
+.pager a {
+  display: flex;
+  flex-direction: column;
+  font-weight: 640;
+  line-height: 1.35;
+}
+
+.forward {
+  align-items: flex-end;
+  text-align: right;
+}
+
+.tocList {
+  display: grid;
+  gap: var(--s-1);
+}
+
+.tocList button {
+  display: grid;
+  grid-template-columns: 2.25rem 1fr;
+  align-items: baseline;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: var(--s-2) 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 560;
+  line-height: 1.35;
+  text-align: left;
+  cursor: pointer;
+}
+
+.tocList button span {
+  font-size: var(--text-xs);
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.tocList button:hover {
+  color: var(--accent);
+}
+
+.actionBar {
+  position: fixed;
+  z-index: 15;
+  inset: auto 0 var(--bottom-space) 0;
+  padding: var(--s-3) var(--gutter);
+  border-top: 1px solid var(--line);
+  background: var(--bar);
+  -webkit-backdrop-filter: blur(20px) saturate(1.4);
+  backdrop-filter: blur(20px) saturate(1.4);
+}
+
+.actionBar > * {
+  display: flex;
+  max-width: 34rem;
+  margin-inline: auto;
+}
+
+:global(html):has(.actionBar) {
+  --toast-lift: 4.5rem;
+}
+
+.loading {
+  display: grid;
+  gap: var(--s-4);
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: var(--s-10) var(--gutter);
+}
+
+.loading span {
+  height: 1rem;
+  border-radius: var(--r-pill);
+  background: var(--paper-2);
+}
+
+.loading span:first-child {
+  width: 70%;
+  height: 2.5rem;
+}
+
+.loading span:last-child {
+  width: 55%;
+}
+
+/* A thin line along the top bar that fills as the chapter is read. */
+@supports (animation-timeline: scroll()) {
+  .top::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: var(--accent);
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: fill linear both;
+    animation-timeline: scroll(root);
+  }
+
+  @keyframes fill {
+    to {
+      transform: scaleX(1);
+    }
+  }
+}
+
+@media (min-width: 64rem) {
+  .contentsButton {
+    display: none;
+  }
+
+  .layout {
+    display: grid;
+    grid-template-columns: minmax(12rem, 16rem) minmax(0, 42rem);
+    justify-content: center;
+    gap: var(--s-10);
+  }
+
+  .toc {
+    position: sticky;
+    top: 6rem;
+    display: grid;
+    align-self: start;
+    gap: var(--s-3);
+    max-height: calc(100vh - 14rem);
+    margin-top: var(--s-8);
+    overflow: auto;
+    font-size: var(--text-s);
+  }
+
+  .body {
+    margin: 0;
+    width: 100%;
+  }
+
+  .where {
+    margin-right: auto;
+  }
+}

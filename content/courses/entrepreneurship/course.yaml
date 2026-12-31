@@ -1,0 +1,600 @@
+code: ENT 101
+title: Entrepreneurship
+school: business
+discipline: Entrepreneurship
+level: Introductory
+motif: sunrise
+summary: Find a problem worth solving, test whether people will pay, work out the money and decide whether and how to grow, following one venture from first idea to review.
+
+description:
+  - Entrepreneurship is the pursuit of opportunity with more ambition than resources. This course treats it as a set of skills that can be learned by doing, such as talking to customers, stating assumptions, running small tests, counting money and writing things down, rather than as a talent that some people are born with. It follows Nadia and Tobi, invented former classmates who set out to deliver boxes of fresh vegetables to working households in Douala, and asks at each step what they would need to know before spending more.
+  - The course covers opportunities, customer interviews, value propositions and business models, experiments, competition and pricing, unit economics, cash and funding, launching, teams, law and ethics under OHADA, and growth, failure and renewal. Examples from African and international companies show the ideas in real settings, including several ventures that failed and why. Legal and financial rules change, so check current requirements with the official bodies or a qualified adviser before acting.
+
+prerequisites:
+  - No business experience is needed. You should be comfortable with arithmetic and percentages.
+  - A problem or an idea you care about, or willingness to use one of the examples.
+  - A notebook or spreadsheet, and access to at least five people you can interview.
+
+outcomes:
+  - Describe a problem without assuming its solution, judge an opportunity and estimate a market from the bottom up.
+  - Interview potential customers about their past behaviour and turn the results into evidence.
+  - State a value proposition and business model, then design and run a small test of the riskiest assumption.
+  - Calculate contribution, break-even, acquisition cost and lifetime value, and forecast cash.
+  - Compare sources of funding, including their costs, risks and effect on ownership.
+  - Launch and measure a first offer, form fair agreements with partners and meet basic legal and ethical duties.
+  - Decide from evidence whether to grow, change or close a venture, and review what happened.
+
+project:
+  title: Test a venture idea and decide what to do next
+  hours: 30
+  brief: |
+    Choose a problem in your own town or campus and take it through the course's method over six to eight weeks. Do not
+    write a long business plan. Build a small body of evidence and make a decision with it. Where you cannot sell
+    something real, run a pre-sale or concierge test with your own affordable loss stated in advance, refund anyone who
+    paid if you cannot deliver, and never describe a test as a finished business.
+
+    Work in this order. State the problem and the people who have it. Interview at least ten of them about the last time
+    it happened. Draw the business model canvas and mark the three riskiest assumptions. Test at least one with a threshold
+    written beforehand. Estimate the unit economics and a twelve-week cash forecast from what you actually observed.
+    Finish with a decision: persevere, pivot or stop, and the reasons.
+  deliverables:
+    - A problem statement, an opportunity screen and a bottom-up market estimate with your assumptions written out.
+    - Anonymised notes from at least ten interviews and a short analysis of patterns and commitments.
+    - A business model canvas before and after the interviews, with the changes explained.
+    - A test card, the recorded results and the decision that followed.
+    - A unit economics table, a break-even calculation and a twelve-week cash forecast.
+    - A two-page decision memo, including legal and ethical points you would need to resolve before continuing.
+  rubric:
+    - criterion: Evidence from real people
+      weight: 35
+      excellent: Interviews ask about past behaviour, commitments are separated from praise, and the test has a threshold set in advance and an honest record of results.
+    - criterion: Reasoning about money
+      weight: 30
+      excellent: Costs are complete, assumptions are visible and varied, cash and profit are not confused and the weakest assumption is identified.
+    - criterion: Quality of the decision
+      weight: 20
+      excellent: The choice follows from the evidence, states what would change it and names the next cheapest test.
+    - criterion: Ethics and clarity
+      weight: 15
+      excellent: Participants were treated with consent and care, claims are accurate, limitations are stated and the writing is clear.
+
+exam:
+  - q: Which statement best describes the difference between managing an established firm and founding a venture?
+    options:
+      - Founders always have more money than managers
+      - Founding requires a new invention
+      - Managers never face uncertainty
+      - A founder often has to discover whether a market exists while gathering resources they do not yet control
+    answer: 3
+    why: Managers usually work with an established budget, staff and market; a founder has to establish them.
+  - q: A founder treats an unexpected order from a canteen as the start of a new line of business. Which principle of effectuation is this?
+    options:
+      - Affordable loss
+      - Pilot in the plane
+      - Lemonade
+      - Bird in hand
+    answer: 2
+    why: The lemonade principle turns surprises into material for new options.
+  - q: Which input usually most improves a weak bottom-up market estimate?
+    options:
+      - Evidence on the share of households that actually order, and how often
+      - A larger national industry figure
+      - A longer report
+      - A more optimistic price
+    answer: 0
+    why: The least certain and most influential inputs deserve evidence first.
+  - q: In an interview, someone says, "I would definitely use that." What is the best follow-up?
+    options:
+      - Ask them to recommend it to friends
+      - Record it as a sale
+      - Ask about the last time they faced the problem and what they did
+      - Describe more features
+    answer: 2
+    why: A future-tense promise is weak evidence; a specific past event is stronger.
+  - q: A customer who buys a vegetable box to feel that the family eats well is showing which part of a job to be done?
+    options:
+      - Only a functional part
+      - A tax part
+      - A legal part
+      - An emotional part
+    answer: 3
+    why: The feeling of caring for the family is an emotional dimension of the job.
+  - q: Which pair of canvas blocks describes what a venture earns and what it spends?
+    options:
+      - Channels and relationships
+      - Revenue streams and cost structure
+      - Resources and partners
+      - Segments and value propositions
+    answer: 1
+    why: Money flows in through revenue streams and out through the cost structure.
+  - q: Which test is most appropriate to learn whether people will pay before the product exists?
+    options:
+      - A pre-sale or deposit
+      - A logo contest
+      - A social media page with followers
+      - A longer business plan
+    answer: 0
+    why: Paying money is behaviour that shows willingness to pay.
+  - q: Why should a success threshold be chosen from what the business needs?
+    options:
+      - So that the test is sure to pass
+      - So that a result can show whether the model can work, not merely whether something happened
+      - Because investors insist on round numbers
+      - Because it removes the need for data
+    answer: 1
+    why: A figure above zero can still be far below what the model requires.
+  - q: A price of 4,000 FCFA and a variable cost of 2,500 FCFA give what contribution margin?
+    options:
+      - 25 per cent
+      - 62.5 per cent
+      - 37.5 per cent
+      - 160 per cent
+    answer: 2
+    why: Contribution is 1,500, and 1,500 divided by 4,000 is 37.5 per cent.
+  - q: Fixed costs are 450,000 FCFA a month and each unit contributes 1,500 FCFA. How many units a month break even?
+    options:
+      - "150"
+      - "300"
+      - "450"
+      - "675"
+    answer: 1
+    why: 450,000 divided by 1,500 is 300.
+  - q: If the price of a unit is below its variable cost, what follows?
+    options:
+      - There is no break-even volume, and each sale adds to the loss
+      - More sales will reach break-even
+      - Fixed costs fall
+      - Lifetime value rises
+    answer: 0
+    why: Negative contribution can never cover fixed costs.
+  - q: A customer costs 9,000 FCFA to acquire and contributes 4,500 FCFA a month. What is the payback period?
+    options:
+      - 2 months
+      - 0.5 months
+      - 4,500 months
+      - 13,500 months
+    answer: 0
+    why: 9,000 divided by 4,500 is 2.
+  - q: Why can a large order from a customer who pays after sixty days endanger a small venture?
+    options:
+      - The sale is not legal
+      - Large customers never pay
+      - It always loses money
+      - It must be paid for before the cash arrives, so the venture can run out of money
+    answer: 3
+    why: Cash leaves to buy stock long before the receipt comes in.
+  - q: Which financing keeps ownership with the founders but must be repaid on schedule?
+    options:
+      - An equity grant to an investor
+      - Venture capital
+      - A SAFE
+      - A loan
+    answer: 3
+    why: Debt creates a repayment obligation without transferring ownership.
+  - q: A founder owns 60 per cent of a company, and a new investor buys 25 per cent through newly issued shares. What does the founder hold afterwards?
+    options:
+      - 35 per cent
+      - 60 per cent
+      - 45 per cent
+      - 75 per cent
+    answer: 2
+    why: All existing holders are diluted to 75 per cent of their former share, and 60 times 0.75 is 45.
+  - q: In a funnel where 500 people see an offer, 250 ask, 50 buy and 30 buy again, where is the largest percentage loss?
+    options:
+      - From seeing to asking
+      - From asking to buying
+      - From buying to buying again
+      - It cannot be told
+    answer: 1
+    why: The losses are 50 per cent from seeing to asking, 80 per cent from asking to buying and 40 per cent from buying to buying again.
+  - q: Which clause protects the venture if a co-founder leaves after a few months?
+    options:
+      - Vesting with a cliff
+      - A larger logo
+      - An equal split agreed verbally
+      - A longer holiday
+    answer: 0
+    why: Unvested ownership is not kept by someone who leaves early.
+  - q: Which body manages a regional trademark system that includes Cameroon?
+    options:
+      - CNPS
+      - OHADA
+      - CFCE
+      - OAPI
+    answer: 3
+    why: OAPI registers marks for its member states through a single filing.
+  - q: A founder tells investors that a working product exists when only a demonstration does. What is the main problem?
+    options:
+      - The demonstration is too short
+      - Investors prefer slides
+      - It misleads investors about facts they rely on and may be unlawful
+      - It costs too much
+    answer: 2
+    why: Presenting a demonstration as a working product deceives people and can amount to fraud.
+  - q: Which of these best shows that a venture may be ready to expand?
+    options:
+      - The founders want to grow
+      - A competitor has expanded
+      - Reorders are steady, contribution is positive and others can do the work
+      - A large investor exists
+    answer: 2
+    why: Growth multiplies what is already true, so the core should be proven.
+  - q: Which direction of growth changes both the offer and the market?
+    options:
+      - Penetration
+      - Diversification
+      - Market development
+      - Product development
+    answer: 1
+    why: Diversification moves into new offers and new markets at once and carries the most unknowns.
+  - q: What is the most responsible first step when a venture must close?
+    options:
+      - Spend the remaining cash on advertising
+      - Stop taking new orders and money, and tell those affected
+      - Delete all records
+      - Start a new venture with the same customers without telling them
+    answer: 1
+    why: Stopping new commitments protects people while obligations are settled.
+
+resources:
+  - title: How to Talk to Users
+    url: https://www.youtube.com/watch?v=MT4Ig2uqjTc
+    by: Eric Migicovsky, Y Combinator Startup School
+    kind: Video
+    note: A short lecture on interviewing users about past behaviour, with the framework discussed in Chapter 3.
+  - title: Entrepreneurship
+    url: https://openstax.org/books/entrepreneurship/pages/preface
+    by: OpenStax, Rice University
+    kind: Book
+    note: A free, openly licensed textbook that covers the field broadly, with further exercises and cases.
+  - title: The Mom Test
+    url: https://momtestbook.com/
+    by: Rob Fitzpatrick
+    kind: Book
+    note: A short, practical book on asking questions that people cannot answer in a misleading way.
+  - title: The Business Model Canvas
+    url: https://www.strategyzer.com/library/what-is-a-business-model
+    by: Strategyzer
+    kind: Reference
+    note: The openly licensed canvas used in Chapter 4, with a description of each block.
+  - title: Do Things that Don't Scale
+    url: https://paulgraham.com/ds.html
+    by: Paul Graham
+    kind: Reference
+    note: An essay on the manual work that wins a venture's first users, discussed in Chapter 9.
+  - title: The SAFE
+    url: https://www.ycombinator.com/safe
+    by: Y Combinator
+    kind: Reference
+    note: The standard early-investment documents and primer referred to in Chapter 8, drafted for United States law.
+
+sources:
+  - id: hbs-definition
+    title: About this collection, The Entrepreneurs
+    by: Harvard Business School, Baker Library
+    url: https://www.library.hbs.edu/Entrepreneurs/About-This-Collection
+    licence: Copyright Harvard Business School
+    use: consulted
+    accessed: "2026-12-30"
+  - id: sarasvathy-darden
+    title: Breaking down the five habits of expert entrepreneurs with Saras Sarasvathy
+    by: University of Virginia Darden School of Business
+    url: https://news.darden.virginia.edu/2024/05/01/breaking-down-the-five-habits-of-expert-entrepreneurs-with-saras-sarasvathy/
+    licence: Copyright University of Virginia
+    use: consulted
+    accessed: "2026-12-30"
+  - id: openstax-ent
+    title: Entrepreneurship
+    by: OpenStax, Rice University
+    url: https://openstax.org/books/entrepreneurship/pages/preface
+    licence: Creative Commons (the preface states CC BY 4.0)
+    use: consulted
+    accessed: "2026-12-30"
+  - id: paystack-acquisition
+    title: Stripe acquires Nigeria's Paystack for over 200 million dollars to expand into the African continent
+    by: TechCrunch
+    url: https://techcrunch.com/2020/10/15/stripe-acquires-nigerias-paystack-for-200m-to-expand-into-the-african-continent
+    licence: Copyright TechCrunch
+    use: consulted
+    accessed: "2026-12-30"
+  - id: drucker-innovation
+    title: The Discipline of Innovation
+    by: Peter F. Drucker, Harvard Business Review
+    url: https://hbr.org/2002/08/the-discipline-of-innovation
+    licence: Copyright Harvard Business Publishing
+    use: consulted
+    accessed: "2026-12-30"
+  - id: airbnb-origin
+    title: How an 80 dollar idea changed travel forever
+    by: Newsweek
+    url: https://www.newsweek.com/an-80-idea-changed-travel-forever-12283773
+    licence: Copyright Newsweek
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mom-test
+    title: The Mom Test
+    by: Rob Fitzpatrick
+    url: https://momtestbook.com/
+    licence: Copyright the author
+    use: consulted
+    accessed: "2026-12-30"
+  - id: jtbd-hbr
+    title: Know Your Customers' Jobs to Be Done
+    by: Clayton M. Christensen, Taddy Hall, Karen Dillon and David S. Duncan, Harvard Business Review
+    url: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done
+    licence: Copyright Harvard Business Publishing
+    use: consulted
+    accessed: "2026-12-30"
+  - id: four-forces
+    title: The Four Forces
+    by: jobstobedone.org
+    url: https://jobstobedone.org/the-four-forces/
+    licence: Copyright the authors
+    use: consulted
+    accessed: "2026-12-30"
+  - id: yc-talk-to-users
+    title: Startup School week 1 recap, Kevin Hale and Eric Migicovsky
+    by: Y Combinator
+    url: https://www.ycombinator.com/blog/startup-school-week-1-recap-kevin-hale-and-eric-migicovsky
+    licence: Copyright Y Combinator
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cameroon-data-law
+    title: Cameroon data protection law compliance
+    by: LEX Africa
+    url: https://lexafrica.com/2025/10/cameroon-data-protection-law-compliance/
+    licence: Copyright the publisher
+    use: consulted
+    accessed: "2026-12-30"
+  - id: strategyzer-canvas
+    title: What is a business model, and the Business Model Canvas
+    by: Strategyzer, after Alexander Osterwalder and Yves Pigneur
+    url: https://www.strategyzer.com/library/what-is-a-business-model
+    licence: Creative Commons Attribution-ShareAlike 3.0 (the canvas)
+    use: adapted
+    accessed: "2026-12-30"
+  - id: coldhubs-ifpri
+    title: ColdHubs, addressing the problem of food loss in Nigeria with solar-powered refrigeration
+    by: International Food Policy Research Institute
+    url: https://www.ifpri.org/blog/coldhubs-addressing-crucial-problem-food-loss-nigeria-solar-powered-refrigeration
+    licence: Copyright IFPRI
+    use: consulted
+    accessed: "2026-12-30"
+  - id: coldhubs-hmia
+    title: Pay-as-you-go cold rooms, businessman wants to expand beyond Nigeria
+    by: How we made it in Africa
+    url: https://www.howwemadeitinafrica.com/pay-as-you-go-cold-rooms-businessman-wants-to-expand-beyond-nigeria/145059/
+    licence: Copyright the publisher
+    use: consulted
+    accessed: "2026-12-30"
+  - id: lean-startup-hbr
+    title: Why the Lean Start-Up Changes Everything
+    by: Steve Blank, Harvard Business Review
+    url: https://hbr.org/2013/05/why-the-lean-start-up-changes-everything
+    licence: Copyright Harvard Business Publishing
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ries-mvp
+    title: Building the Minimum Viable Product, talk transcript
+    by: Stanford Technology Ventures Program, eCorner
+    url: https://stvp.stanford.edu/wp-content/uploads/sites/3/2024/09/building-the-minimum-viable-product-transcript.pdf
+    licence: Copyright Stanford University
+    use: consulted
+    accessed: "2026-12-30"
+  - id: camuffo-rct
+    title: A Scientific Approach to Entrepreneurial Decision Making, Evidence from a Randomized Control Trial
+    by: Arnaldo Camuffo, Alessandro Cordova, Alfonso Gambardella and Chiara Spina
+    url: https://iris.unibocconi.it/handle/11565/4013977
+    licence: Copyright the authors
+    use: consulted
+    accessed: "2026-12-30"
+  - id: camuffo-replication
+    title: A Scientific Approach to Entrepreneurial Decision-Making, Large-Scale Replication and Extension
+    by: IE University research publications
+    url: https://www.ie.edu/research/research-publications/a-scientific-approach-to-entrepreneurial-decision-making-large-scale-replication-and-extension/
+    licence: Copyright the authors
+    use: consulted
+    accessed: "2026-12-30"
+  - id: zappos-fortune
+    title: Nick Swinmurn, the Zappos founder you have not heard of
+    by: Fortune
+    url: https://fortune.com/2012/09/05/nick-swinmurn-zappos-silent-founder
+    licence: Copyright Fortune
+    use: consulted
+    accessed: "2026-12-30"
+  - id: dropbox-mvp
+    title: Dropbox and its minimal viable product
+    by: TechCrunch
+    url: https://techcrunch.com/2011/10/19/dropbox-minimal-viable-product
+    licence: Copyright TechCrunch
+    use: consulted
+    accessed: "2026-12-30"
+  - id: porter-forces
+    title: The Five Competitive Forces That Shape Strategy
+    by: Michael E. Porter, Harvard Business Review
+    url: https://hbr.org/2008/01/the-five-competitive-forces-that-shape-strategy
+    licence: Copyright Harvard Business Publishing
+    use: consulted
+    accessed: "2026-12-30"
+  - id: juicero-axios
+    title: Juicero is shutting down, draining VCs of 120 million dollars
+    by: Axios
+    url: https://www.axios.com/wi-fi-juice-maker-juicero-is-shutting-down-2480399093.html
+    licence: Copyright Axios
+    use: consulted
+    accessed: "2026-12-30"
+  - id: juicero-techcrunch
+    title: RIP Juicero, the 400 dollar venture-backed juice machine
+    by: TechCrunch
+    url: https://techcrunch.com/2017/09/01/rip-juicero-the-400-venture-backed-juice-machine
+    licence: Copyright TechCrunch
+    use: consulted
+    accessed: "2026-12-30"
+  - id: skok-saas
+    title: SaaS Metrics 2.0
+    by: David Skok, forEntrepreneurs
+    url: https://www.forentrepreneurs.com/saas-metrics-2/
+    licence: Copyright the author
+    use: consulted
+    accessed: "2026-12-30"
+  - id: moviepass-sec
+    title: Complaint, Securities and Exchange Commission v. Farnsworth and others
+    by: US Securities and Exchange Commission
+    url: https://www.sec.gov/file/sec-complaint-2283
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: moviepass-fortune
+    title: MoviePass filing shows dwindling cash
+    by: Fortune
+    url: https://fortune.com/2018/05/09/moviepass-sec-filing-dwindling-cash-on-hand/
+    licence: Copyright Fortune
+    use: consulted
+    accessed: "2026-12-30"
+  - id: moviepass-variety
+    title: MoviePass parent Helios and Matheson files for bankruptcy
+    by: Variety
+    url: https://variety.com/2020/digital/news/moviepass-bankruptcy-parent-helios-and-matheson-1203485327
+    licence: Copyright Variety
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cgap-rates
+    title: Making Sense of Microcredit Interest Rates, donor brief
+    by: CGAP
+    url: https://cgap.org/sites/default/files/researches/documents/CGAP-Donor-Brief-Making-Sense-of-Microcredit-Interest-Rates-Sep-2002.pdf
+    licence: Copyright CGAP
+    use: consulted
+    accessed: "2026-12-30"
+  - id: forje-tontines
+    title: Rotating savings and credit associations and small business in Cameroon
+    by: J. W. Forje, South African Journal of Economic and Management Sciences
+    url: https://sajems.org/index.php/sajems/article/view/1156
+    licence: Copyright the author
+    use: consulted
+    accessed: "2026-12-30"
+  - id: tello-tontines
+    title: Les tontines favorisent-elles la performance des entreprises au Cameroun ?
+    by: Sonia Tello Rozas and Bernard Gauthier, Revue d'économie du développement
+    url: https://ideas.repec.org/a/cai/edddbu/edd_261_0005.html
+    licence: Copyright the authors
+    use: consulted
+    accessed: "2026-12-30"
+  - id: yc-safe
+    title: The SAFE, the open standard for startup fundraising
+    by: Y Combinator
+    url: https://www.ycombinator.com/safe
+    licence: Copyright Y Combinator
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mailchimp-axios
+    title: An inside look at Intuit's Mailchimp acquisition
+    by: Axios
+    url: https://www.axios.com/2021/09/16/intuit-buy-mailchimp-billionaire-ben-chestnut
+    licence: Copyright Axios
+    use: consulted
+    accessed: "2026-12-30"
+  - id: graham-ds
+    title: Do Things that Don't Scale
+    by: Paul Graham
+    url: https://paulgraham.com/ds.html
+    licence: Copyright the author
+    use: consulted
+    accessed: "2026-12-30"
+  - id: dropbox-referral
+    title: Startup Lessons Learned, slide deck
+    by: Drew Houston
+    url: https://www.slideshare.net/gueste94e4c/dropbox-startup-lessons-learned-3836587
+    licence: Copyright the author
+    use: consulted
+    accessed: "2026-12-30"
+  - id: wasserman-dilemma
+    title: The Founder's Dilemma
+    by: Noam Wasserman, Harvard Business Review
+    url: https://store.hbr.org/product/the-founder-s-dilemma/R0802G
+    licence: Copyright Harvard Business Publishing
+    use: consulted
+    accessed: "2026-12-30"
+  - id: snap-brown
+    title: Snapchat paid Reggie Brown 157.5 million dollars to settle his lawsuit
+    by: TechCrunch
+    url: https://techcrunch.com/2017/02/02/snapchat-reggie-brown/
+    licence: Copyright TechCrunch
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ohada-llc
+    title: Cameroon simplifies the formalities for setting up limited liability companies
+    by: OHADA.com
+    url: https://www.ohada.com/actualite/3264/creation-of-companies-cameroon-simplifies-the-formalities-for-setting-up-llcs.html?langue=en
+    licence: Copyright OHADA.com
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ohada-forms
+    title: SARL and SA under OHADA law in Cameroon, capital and governance compared
+    by: LeFisk
+    url: https://lefisk.cm/blog/difference-sarl-sa-cameroun-ohada-2026-comparatif-capital-gouvernance
+    licence: Copyright the publisher
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ohada-entreprenant
+    title: L'OHADA et le MINPMEESA s'engagent en faveur de l'opérationnalisation du statut de l'entreprenant
+    by: OHADA.com
+    url: https://www.ohada.com/actualite/8465/lohada-et-le-minpmeesa-sengagent-en-faveur-de-loperationnalisation-du-statut-de-lentreprenant.html?langue=en
+    licence: Copyright OHADA.com
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cameroon-cfce
+    title: CFCE Cameroun, adresses, contacts, procédure et coûts
+    by: LeFisk
+    url: https://lefisk.cm/blog/cfce-cameroun-adresses-contacts-procedure-couts
+    licence: Copyright the publisher
+    use: consulted
+    accessed: "2026-12-30"
+  - id: oapi-guide
+    title: A guide to OAPI, what you need to know
+    by: World Trademark Review
+    url: https://www.worldtrademarkreview.com/guide-oapi-what-you-need-know
+    licence: Copyright the publisher
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cameroon-consumer-law
+    title: Loi-cadre no. 2011/012 du 6 mai 2011 portant protection du consommateur au Cameroun
+    by: Republic of Cameroon
+    url: https://www.art.cm/sites/default/files/documents/loi_cadre_2011_012_06052011_protect_conso.pdf
+    licence: Official legal text
+    use: consulted
+    accessed: "2026-12-30"
+  - id: theranos-doj
+    title: U.S. v. Elizabeth Holmes, et al.
+    by: US Attorney's Office, Northern District of California
+    url: https://www.justice.gov/usao-ndca/us-v-elizabeth-holmes-et-al
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: startup-genome
+    title: A Deep Dive into the Anatomy of Premature Scaling
+    by: Startup Genome
+    url: https://startupgenome.com/insights/a-deep-dive-into-the-anatomy-of-premature-scaling
+    licence: Copyright Startup Genome
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cb-insights
+    title: The top reasons startups fail
+    by: CB Insights
+    url: https://www.cbinsights.com/research/startup-failure-reasons-top
+    licence: Copyright CB Insights
+    use: consulted
+    accessed: "2026-12-30"
+  - id: webvan-cnn
+    title: Webvan shuts down
+    by: CNNMoney
+    url: https://money.cnn.com/2001/07/09/technology/webvan/
+    licence: Copyright CNN
+    use: consulted
+    accessed: "2026-12-30"
+  - id: webvan-tidbits
+    title: Where Webvan went wrong
+    by: TidBITS
+    url: https://tidbits.com/2001/07/16/where-webvan-went-wrong/
+    licence: Copyright TidBITS
+    use: consulted
+    accessed: "2026-12-30"

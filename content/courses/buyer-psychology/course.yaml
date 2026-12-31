@@ -1,0 +1,692 @@
+code: MKT 110
+title: Buyer and Customer Psychology
+school: marketing
+discipline: Consumer behaviour
+level: Introductory
+motif: keyhole
+summary: "How people notice, judge, choose and come back, and how to use that knowledge honestly, with research evidence and a running case from a water filter business in Edéa."
+
+description:
+  - "Every sale depends on what happens in a buyer's mind and home: whether a message is noticed, what a name brings to mind, how a price is judged, whom the household listens to and whether the thing is still in use a month later. This course sets out what research in psychology and marketing says about each of these, including where the evidence is weaker or more disputed than popular accounts suggest. It moves from needs and motives through attention, learning, attitudes, decision rules, price, the design of choices, social influence, emotion and trust, the buying journey, sales conversations and organisational buyers, to research methods and the limits of honest persuasion."
+  - "A single case runs through the course. Sanaga Filters is a small firm in Edéa that sells ceramic water filters to households, teachers, traders and a school. The firm, its people and its figures are invented so that each idea can be applied to the same situation. Research findings are attributed to their sources, two short Python programs show calculations with their printed results, and the final project asks you to study real buyers and redesign one offer without misleading anyone."
+
+prerequisites:
+  - "No earlier study of marketing or psychology is needed."
+  - "Arithmetic with percentages and sums of money. The short Python programs can be read without running them, since each one shows its output."
+  - "Willingness to listen to real buyers and to treat what they tell you with care."
+
+outcomes:
+  - "Explain what moves a particular buyer, from need and motive to the rules used to compare options."
+  - "Design messages and offers that are noticed, understood and remembered."
+  - "Predict how price presentation, defaults and the set of options are likely to affect choice, and judge how strong the evidence is."
+  - "Identify the people and groups that influence a household or organisational purchase."
+  - "Reduce a buyer's perceived risk and earn trust through conduct, warranties and truthful claims."
+  - "Study buyers with interviews, observation, surveys and fair comparisons, and report the uncertainty of the results."
+  - "Tell persuasion from deception and manipulation, and apply marketing codes and consumer law to a real offer."
+
+project:
+  title: Study a buying decision and redesign one offer honestly
+  hours: 30
+  brief: |
+    Choose a product or service sold to people you can reach, with the seller's permission where there is one. Speak with at
+    least five people who bought it and two who considered it and did not, asking about what they did and not what they might
+    do. Watch at least one point where it is sold or used. From this, describe how the decision is made: the need, the options
+    considered, the rules used to compare them, the risks felt and who else takes part.
+
+    Then redesign one element, such as a message, the way a price is shown, the set of options or what happens after the sale.
+    Explain the reasoning, test the change in a small and fair way, and review it for honesty before anyone outside the study
+    sees it. Tell participants who you are and what you will do with their answers, and accept a refusal.
+  deliverables:
+    - "Interview and observation notes, with names removed and each person's consent recorded."
+    - "A one-page map of the decision: need, options considered, rules of comparison, risks and the people involved."
+    - "The original and redesigned element side by side, with the reasoning and the evidence behind it."
+    - "The result of a test with its numbers and its limits, stated plainly."
+    - "An honesty review that applies the three questions of the final chapter and the duties of the marketing code."
+  rubric:
+    - criterion: "Evidence about buyers"
+      weight: 30
+      excellent: "Notes rest on real people and events, include some who did not buy and separate what was seen and heard from what was inferred."
+    - criterion: "Use of theory"
+      weight: 30
+      excellent: "The ideas chosen fit the evidence, are applied correctly and have their limits stated."
+    - criterion: "Redesign and test"
+      weight: 20
+      excellent: "The change is specific, the test is fair and the result is reported with its uncertainty."
+    - criterion: "Honesty and care"
+      weight: 20
+      excellent: "Participants are treated properly and every claim in the redesign is true, supported and easy to understand."
+
+exam:
+  - q: "A household keeps buying the same cooking oil without comparing others. Which is the most reasonable explanation?"
+    options:
+      - "Comparing takes effort, and a satisfactory habit saves it."
+      - "They are unable to compare prices."
+      - "They have no preferences at all."
+      - "The seller has removed their choice."
+    answer: 0
+    why: "Search has a cost, so keeping a choice that is good enough can be sensible."
+  - q: "Parents say they buy a filter to protect their children, while traders say they buy it to save time and fuel. What follows for the seller?"
+    options:
+      - "Only the trader's reason is genuine."
+      - "The same product can serve different motives, so what is emphasised should differ."
+      - "The product must be redesigned for parents."
+      - "Motives do not affect what is bought."
+    answer: 1
+    why: "One product can meet different needs, and each group judges it by its own."
+  - q: "A maker shrinks a bar of soap by a small amount, expecting that shoppers will not notice. On which idea is it relying, and what is wrong?"
+    options:
+      - "The compromise effect, to make the bar look moderate."
+      - "Mere exposure, to make shoppers like the bar more."
+      - "The difference threshold, to take something the buyer would care about without their noticing."
+      - "Operant conditioning, to reward repeat purchase."
+    answer: 2
+    why: "The change is designed to stay below what buyers can detect, although it affects what they receive."
+  - q: "A new firm wants its poster to be seen by people who have never heard of it. Which approach is most promising?"
+    options:
+      - "A full page of small text about the company."
+      - "As many colours and messages as will fit."
+      - "A poster placed where nobody is thinking about the need."
+      - "One clear image and a few words, placed where the need is already on people's minds."
+    answer: 3
+    why: "Contrast and relevance to a current goal help a message through selective attention."
+  - q: "Which of these puts a retrieval cue at the moment it will be needed?"
+    options:
+      - "A dated label with the seller's number inside the lid of the unit."
+      - "A long leaflet handed over at the market."
+      - "A radio advertisement heard once a year ago."
+      - "The colour of the seller's shirt on the day of sale."
+    answer: 0
+    why: "The label is seen when the element is being checked or replaced."
+  - q: "Households agree that filters are a good idea, but many expect their elders to disapprove. Which part of planned behaviour should the seller address?"
+    options:
+      - "Perceived behavioural control."
+      - "Past behaviour."
+      - "Attitude towards water."
+      - "Subjective norm."
+    answer: 3
+    why: "The obstacle is what people who matter are thought to expect."
+  - q: "A trader glances at a poster while serving customers. What is most likely to shape any change in her attitude?"
+    options:
+      - "A detailed comparison of laboratory results."
+      - "The order of the technical specifications."
+      - "A long explanation of the warranty terms."
+      - "A simple cue such as a familiar face or colour."
+    answer: 3
+    why: "With little attention to spare, persuasion tends to run through cues rather than arguments."
+  - q: "A household scores one method highest overall but rejects it because it falls below their minimum for safety. Which rule did they apply?"
+    options:
+      - "Weighted additive."
+      - "Conjunctive."
+      - "Mere exposure."
+      - "Lexicographic on price."
+    answer: 1
+    why: "A conjunctive rule rejects any option that fails a minimum, whatever its other merits."
+  - q: "A seller places an imported unit at 45,000 francs beside a local one at 18,000. Which effect is she most likely to produce?"
+    options:
+      - "The higher figure acts as an anchor that makes the lower one seem cheaper."
+      - "Buyers will think both units cost the same."
+      - "The local unit will be judged as expensive."
+      - "Buyers will stop comparing altogether."
+    answer: 0
+    why: "A starting figure in view shifts the judgment of the next one."
+  - q: "A filter costs 18,000 francs, with no other costs in the first year, and boiling costs 2,500 francs a month. In which month does the total spent on boiling first reach the price of the filter?"
+    options:
+      - "The third."
+      - "The twelfth."
+      - "The eighth."
+      - "The twenty-fourth."
+    answer: 2
+    why: "After seven months boiling has cost 17,500 francs and after eight 20,000."
+  - q: "Which change is most likely to raise perceived value without lowering the price?"
+    options:
+      - "Stocking spare parts and giving a written warranty that reduce the buyer's risk."
+      - "Adding a fee for setting the unit up."
+      - "Printing the price in smaller type."
+      - "Removing the instructions."
+    answer: 0
+    why: "Lowering the risk and effort a buyer gives up raises value."
+  - q: "A reminder to replace the element is agreed at the sale, costs nothing and stops with one message. Why is this default defensible?"
+    options:
+      - "Because it serves most buyers, they know about it and it is easy to change."
+      - "Because it charges the buyer automatically."
+      - "Because most defaults are never noticed."
+      - "Because the buyer cannot turn it off."
+    answer: 0
+    why: "Openness, ease of change and the buyer's own interest are what justify a default."
+  - q: "Which situation most favours choice overload, according to the review by Chernev and colleagues?"
+    options:
+      - "A choice between identical items at the same price."
+      - "An expert choosing between two familiar items."
+      - "A buyer who knows exactly which model she wants."
+      - "A first-time buyer facing many options that differ in several ways and wanting to decide quickly."
+    answer: 3
+    why: "A complex set, a hard task, unclear preferences and a wish to save effort all raise the risk."
+  - q: "A new buyer follows the district nurse because she assumes the nurse knows about safe water. Which kind of influence is this?"
+    options:
+      - "Normative."
+      - "Informational."
+      - "Peak-end."
+      - "Reactance."
+    answer: 1
+    why: "The nurse's behaviour is treated as evidence about what is sound."
+  - q: "A seller says most households on a street use the filter when only two do. What is wrong?"
+    options:
+      - "Nothing, since it encourages a healthy choice."
+      - "It is a false statement of what others do, and neighbours can find it out."
+      - "Descriptive norms never influence anyone."
+      - "The number should have been given as a percentage."
+    answer: 1
+    why: "Social evidence is honest only when it is true."
+  - q: "Which addition makes a warning about unsafe water both more helpful and more likely to lead to action?"
+    options:
+      - "A larger photograph of illness."
+      - "A statement that nothing can be done."
+      - "A clear step the family can take and an honest account of what it does."
+      - "A deadline that has been invented."
+    answer: 2
+    why: "Fear appeals work better when they show an effective action that the person can carry out."
+  - q: "Why can a warranty persuade a buyer who cannot judge quality for herself?"
+    options:
+      - "A seller expecting many failures could not afford to honour it, so it is informative if she believes it will be kept."
+      - "A warranty changes how well the product is made."
+      - "Buyers never read warranties, so they assume the best."
+      - "The law guarantees that every warranty is honoured."
+    answer: 0
+    why: "Its value as a signal rests on its cost to a seller of poor goods and on the seller being trusted."
+  - q: "A seller promises a full bucket in an hour and the unit delivers a third of that. What is the likely result?"
+    options:
+      - "Delight, because any water is welcome."
+      - "No effect, because satisfaction depends only on price."
+      - "Disappointment, because experience falls well short of expectation."
+      - "Stronger loyalty, because of the effort already made."
+    answer: 2
+    why: "Satisfaction reflects how experience compares with what was expected."
+  - q: "A household feels uneasy just after buying. Which action helps without manipulating them?"
+    options:
+      - "Telling them it is too late to change their minds."
+      - "A visit to check that the unit works and to answer questions truthfully."
+      - "Sending only advertisements for other products."
+      - "Avoiding them until the doubt passes."
+    answer: 1
+    why: "Accurate reassurance and help with problems reduce doubt that has a basis and doubt that does not."
+  - q: "A 'free water survey' turns out to be a sales pitch. Why is this an unfair small first step?"
+    options:
+      - "Small requests never lead to larger ones."
+      - "Surveys are forbidden by every law."
+      - "The visit should have been longer."
+      - "The first request hid its purpose, so the person did not knowingly agree to what followed."
+    answer: 3
+    why: "A step is fair when the person understands what it is and where it may lead."
+  - q: "Why is \"Would you buy this if it cost 10,000 francs?\" a weak research question?"
+    options:
+      - "It mentions money, which research must never do."
+      - "It is too long for a survey."
+      - "It asks about a hypothetical act, which answers predict poorly."
+      - "It can only be answered by experts."
+    answer: 2
+    why: "What people say they would do often differs from what they do."
+  - q: "What does tossing a coin to decide which offer each household receives achieve?"
+    options:
+      - "It guarantees that the new offer wins."
+      - "It makes a small sample as good as a large one."
+      - "It removes the need to record sales."
+      - "It spreads other differences between the two groups by chance."
+    answer: 3
+    why: "Chance assignment keeps the seller's hunches and the setting from being mixed up with the offer."
+  - q: "A seller stops a test on the first day that the new offer is ahead. Why is the result doubtful?"
+    options:
+      - "Stopping when the figures look good makes a chance lead far more likely to be reported."
+      - "The old offer should have been dropped first."
+      - "One day is always too long."
+      - "Sales figures cannot be compared."
+    answer: 0
+    why: "Choosing the moment to stop by looking at the result inflates false successes."
+  - q: "When is it unacceptable to add a third option that makes another look better?"
+    options:
+      - "When the third option is in stock."
+      - "When it is a real product that some buyers need."
+      - "When it serves no buyer and exists only to steer the choice."
+      - "When its price is clearly shown."
+    answer: 2
+    why: "An option designed only to mislead fails the test of surviving disclosure."
+  - q: "A firm finds that a claim in a leaflet is wrong after two hundred copies have gone out. What should it do first?"
+    options:
+      - "Wait to see whether anyone complains."
+      - "Stop using the claim and tell those affected what is true, starting with anyone whose health could be at risk."
+      - "Print the same claim in smaller type."
+      - "Blame the printer and carry on."
+    answer: 1
+    why: "Speed and candour limit the harm done by a false belief."
+
+resources:
+  - title: "The riddle of experience vs. memory"
+    url: "https://www.ted.com/talks/daniel_kahneman_the_riddle_of_experience_vs_memory"
+    by: "Daniel Kahneman, TED 2010"
+    kind: Video
+    note: "A short lecture on the difference between the experience a person lives through and the memory they keep."
+  - title: "Principles of Marketing"
+    url: "https://openstax.org/books/principles-marketing/pages/preface"
+    by: "OpenStax"
+    kind: Book
+    note: "A free, openly licensed textbook. Chapter 3 covers consumer buying behaviour and chapter 4 business buying."
+  - title: "Marketing Management: Analytics, Frameworks, and Applications (15.810), readings"
+    url: "https://ocw.mit.edu/courses/15-810-marketing-management-analytics-frameworks-and-applications-fall-2015/resources/readings"
+    by: "MIT OpenCourseWare"
+    kind: Course
+    note: "The reading list of a graduate marketing course, useful for placing buyer behaviour within marketing decisions."
+  - title: "ICC Advertising and Marketing Communications Code"
+    url: "https://iccwbo.org/wp-content/uploads/sites/3/2024/09/ICC_2024_MarketingCode_2024.pdf"
+    by: "International Chamber of Commerce"
+    kind: Reference
+    note: "The full text of the self-regulatory code discussed in the final chapter."
+  - title: "Ceramic filtration"
+    url: "https://www.cdc.gov/ncezid/dfwed/PDFs/Ceramic_2011-final-508c.pdf"
+    by: "US Centers for Disease Control and Prevention"
+    kind: Reading
+    note: "A two-page account of what household ceramic filters do and do not do."
+  - title: "Bringing Dark Patterns to Light"
+    url: "https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf"
+    by: "Federal Trade Commission staff report"
+    kind: Reading
+    note: "Many illustrated examples of designs that steer people against their interests."
+
+sources:
+  - id: simon-1955
+    title: "A Behavioral Model of Rational Choice"
+    by: "Herbert A. Simon, Quarterly Journal of Economics"
+    url: "https://doi.org/10.2307/1884852"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: kahneman-2011
+    title: "Thinking, Fast and Slow"
+    by: "Daniel Kahneman, Penguin"
+    url: "https://www.penguin.co.uk/books/56314/thinking-fast-and-slow-by-kahneman-daniel/9780141033570"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: openstax-factors
+    title: "Principles of Marketing, 3.2: Factors That Influence Consumer Buying Behavior"
+    by: "OpenStax"
+    url: "https://openstax.org/books/principles-marketing/pages/3-2-factors-that-influence-consumer-buying-behavior"
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: openstax-process
+    title: "Principles of Marketing, 3.3: The Consumer Purchasing Decision Process"
+    by: "OpenStax"
+    url: "https://openstax.org/books/principles-marketing/pages/3-3-the-consumer-purchasing-decision-process"
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: openstax-ch3
+    title: "Principles of Marketing, chapter 3 summary"
+    by: "OpenStax"
+    url: "https://openstax.org/books/principles-marketing/pages/3-chapter-summary"
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: openstax-adoption
+    title: "Principles of Marketing, 10.5: Stages in the Consumer Adoption Process for New Products"
+    by: "OpenStax"
+    url: "https://openstax.org/books/principles-marketing/pages/10-5-stages-in-the-consumer-adoption-process-for-new-products"
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: openstax-sensation
+    title: "Psychology 2e, 5.1: Sensation versus Perception"
+    by: "OpenStax"
+    url: "https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception"
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: openstax-learning
+    title: "Psychology, chapter 6 summary: Learning"
+    by: "OpenStax"
+    url: "https://openstax.org/books/psychology/pages/6-summary"
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: openstax-attitudes
+    title: "Psychology, 12.3: Attitudes and Persuasion"
+    by: "OpenStax"
+    url: "https://openstax.org/books/psychology/pages/12-3-attitudes-and-persuasion"
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: openstax-conformity
+    title: "Psychology 2e, 12.4: Conformity, Compliance, and Obedience"
+    by: "OpenStax"
+    url: "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience"
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: openstax-proportions
+    title: "Introductory Statistics 2e, 10.3: Comparing Two Independent Population Proportions"
+    by: "OpenStax"
+    url: "https://openstax.org/books/introductory-statistics-2e/pages/10-3-comparing-two-independent-population-proportions"
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: nisbett-wilson-1977
+    title: "Telling More Than We Can Know: Verbal Reports on Mental Processes"
+    by: "Richard E. Nisbett and Timothy DeCamp Wilson, Psychological Review"
+    url: "https://www3.nd.edu/~ghaeffel/Nisbett&Wilson(1977).pdf"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: dellavigna-linos-2022
+    title: "RCTs to Scale: Comprehensive Evidence from Two Nudge Units"
+    by: "Stefano DellaVigna and Elizabeth Linos, Econometrica"
+    url: "https://www.econometricsociety.org/publications/econometrica/2022/01/01/rcts-scale-comprehensive-evidence-two-nudge-units"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: wahba-1976
+    title: "Maslow Reconsidered: A Review of Research on the Need Hierarchy Theory"
+    by: "Mahmoud A. Wahba and Lawrence G. Bridwell, Organizational Behavior and Human Performance"
+    url: "https://doi.org/10.1016/0030-5073(76)90038-6"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: ryan-deci-2000
+    title: "Self-Determination Theory and the Facilitation of Intrinsic Motivation, Social Development, and Well-Being"
+    by: "Richard M. Ryan and Edward L. Deci, American Psychologist"
+    url: "https://pubmed.ncbi.nlm.nih.gov/11392867/"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: christensen-hbswk
+    title: "Clay Christensen's Milkshake Marketing"
+    by: "Harvard Business School Working Knowledge"
+    url: "https://www.library.hbs.edu/working-knowledge/clay-christensens-milkshake-marketing"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: simons-chabris-1999
+    title: "Gorillas in Our Midst: Sustained Inattentional Blindness for Dynamic Events"
+    by: "Daniel J. Simons and Christopher F. Chabris, Perception"
+    url: "https://journals.sagepub.com/doi/10.1068/p281059"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: cowan-2001
+    title: "The Magical Number 4 in Short-Term Memory: A Reconsideration of Mental Storage Capacity"
+    by: "Nelson Cowan, Behavioral and Brain Sciences"
+    url: "https://pubmed.ncbi.nlm.nih.gov/11515286/"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: plassmann-2008
+    title: "Marketing Actions Can Modulate Neural Representations of Experienced Pleasantness"
+    by: "Hilke Plassmann, John O'Doherty, Baba Shiv and Antonio Rangel, PNAS"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2242704"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: zajonc-1968
+    title: "Attitudinal Effects of Mere Exposure"
+    by: "Robert B. Zajonc, Journal of Personality and Social Psychology"
+    url: "https://doi.org/10.1037/h0025848"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: keller-1993
+    title: "Conceptualizing, Measuring, and Managing Customer-Based Brand Equity"
+    by: "Kevin Lane Keller, Journal of Marketing"
+    url: "https://www.gsb.stanford.edu/faculty-research/working-papers/conceptualizing-measuring-managing-customer-based-brand-equity"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: ajzen-1991
+    title: "The Theory of Planned Behavior"
+    by: "Icek Ajzen, Organizational Behavior and Human Decision Processes"
+    url: "https://doi.org/10.1016/0749-5978(91)90020-T"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: petty-cacioppo-1986
+    title: "The Elaboration Likelihood Model of Persuasion"
+    by: "Richard E. Petty and John T. Cacioppo, in Communication and Persuasion, Springer"
+    url: "https://doi.org/10.1007/978-1-4612-4964-1_1"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: tversky-1972
+    title: "Elimination by Aspects: A Theory of Choice"
+    by: "Amos Tversky, Psychological Review"
+    url: "https://doi.org/10.1037/h0032955"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: tversky-kahneman-1974
+    title: "Judgment under Uncertainty: Heuristics and Biases"
+    by: "Amos Tversky and Daniel Kahneman, Science"
+    url: "https://doi.org/10.1126/science.185.4157.1124"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: kahneman-tversky-1979
+    title: "Prospect Theory: An Analysis of Decision under Risk"
+    by: "Daniel Kahneman and Amos Tversky, Econometrica"
+    url: "https://www.econometricsociety.org/publications/econometrica/1979/03/01/prospect-theory-analysis-decision-under-risk"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: tversky-kahneman-1981
+    title: "The Framing of Decisions and the Psychology of Choice"
+    by: "Amos Tversky and Daniel Kahneman, Science"
+    url: "https://doi.org/10.1126/science.7455683"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: thaler-1985
+    title: "Mental Accounting and Consumer Choice"
+    by: "Richard Thaler, Marketing Science"
+    url: "https://doi.org/10.1287/mksc.4.3.199"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: gal-rucker-2018
+    title: "The Loss of Loss Aversion: Will It Loom Larger Than Its Gain?"
+    by: "David Gal and Derek D. Rucker, Journal of Consumer Psychology"
+    url: "https://doi.org/10.1002/jcpy.1047"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: thomas-morwitz-2005
+    title: "Penny Wise and Pound Foolish: The Left-Digit Effect in Price Cognition"
+    by: "Manoj Thomas and Vicki Morwitz, Journal of Consumer Research"
+    url: "https://doi.org/10.1086/429600"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: johnson-goldstein-2003
+    title: "Do Defaults Save Lives?"
+    by: "Eric J. Johnson and Daniel Goldstein, Science"
+    url: "https://doi.org/10.1126/science.1091721"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: iyengar-lepper-2000
+    title: "When Choice Is Demotivating: Can One Desire Too Much of a Good Thing?"
+    by: "Sheena S. Iyengar and Mark R. Lepper, Journal of Personality and Social Psychology"
+    url: "https://faculty.washington.edu/jdb/345/345%20Articles/Iyengar%20&%20Lepper%20(2000).pdf"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: scheibehenne-2010
+    title: "Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload"
+    by: "Benjamin Scheibehenne, Rainer Greifeneder and Peter M. Todd, Journal of Consumer Research"
+    url: "https://edoc.unibas.ch/48789"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: chernev-2015
+    title: "Choice Overload: A Conceptual Review and Meta-Analysis"
+    by: "Alexander Chernev, Ulf Böckenholt and Joseph Goodman, Journal of Consumer Psychology"
+    url: "https://doi.org/10.1016/j.jcps.2014.08.002"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: huber-1982
+    title: "Adding Asymmetrically Dominated Alternatives: Violations of Regularity and the Similarity Hypothesis"
+    by: "Joel Huber, John W. Payne and Christopher Puto, Journal of Consumer Research"
+    url: "https://doi.org/10.1086/208899"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: simonson-1989
+    title: "Choice Based on Reasons: The Case of Attraction and Compromise Effects"
+    by: "Itamar Simonson, Journal of Consumer Research"
+    url: "https://doi.org/10.1086/209205"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: frederick-2014
+    title: "The Limits of Attraction"
+    by: "Shane Frederick, Leonard Lee and Ernest Baskin, Journal of Marketing Research"
+    url: "https://doi.org/10.1509/jmr.12.0061"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: goldstein-2008
+    title: "A Room with a Viewpoint: Using Social Norms to Motivate Environmental Conservation in Hotels"
+    by: "Noah J. Goldstein, Robert B. Cialdini and Vladas Griskevicius, Journal of Consumer Research"
+    url: "https://doi.org/10.1086/586910"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: bohner-2014
+    title: "A Room with a Viewpoint Revisited: Descriptive Norms and Hotel Guests' Towel Reuse Behavior"
+    by: "Gerd Bohner and Lena E. Schlüter, PLOS ONE"
+    url: "https://doi.org/10.1371/journal.pone.0104086"
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: bearden-etzel-1982
+    title: "Reference Group Influence on Product and Brand Purchase Decisions"
+    by: "William O. Bearden and Michael J. Etzel, Journal of Consumer Research"
+    url: "https://doi.org/10.1086/208911"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: slovic-2007
+    title: "The Affect Heuristic"
+    by: "Paul Slovic, Melissa L. Finucane, Ellen Peters and Donald G. MacGregor, European Journal of Operational Research"
+    url: "https://doi.org/10.1016/j.ejor.2005.04.006"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: mayer-1995
+    title: "An Integrative Model of Organizational Trust"
+    by: "Roger C. Mayer, James H. Davis and F. David Schoorman, Academy of Management Review"
+    url: "https://doi.org/10.2307/258792"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: tannenbaum-2015
+    title: "Appealing to Fear: A Meta-Analysis of Fear Appeal Effectiveness and Theories"
+    by: "Melanie B. Tannenbaum and colleagues, Psychological Bulletin"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5789790"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: cdc-ceramic
+    title: "Ceramic Filtration"
+    by: "US Centers for Disease Control and Prevention"
+    url: "https://www.cdc.gov/ncezid/dfwed/PDFs/Ceramic_2011-final-508c.pdf"
+    licence: "public domain (US government work)"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: who-hwts
+    title: "Products evaluated, International Scheme to Evaluate Household Water Treatment Technologies"
+    by: "World Health Organization"
+    url: "https://www.who.int/tools/international-scheme-to-evaluate-household-water-treatment-technologies/products-evaluated"
+    licence: "WHO terms of use"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: oliver-1980
+    title: "A Cognitive Model of the Antecedents and Consequences of Satisfaction Decisions"
+    by: "Richard L. Oliver, Journal of Marketing Research"
+    url: "https://doi.org/10.1177/002224378001700405"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: kahneman-ted
+    title: "The Riddle of Experience vs. Memory"
+    by: "Daniel Kahneman, TED"
+    url: "https://www.ted.com/talks/daniel_kahneman_the_riddle_of_experience_vs_memory"
+    licence: "TED terms of use"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: wood-neal-2009
+    title: "The Habitual Consumer"
+    by: "Wendy Wood and David T. Neal, Journal of Consumer Psychology"
+    url: "https://econbiz.de/Record/the-habitual-consumer-wood-wendy/10003936175"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: spiro-weitz-1990
+    title: "Adaptive Selling: Conceptualization, Measurement, and Nomological Validity"
+    by: "Rosann L. Spiro and Barton A. Weitz, Journal of Marketing Research"
+    url: "https://doi.org/10.2307/3172551"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: freedman-fraser-1966
+    title: "Compliance without Pressure: The Foot-in-the-Door Technique"
+    by: "Jonathan L. Freedman and Scott C. Fraser, Journal of Personality and Social Psychology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/5969145/"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: webster-wind-1972
+    title: "A General Model for Understanding Organizational Buying Behavior"
+    by: "Frederick E. Webster Jr. and Yoram Wind, Journal of Marketing"
+    url: "https://doi.org/10.2307/1250972"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: iccesomar
+    title: "ICC/ESOMAR International Code on Market, Opinion and Social Research and Data Analytics"
+    by: "International Chamber of Commerce and ESOMAR"
+    url: "https://iccwbo.org/publication/iccesomar-international-code-market-opinion-social-research-data-analytics/"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: cameroon-law-2024
+    title: "Data protection in Cameroon, on Law No. 2024/017"
+    by: "DLA Piper"
+    url: "https://www.dlapiperdataprotection.com/?c=CM&t=law"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: icc-marketing-code
+    title: "ICC Advertising and Marketing Communications Code"
+    by: "International Chamber of Commerce"
+    url: "https://iccwbo.org/wp-content/uploads/sites/3/2024/09/ICC_2024_MarketingCode_2024.pdf"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: ftc-2022
+    title: "Bringing Dark Patterns to Light"
+    by: "Federal Trade Commission staff"
+    url: "https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf"
+    licence: "public domain (US government work)"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: oecd-2022
+    title: "Dark Commercial Patterns"
+    by: "Organisation for Economic Co-operation and Development, Digital Economy Papers"
+    url: "https://doi.org/10.1787/44f5e846-en"
+    licence: "OECD terms of use"
+    use: consulted
+    accessed: "2026-12-31"
+  - id: cm-law-2011
+    title: "Loi-cadre n° 2011/012 du 6 mai 2011 portant protection du consommateur au Cameroun"
+    by: "Republic of Cameroon, published by the Telecommunications Regulatory Board"
+    url: "https://www.art.cm/sites/default/files/documents/loi_cadre_2011_012_06052011_protect_conso.pdf"
+    licence: "official text"
+    use: consulted
+    accessed: "2026-12-31"

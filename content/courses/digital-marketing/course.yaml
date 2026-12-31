@@ -1,0 +1,632 @@
+code: MKT 101
+title: Digital Marketing
+school: marketing
+discipline: Marketing
+level: Introductory
+motif: broadcast
+summary: Understand customers, position an offer, build the channels that reach them and measure what marketing actually causes.
+
+description:
+  - Digital channels make it easy to be busy and hard to know what works. This course starts with the marketing itself, who the customer is and why they would choose you, and then works through the channels that carry it, from websites, search and content to social media, email, messaging and paid advertising. Its running example is Nkam Coffee Roasters, an invented business in Douala, whose figures recur from chapter to chapter so that decisions can be checked against margin.
+  - The later chapters show how to tell what marketing caused from what it merely claims, and what duties come with holding personal data. Short programs check the arithmetic and cases from several countries show what has worked and what has gone wrong. Platforms, prices and laws change often, so check current terms and rules before relying on any of them.
+
+prerequisites:
+  - No marketing experience is needed.
+  - Comfort with arithmetic, percentages and simple tables. The short Python, SQL and HTML examples can be read without programming experience.
+  - A business to study, your own, one you know with the owner's permission or the running example.
+
+outcomes:
+  - Explain what marketing is for and map a customer journey to find where a business is losing people.
+  - Research customers through interviews, surveys and records, and choose a segment to serve with stated reasons.
+  - Position an offer against its alternatives and write clear, truthful messages supported by proof.
+  - Set objectives from churn, lifetime value and acquisition cost, and plan a budget with a stopping rule.
+  - Build pages that work on ordinary telephones and reach customers through search, content, social media and messaging.
+  - Run paid advertising within a limit set by margin and judge it by what it adds.
+  - Test changes with appropriate caution and handle personal data lawfully and ethically.
+
+project:
+  title: Plan, run and measure a small digital campaign
+  hours: 30
+  brief: |
+    Choose a product or service that real people buy: your own, one you know with the owner's written permission, or the
+    Nkam Coffee Roasters example. Speak with customers or potential customers, then write down who the campaign is for and
+    why they would choose this offer over what they do now.
+
+    Build or improve one landing page or message-based order process, and run a small campaign of at least three weeks
+    through one or two channels. Spend money only under a written cap agreed with the owner, collect only the personal data
+    you need and tell people what you will do with it. If you use the Nkam example, plan everything, spend nothing and test
+    the page and messages with people who know they are helping with an exercise.
+
+    Finish by reporting what happened, what you can and cannot conclude from it and what you would change next.
+  deliverables:
+    - A research note from at least five conversations, with a chosen segment and a positioning statement.
+    - A one-page plan with the diagnosis, objectives, budget cap, stopping rule and measures.
+    - The page or order process, checked against the common faults in Chapter 5, with a short privacy notice.
+    - The campaign materials, a content calendar and a record of what was posted, sent or spent.
+    - A results report that separates what was measured from what is inferred and recommends one change.
+  rubric:
+    - criterion: Understanding the customer
+      weight: 25
+      excellent: The research draws on real past behaviour, the segment is chosen for stated reasons and the message answers what customers said.
+    - criterion: Strategy and economics
+      weight: 20
+      excellent: The actions follow from the diagnosis, and margin, customer value and cost are calculated correctly with their assumptions visible.
+    - criterion: Execution and craft
+      weight: 25
+      excellent: The page and materials are clear, fast, accessible and consistent, and orders can be traced to their source.
+    - criterion: Measurement and honest conclusions
+      weight: 20
+      excellent: Results are set against the objectives, uncertainty is stated and no claim goes beyond the evidence.
+    - criterion: Privacy and ethics
+      weight: 10
+      excellent: Consent, data handling and claims meet the standards of Chapter 12.
+
+exam:
+  - q: "A roaster's advertisement brings many visitors to a product page that loads slowly and hides the price. What does this show?"
+    options:
+      - "A page cannot be improved once it is published"
+      - "Paid media should always replace owned media"
+      - "Paid media only works if the channels the business owns can receive the visitors it brings"
+      - "Earned media would repair the page"
+    answer: 2
+    why: "The advertisement can do its job while the page it leads to fails to take the order."
+  - q: "Which of these problems can promotion not solve?"
+    options:
+      - "Customers return parcels because the coffee arrives stale"
+      - "Few people have heard of a good product"
+      - "People do not know the new opening hours"
+      - "A seasonal gift box is about to go on sale"
+    answer: 0
+    why: "A fault in the product or delivery must be put right first, since more promotion only brings more people to it."
+  - q: "A seller asks 100 randomly chosen customers a question and 50 say yes. Roughly how uncertain is that share at the usual 95 per cent level?"
+    options:
+      - "About 1 point either way"
+      - "About 3 points either way"
+      - "There is no uncertainty, because 100 is a large round number"
+      - "About 10 points either way"
+    answer: 3
+    why: "1.96 times the square root of 0.5 times 0.5 divided by 100 is about 0.098, or 10 points."
+  - q: "A survey asks, 'Is our coffee tasty and affordable?' What is the main fault?"
+    options:
+      - "It is too short"
+      - "It names a definite period"
+      - "It asks about two things at once"
+      - "It uses words that are too neutral"
+    answer: 2
+    why: "Someone who finds the coffee tasty but expensive cannot answer it."
+  - q: "Which claim has the best chance of passing the three tests for a point of difference?"
+    options:
+      - "Every bag shows its roast date and arrives on the day you chose"
+      - "We are passionate about coffee"
+      - "Our coffee is served in a cup"
+      - "We are a coffee company"
+    answer: 0
+    why: "It matters to people who dislike running out, can be checked and depends on a process rivals would have to match."
+  - q: "A 250 g bag costs 3,500 francs and each cup uses 10 g. What does the coffee in one cup cost?"
+    options:
+      - "35 francs"
+      - "350 francs"
+      - "140 francs"
+      - "1,400 francs"
+    answer: 2
+    why: "The bag makes 25 cups, and 3,500 divided by 25 is 140 francs."
+  - q: "A business has 100 subscribers, loses 5 per cent of them each month and wins no new ones. About how many remain after two months?"
+    options:
+      - "About 90"
+      - "About 95"
+      - "About 80"
+      - "About 100"
+    answer: 0
+    why: "Each month keeps 95 per cent of the month before, and 100 times 0.95 times 0.95 is about 90."
+  - q: "A subscription brings 2,000 francs of margin a month and 4 per cent of subscribers cancel each month. On the simple model, what is a subscriber worth over their lifetime?"
+    options:
+      - "8,000 francs"
+      - "50,000 francs"
+      - "24,000 francs"
+      - "500,000 francs"
+    answer: 1
+    why: "The average lifetime is 1 divided by 0.04, or 25 months, and 25 times 2,000 is 50,000 francs."
+  - q: "Within what time should Largest Contentful Paint occur, by Google's target for a good experience?"
+    options:
+      - "Within 200 milliseconds"
+      - "Within 10 seconds"
+      - "Within 30 seconds"
+      - "Within 2.5 seconds"
+    answer: 3
+    why: "Google recommends that the main content appear within 2.5 seconds; 200 milliseconds is the target for responding to a tap."
+  - q: "Which change to a checkout is most likely to reduce abandonment?"
+    options:
+      - "Require an account before any order"
+      - "Reveal delivery fees only at the last step"
+      - "Show the total price early and allow an order without an account"
+      - "Ask for a date of birth and home town"
+    answer: 2
+    why: "Surprise costs and forced accounts are among the most reported reasons for giving up."
+  - q: "A shop wants a staff page that the public cannot open. What is the right measure?"
+    options:
+      - "Leave it out of the sitemap"
+      - "Add a rule to robots.txt and nothing more"
+      - "Require a password"
+      - "Give it an unusual title"
+    answer: 2
+    why: "Asking crawlers not to visit an address does not keep anyone else out; only access control does."
+  - q: "A page is shown often in search results but rarely clicked. What should be examined first?"
+    options:
+      - "Whether it has enough photographs of the owner"
+      - "Whether it has a countdown timer"
+      - "Whether the domain was registered recently"
+      - "Whether its title and description match what searchers want"
+    answer: 3
+    why: "Many impressions with few clicks suggest a weak title or a mismatch with the searcher's intent."
+  - q: "A roaster finds a good photograph online with no licence stated. What should it do?"
+    options:
+      - "Use its own picture, get permission or choose openly licensed material and follow the terms"
+      - "Use it after removing any watermark"
+      - "Use it for one week only"
+      - "Use it, since anything published on the web is free"
+    answer: 0
+    why: "Images belong to their makers, and use without permission or a licence can infringe copyright."
+  - q: "Many people see a guide in their feeds but very few open it. Which remedy fits best?"
+    options:
+      - "Make the guide twice as long"
+      - "Rewrite the headline or opening around the reader's question"
+      - "Stop sharing anything"
+      - "Add a countdown timer to the guide"
+    answer: 1
+    why: "When a piece is seen and not opened, the headline or first seconds are not giving people a reason."
+  - q: "A cheerful promotion is due to post on the morning after a serious disaster in the city. What is the sound choice?"
+    options:
+      - "Pause it and check the other scheduled posts"
+      - "Add the disaster's hashtag so that more people see it"
+      - "Post it, because a schedule must be kept"
+      - "Increase its advertising budget"
+    answer: 0
+    why: "Scheduled promotions can look callous during a tragedy, so pause them and read the moment."
+  - q: "Which partnership is most likely to help a neighbourhood coffee roaster honestly?"
+    options:
+      - "A creator who agrees to hide that the coffee was a gift"
+      - "A distant celebrity with a million followers who does not drink coffee"
+      - "An account that bought most of its followers"
+      - "A local baker with 3,000 engaged followers who uses the coffee and says so"
+    answer: 3
+    why: "Fit and real engagement matter more than numbers, and gifts must be disclosed."
+  - q: "A sender's campaign to 10,000 Gmail addresses draws 40 spam complaints. What does Google's guidance imply?"
+    options:
+      - "The rate is 0.04 per cent and needs no attention"
+      - "Complaints do not affect delivery"
+      - "The rate is 4 per cent, which is normal for marketing mail"
+      - "The rate is 0.4 per cent, above the 0.3 per cent level that should never be reached"
+    answer: 3
+    why: "40 divided by 10,000 is 0.4 per cent; Google advises staying below 0.1 per cent and never reaching 0.3 per cent."
+  - q: "One hundred randomly chosen customers get a reminder and another hundred do not; 46 and 38 of them order again. What is the soundest reading?"
+    options:
+      - "The reminder caused all 46 orders"
+      - "The reminder may help, but groups this small cannot rule out chance"
+      - "The comparison group was unnecessary"
+      - "The reminder reduced orders"
+    answer: 1
+    why: "The 95 per cent range for the difference includes both a small harm and a large benefit."
+  - q: "A shop can afford at most 8,000 francs to win a customer, and 4 per cent of clicks become customers. What is the most it can pay per click?"
+    options:
+      - "32 francs"
+      - "2,000 francs"
+      - "320 francs"
+      - "200,000 francs"
+    answer: 2
+    why: "Each click is worth 4 per cent of a customer, so 8,000 times 0.04 is 320 francs."
+  - q: "An advertisement draws many clicks, but few of those visitors order. Which part should be examined first?"
+    options:
+      - "The page and offer the advertisement leads to"
+      - "The number of impressions"
+      - "The colour of the packaging"
+      - "The date the advertising account was opened"
+    answer: 0
+    why: "A good click-through rate followed by poor conversion points to the page, the offer or a promise the page did not keep."
+  - q: "Orders rise from 40 to 58 in an advertised area and from 36 to 42 in a similar area without advertising. About how many extra orders might the advertising explain?"
+    options:
+      - "About 6"
+      - "About 12"
+      - "About 18"
+      - "About 58"
+    answer: 1
+    why: "The comparison suggests about 6 orders of growth would have happened anyway, leaving roughly 12, if the areas would otherwise have moved alike."
+  - q: "A customer asks for their details to be deleted, but invoices must be kept for tax. What should the business do?"
+    options:
+      - "Refuse the whole request"
+      - "Delete everything, including records the law requires"
+      - "Ignore the request until the next tax year"
+      - "Delete what is no longer needed, keep what the law requires and explain which and why"
+    answer: 3
+    why: "A right to deletion sits beside legal duties to keep certain records, and the customer should be told which applies."
+  - q: "Which describes valid consent for marketing messages?"
+    options:
+      - "A box already ticked when the form opens"
+      - "A clear, informed act for a stated purpose that can be withdrawn as easily as it was given"
+      - "Any purchase made at some time in the past"
+      - "Silence after a first message"
+    answer: 1
+    why: "Consent must be freely given, informed, specific and shown by a deliberate act."
+
+resources:
+  - title: "Growth, lecture 6 of How to Start a Startup"
+    url: https://www.youtube.com/watch?v=n_yHZ_vKjno
+    by: Alex Schultz, Stanford CS183B with Y Combinator
+    kind: Video
+    note: A growth leader at Facebook on retention and on the main online channels for reaching people; pair it with Chapters 4 and 10.
+  - title: Principles of Marketing
+    url: https://openstax.org/books/principles-marketing/pages/preface
+    by: OpenStax, Rice University
+    kind: Book
+    note: A free, openly licensed textbook that treats research, segmentation, positioning, pricing and promotion at greater length.
+  - title: Search Engine Optimization Starter Guide
+    url: https://developers.google.com/search/docs/fundamentals/seo-starter-guide
+    by: Google Search Central
+    kind: Reference
+    note: The search engine's own advice on making pages that can be found, to read with Chapter 6.
+  - title: Google Ads training on Skillshop
+    url: https://support.google.com/google-ads/answer/7539883
+    by: Google
+    kind: Course
+    note: Self-paced lessons on search, display and video advertising and on measurement within Google's system.
+  - title: Disclosures 101 for Social Media Influencers
+    url: https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers
+    by: United States Federal Trade Commission
+    kind: Reference
+    note: Plain guidance, with examples, on disclosing paid and gifted promotion.
+  - title: Evan's Awesome A/B Tools
+    url: https://www.evanmiller.org/ab-testing/
+    by: Evan Miller
+    kind: Practice
+    note: Free calculators for sample size and significance, for checking the figures in Chapter 11.
+
+sources:
+  - id: openstax-marketing
+    title: Principles of Marketing
+    by: OpenStax, Rice University
+    url: https://openstax.org/books/principles-marketing/pages/preface
+    licence: Creative Commons (OpenStax)
+    use: consulted
+    accessed: "2026-12-30"
+  - id: openstax-planning
+    title: "Principles of Marketing, section 2.1, developing a strategic plan"
+    by: OpenStax, Rice University
+    url: https://openstax.org/books/principles-marketing/pages/2-1-developing-a-strategic-plan
+    licence: Creative Commons (OpenStax)
+    use: consulted
+    accessed: "2026-12-30"
+  - id: datareportal-cm
+    title: "Digital 2027: Cameroon"
+    by: DataReportal
+    url: https://datareportal.com/reports/digital-2027-cameroon
+    licence: Copyright DataReportal
+    use: consulted
+    accessed: "2026-12-30"
+  - id: dominos-time
+    title: "Domino's new recipe, brutal truth in advertising"
+    by: TIME
+    url: https://time.com/archive/6907490/dominos-new-recipe-brutal-truth-in-advertising/
+    licence: Copyright TIME
+    use: consulted
+    accessed: "2026-12-30"
+  - id: dominos-cbs
+    title: "Domino's 4Q profit doubles on new recipe"
+    by: CBS News
+    url: https://www.cbsnews.com/news/dominos-4q-profit-doubles-on-new-recipe
+    licence: Copyright CBS News
+    use: consulted
+    accessed: "2026-12-30"
+  - id: milkshake-hbs
+    title: "Clay Christensen's milkshake marketing"
+    by: Harvard Business School Working Knowledge
+    url: https://www.library.hbs.edu/working-knowledge/clay-christensens-milkshake-marketing
+    licence: Copyright President and Fellows of Harvard College
+    use: consulted
+    accessed: "2026-12-30"
+  - id: milkshake-critique
+    title: Market segmentation is soured by milkshake marketing
+    by: Tony Ulwick, Strategyn
+    url: https://strategyn.com/2013/01/16/market-segmentation-is-soured-by-milkshake-marketing/
+    licence: Copyright Strategyn
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cameroon-data-law
+    title: Cameroon data protection law compliance
+    by: Lex Africa
+    url: https://lexafrica.com/2025/10/cameroon-data-protection-law-compliance/
+    licence: Copyright Lex Africa
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cameroon-dla
+    title: "Data protection laws of the world: Cameroon"
+    by: DLA Piper
+    url: https://www.dlapiperdataprotection.com/index.html?c=CM&t=law
+    licence: Copyright DLA Piper
+    use: consulted
+    accessed: "2026-12-30"
+  - id: avis-startribune
+    title: "Avis 'We try harder', most brilliant ad slogan of 20th century"
+    by: Star Tribune
+    url: https://www.startribune.com/avis-we-try-harder-most-brilliant-ad-slogan-of-20th-century/223173541/
+    licence: Copyright Star Tribune
+    use: consulted
+    accessed: "2026-12-30"
+  - id: avis-time
+    title: "Advertising: trying harder"
+    by: TIME
+    url: https://time.com/archive/6872138/advertising-trying-harder
+    licence: Copyright TIME
+    use: consulted
+    accessed: "2026-12-30"
+  - id: oapi
+    title: How the system operates
+    by: African Intellectual Property Organization (OAPI)
+    url: https://oapi.int/en/system-operation/
+    licence: Copyright OAPI
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rumelt-kernel
+    title: "Academy Bookshelf: Good Strategy, Bad Strategy"
+    by: NASA APPEL
+    url: https://appel.nasa.gov/2012/01/23/5-1_good_bad_strategy-html/
+    licence: NASA web content
+    use: consulted
+    accessed: "2026-12-30"
+  - id: airbnb-firstround
+    title: How design thinking transformed Airbnb from a failing startup to a billion dollar business
+    by: First Round Review
+    url: https://review.firstround.com/how-design-thinking-transformed-airbnb-from-failing-startup-to-billion-dollar-business/
+    licence: Copyright First Round Capital
+    use: consulted
+    accessed: "2026-12-30"
+  - id: skok-saas
+    title: SaaS Metrics 2.0
+    by: David Skok
+    url: https://www.forentrepreneurs.com/saas-metrics-2/
+    licence: Copyright David Skok
+    use: consulted
+    accessed: "2026-12-30"
+  - id: nngroup-reading
+    title: How users read on the web
+    by: Jakob Nielsen, Nielsen Norman Group
+    url: https://www.nngroup.com/articles/how-users-read-on-the-web/
+    licence: Copyright Nielsen Norman Group
+    use: consulted
+    accessed: "2026-12-30"
+  - id: baymard-checkout
+    title: Cart abandonment rate statistics
+    by: Baymard Institute
+    url: https://baymard.com/blog/cart-abandonment-rate
+    licence: Copyright Baymard Institute
+    use: consulted
+    accessed: "2026-12-30"
+  - id: google-cwv
+    title: Understanding Core Web Vitals and Google search results
+    by: Google Search Central
+    url: https://developers.google.com/search/docs/appearance/core-web-vitals
+    licence: CC BY 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: vodafone-lcp
+    title: "Vodafone: a 31% improvement in LCP increased sales by 8%"
+    by: web.dev
+    url: https://web.dev/case-studies/vodafone
+    licence: CC BY 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: wcag22
+    title: Web Content Accessibility Guidelines (WCAG) 2.2
+    by: World Wide Web Consortium
+    url: https://www.w3.org/TR/WCAG22/
+    licence: W3C Document License
+    use: consulted
+    accessed: "2026-12-30"
+  - id: google-how-search
+    title: In-depth guide to how Google Search works
+    by: Google Search Central
+    url: https://developers.google.com/search/docs/fundamentals/how-search-works
+    licence: CC BY 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: google-seo-starter
+    title: Search Engine Optimization Starter Guide
+    by: Google Search Central
+    url: https://developers.google.com/search/docs/fundamentals/seo-starter-guide
+    licence: CC BY 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: google-spam
+    title: Spam policies for Google web search
+    by: Google Search Central
+    url: https://developers.google.com/search/docs/essentials/spam-policies
+    licence: CC BY 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: google-local
+    title: Tips to improve your local ranking on Google
+    by: Google Business Profile Help
+    url: https://support.google.com/business/answer/7091
+    licence: Copyright Google
+    use: consulted
+    accessed: "2026-12-30"
+  - id: pew-ai-summaries
+    title: Google users are less likely to click on links when an AI summary appears in the results
+    by: Pew Research Center
+    url: https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/
+    licence: Copyright Pew Research Center
+    use: consulted
+    accessed: "2026-12-30"
+  - id: sel-penney-expose
+    title: New York Times exposes J.C. Penney link scheme that causes plummeting rankings in Google
+    by: Search Engine Land
+    url: https://searchengineland.com/new-york-times-exposes-j-c-penney-link-scheme-that-causes-plummeting-rankings-in-google-64529
+    licence: Copyright Search Engine Land
+    use: consulted
+    accessed: "2026-12-30"
+  - id: sel-penney-return
+    title: 90 days later, Google lets J.C. Penney out of timeout
+    by: Search Engine Land
+    url: https://searchengineland.com/90-days-later-google-lets-j-c-penney-out-of-timeout-78223
+    licence: Copyright Search Engine Land
+    use: consulted
+    accessed: "2026-12-30"
+  - id: furrow-drum
+    title: "John Deere, the original content marketer: how its magazine endures"
+    by: The Drum
+    url: https://www.thedrum.com/news/2018/05/24/john-deere-the-og-content-marketer-how-its-123-year-old-magazine-endures
+    licence: Copyright The Drum
+    use: consulted
+    accessed: "2026-12-30"
+  - id: google-helpful
+    title: "Creating helpful, reliable, people-first content"
+    by: Google Search Central
+    url: https://developers.google.com/search/docs/fundamentals/creating-helpful-content
+    licence: CC BY 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cc-licenses
+    title: About CC licenses
+    by: Creative Commons
+    url: https://creativecommons.org/share-your-work/cclicenses/
+    licence: CC BY 4.0
+    use: consulted
+    accessed: "2026-12-30"
+  - id: digiorno-news
+    title: "DiGiorno under fire after using #WhyIStayed hashtag to sell pizzas during Ray Rice scandal"
+    by: ABC7 News
+    url: https://abc7news.com/ray-rice-scandal-wife-janay-palmer/301149/
+    licence: Copyright ABC
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ftc-endorsements
+    title: "FTC's Endorsement Guides: what people are asking"
+    by: United States Federal Trade Commission
+    url: https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ftc-disclosures
+    title: Disclosures 101 for Social Media Influencers
+    by: United States Federal Trade Commission
+    url: https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: gmail-sender
+    title: Email sender guidelines
+    by: Google Workspace Admin Help
+    url: https://support.google.com/a/answer/81126
+    licence: Copyright Google
+    use: consulted
+    accessed: "2026-12-30"
+  - id: gmail-sender-faq
+    title: Email sender guidelines FAQ
+    by: Google Workspace Admin Help
+    url: https://support.google.com/a/answer/14229414
+    licence: Copyright Google
+    use: consulted
+    accessed: "2026-12-30"
+  - id: whatsapp-policy
+    title: WhatsApp Business messaging policy
+    by: WhatsApp
+    url: https://business.whatsapp.com/policy
+    licence: Copyright WhatsApp
+    use: consulted
+    accessed: "2026-12-30"
+  - id: apple-mpp
+    title: Use Mail Privacy Protection on iPhone
+    by: Apple Support
+    url: https://support.apple.com/guide/iphone/use-mail-privacy-protection-iphf084865c7/ios
+    licence: Copyright Apple
+    use: consulted
+    accessed: "2026-12-30"
+  - id: obama-email
+    title: "Obama campaign email testing, case study"
+    by: MarketingSherpa
+    url: https://marketingsherpa.com/article/case-study/obama-email-campaign-testing
+    licence: Copyright MarketingSherpa
+    use: consulted
+    accessed: "2026-12-30"
+  - id: planet49
+    title: "Court of Justice press release 125/19, storing cookies requires active consent"
+    by: Court of Justice of the European Union
+    url: https://curia.europa.eu/jcms/upload/docs/application/pdf/2019-10/cp190125en.pdf
+    licence: European Union, reuse with acknowledgement
+    use: consulted
+    accessed: "2026-12-30"
+  - id: google-auction
+    title: How the Google Ads auction works
+    by: Google Ads Help
+    url: https://support.google.com/google-ads/answer/6366577
+    licence: Copyright Google
+    use: consulted
+    accessed: "2026-12-30"
+  - id: google-ad-rank
+    title: About Ad Rank
+    by: Google Ads Help
+    url: https://support.google.com/google-ads/answer/1722122
+    licence: Copyright Google
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ebay-study
+    title: "Consumer heterogeneity and paid search effectiveness: a large scale field experiment (NBER working paper 20171)"
+    by: Thomas Blake, Chris Nosko and Steven Tadelis
+    url: https://www.nber.org/papers/w20171
+    licence: Copyright the authors
+    use: consulted
+    accessed: "2026-12-30"
+  - id: edmunds-study
+    title: An experiment to estimate the effectiveness of branded search ads
+    by: Lucio Coviello, Uri Gneezy and Lorenz Goette, VoxEU
+    url: https://cepr.org/voxeu/columns/experiment-estimate-effectiveness-branded-search-ads
+    licence: Copyright CEPR
+    use: consulted
+    accessed: "2026-12-30"
+  - id: uber-fraud
+    title: "Uber was swindled out of $100m in ad spend"
+    by: The Hustle
+    url: https://thehustle.co/01072021-uber-ad-spend
+    licence: Copyright The Hustle
+    use: consulted
+    accessed: "2026-12-30"
+  - id: obama-2008
+    title: How Obama raised $60 million by running a simple experiment
+    by: Dan Siroker, Optimizely
+    url: https://www.optimizely.com/insights/blog/how-obama-raised-60-million-by-running-a-simple-experiment
+    licence: Copyright Optimizely
+    use: consulted
+    accessed: "2026-12-30"
+  - id: evan-miller
+    title: How not to run an A/B test
+    by: Evan Miller
+    url: https://www.evanmiller.org/how-not-to-run-an-ab-test.html
+    licence: Copyright Evan Miller
+    use: consulted
+    accessed: "2026-12-30"
+  - id: gdpr
+    title: "Regulation (EU) 2016/679, the General Data Protection Regulation"
+    by: European Union, EUR-Lex
+    url: https://eur-lex.europa.eu/eli/reg/2016/679/oj
+    licence: European Union, reuse with acknowledgement
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ftc-reviews-rule
+    title: Federal Trade Commission announces final rule banning fake reviews and testimonials
+    by: United States Federal Trade Commission
+    url: https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ftc-amazon
+    title: FTC secures historic $2.5 billion settlement against Amazon
+    by: United States Federal Trade Commission
+    url: https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-secures-historic-25-billion-settlement-against-amazon
+    licence: US government work
+    use: consulted
+    accessed: "2026-12-30"
+  - id: deceptive-nng
+    title: "Deceptive patterns in UX: how to recognize and avoid them"
+    by: Nielsen Norman Group
+    url: https://www.nngroup.com/articles/deceptive-patterns/
+    licence: Copyright Nielsen Norman Group
+    use: consulted
+    accessed: "2026-12-30"

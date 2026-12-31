@@ -1,0 +1,471 @@
+.masthead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-3);
+  min-height: 4.25rem;
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  border-radius: var(--r-s);
+}
+
+.tools {
+  display: flex;
+  margin-right: -0.625rem;
+}
+
+.tool {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+}
+
+@media (hover: hover) {
+  .tool:hover {
+    background: var(--paper-2);
+  }
+}
+
+.badge {
+  position: absolute;
+  top: 0.625rem;
+  right: 0.625rem;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 2px var(--paper);
+}
+
+/* Hero ---------------------------------------------------------------------- */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--r-l);
+  isolation: isolate;
+}
+
+.heroMedia {
+  overflow: hidden;
+}
+
+.heroPhoto {
+  aspect-ratio: auto !important;
+  height: clamp(22rem, 54svh, 32rem);
+}
+
+.heroText {
+  position: absolute;
+  inset: auto 0 0 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--s-3);
+  padding: var(--s-9) var(--s-5) var(--s-5);
+  color: #fff;
+  /* The fade ends where the first line starts, so every line sits on at least this much shade. */
+  background: linear-gradient(to bottom, transparent, rgb(8 12 10 / 0.56) var(--s-9), rgb(8 12 10 / 0.85) 85%);
+}
+
+.kicker {
+  font-size: var(--text-s);
+  font-weight: 600;
+}
+
+.headline {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 1.2rem + 6.2vw, 4.25rem);
+  font-weight: 420;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  max-width: 11ch;
+}
+
+.standfirst {
+  display: none;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+  margin-top: var(--s-2);
+}
+
+.hero .heroPrimary {
+  background: #fff;
+  color: #111513;
+}
+
+.hero .heroSecondary {
+  display: none;
+}
+
+@media (min-width: 45rem) {
+  .heroPhoto {
+    height: clamp(28rem, 64svh, 38rem);
+  }
+
+  .heroText {
+    padding: var(--s-9) var(--s-8) var(--s-8);
+  }
+}
+
+@media (min-width: 64rem) {
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    align-items: center;
+    gap: var(--s-9);
+    border-radius: 0;
+  }
+
+  .heroMedia {
+    order: 2;
+    border-radius: var(--r-l);
+  }
+
+  .heroPhoto {
+    height: clamp(30rem, 70vh, 40rem);
+  }
+
+  .heroText {
+    position: static;
+    padding: 0;
+    color: var(--ink);
+    background: none;
+    gap: var(--s-5);
+  }
+
+  .kicker {
+    color: var(--accent);
+  }
+
+  .headline {
+    font-size: clamp(3.5rem, 1rem + 4vw, 5.25rem);
+  }
+
+  .standfirst {
+    display: block;
+    max-width: 30ch;
+    font-size: 1.25rem;
+    line-height: 1.5;
+    color: var(--ink-2);
+  }
+
+  .hero .heroPrimary {
+    background: var(--accent);
+    color: var(--on-accent);
+  }
+
+  .hero .heroSecondary {
+    display: inline-flex;
+  }
+}
+
+/*
+ * A gentle drift as the picture scrolls away, only where supported. The timeline belongs to the hero:
+ * the photo frame clips its image, which would otherwise count as its own scroller and never move.
+ */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .hero {
+      view-timeline-name: --hero;
+    }
+
+    /* The in-app "Reduce motion" setting turns this off too. */
+    :global(:root:not([data-motion='reduced'])) .heroPhoto img {
+      animation: drift linear both;
+      animation-timeline: --hero;
+      animation-range: exit 0% exit 100%;
+    }
+
+    @keyframes drift {
+      from {
+        transform: scale(1.001);
+      }
+      to {
+        transform: translateY(10%) scale(1.06);
+      }
+    }
+  }
+}
+
+/* Topics -------------------------------------------------------------------- */
+
+.anchor {
+  height: 0;
+}
+
+.topics {
+  position: sticky;
+  z-index: 10;
+  top: 0;
+  margin: var(--s-4) calc(var(--gutter) * -1) var(--s-3);
+  padding: var(--s-2) 0;
+  background: var(--paper);
+}
+
+.topicScroll {
+  display: flex;
+  gap: var(--s-2);
+  overflow-x: auto;
+  padding: 0.25rem var(--gutter);
+  scrollbar-width: none;
+}
+
+.topicScroll::-webkit-scrollbar {
+  display: none;
+}
+
+.topic {
+  flex: none;
+  min-height: 2.5rem;
+  padding: 0 var(--s-4);
+  border-radius: var(--r-pill);
+  font-size: var(--text-s);
+  font-weight: 640;
+  color: var(--ink-2);
+  transition:
+    background-color var(--dur-2),
+    color var(--dur-2),
+    transform var(--dur-1);
+}
+
+@media (hover: hover) {
+  .topic:hover {
+    background: var(--paper-2);
+  }
+}
+
+.topic:active {
+  transform: scale(0.96);
+}
+
+.topic[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+/* Feed ---------------------------------------------------------------------- */
+
+.feed {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-9);
+  min-height: 50vh;
+}
+
+.section {
+  min-width: 0;
+}
+
+.schools {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 6.5rem;
+  gap: var(--grid-gap);
+  overflow-x: auto;
+  margin-inline: calc(var(--gutter) * -1);
+  padding: 0.25rem var(--gutter);
+  scroll-snap-type: x proximity;
+  scroll-padding-inline: var(--gutter);
+  scrollbar-width: none;
+}
+
+.schools::-webkit-scrollbar {
+  display: none;
+}
+
+.schools li {
+  scroll-snap-align: start;
+}
+
+@media (min-width: 64rem) {
+  .schools {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+  }
+}
+
+.school {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  border-radius: var(--r-s);
+  font-size: var(--text-s);
+  font-weight: 640;
+  text-align: center;
+}
+
+/* Long-form courses, as a shelf of covers. */
+.library {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 9.5rem;
+  gap: var(--grid-gap);
+  overflow-x: auto;
+  margin-inline: calc(var(--gutter) * -1);
+  padding: 0.25rem var(--gutter);
+  scroll-snap-type: x proximity;
+  scroll-padding-inline: var(--gutter);
+  scrollbar-width: none;
+}
+
+.library::-webkit-scrollbar {
+  display: none;
+}
+
+.library li {
+  scroll-snap-align: start;
+}
+
+.libraryCourse {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  border-radius: var(--r-m);
+}
+
+.cover {
+  margin-bottom: var(--s-2);
+  border-radius: var(--r-s);
+  transition: transform var(--dur-2) var(--ease-out);
+}
+
+@media (hover: hover) {
+  .libraryCourse:hover .cover {
+    transform: translateY(-4px);
+  }
+}
+
+.libraryTitle {
+  font-size: var(--text-s);
+  font-weight: 640;
+  line-height: 1.3;
+}
+
+.all {
+  padding: var(--s-2) 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+  font-size: var(--text-s);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (min-width: 64rem) {
+  .library {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    row-gap: var(--s-7);
+    margin-inline: 0;
+    padding-inline: 0;
+    overflow: visible;
+  }
+}
+
+/* The arch from the university mark frames each school. */
+.arch {
+  border-radius: 999px 999px var(--r-s) var(--r-s);
+  transition: transform var(--dur-2) var(--ease-out);
+}
+
+@media (hover: hover) {
+  .school:hover .arch {
+    transform: translateY(-4px);
+  }
+}
+
+.agenda {
+  display: grid;
+  border-top: 1px solid var(--line);
+}
+
+@media (min-width: 45rem) {
+  .agenda {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--s-7);
+  }
+}
+
+.agendaItem {
+  display: flex;
+  align-items: center;
+  gap: var(--s-5);
+  min-height: 5rem;
+  padding: var(--s-3) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.agendaDate {
+  display: grid;
+  flex: none;
+  justify-items: center;
+  width: 3rem;
+  font-size: var(--text-xs);
+  font-weight: 640;
+  color: var(--ink-3);
+}
+
+.agendaDate b {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 420;
+  line-height: 1;
+  color: var(--ink);
+}
+
+.agendaText {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.agendaTitle {
+  font-weight: 640;
+  line-height: 1.35;
+}
+
+.end {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--s-4);
+  margin-top: var(--s-10);
+  text-align: center;
+}
+
+@media (max-height: 30rem) and (max-width: 63.99rem) {
+  .heroPhoto {
+    height: max(17rem, calc(100svh - 8.5rem));
+  }
+
+  .heroText {
+    padding: var(--s-6) var(--s-6) var(--s-5);
+    gap: var(--s-2);
+  }
+
+  .headline {
+    max-width: 20ch;
+    font-size: 2.25rem;
+  }
+}
+
+/* Only in hosted previews: tells a visitor the content is not real. */
+.preview {
+  padding: 0 0 var(--s-2);
+  color: var(--ink-2);
+  font-size: var(--text-xs);
+}
