@@ -29,42 +29,42 @@ quiz:
   - q: A seller concedes 25,000, then 14,000, then 8,000, then 4,000. What does this pattern usually suggest to the buyer?
     options:
       - The seller has no limit.
-      - The seller is approaching a limit and has little left to give.
-      - The seller will soon make a much larger concession.
       - The seller did not understand the first offer.
-    answer: 1
+      - The seller will soon make a much larger concession.
+      - The seller is approaching a limit and has little left to give.
+    answer: 3
     why: Steadily shrinking concessions read as the approach to a floor.
   - q: Why is it risky to agree at once to "split the difference"?
     options:
       - It is never fair.
       - It is forbidden in formal negotiations.
-      - The midpoint may reflect extreme anchors and lie beyond your limit or far from any standard.
       - It always favours the person who did not propose it.
-    answer: 2
+      - The midpoint may reflect extreme anchors and lie beyond your limit or far from any standard.
+    answer: 3
     why: A midpoint is only as fair as the two numbers it sits between.
   - q: In the alternating offers model of Rubinstein, what tends to happen to the more patient side?
     options:
-      - It receives a larger share of the surplus.
       - It receives a smaller share because it waits.
+      - It receives a larger share of the surplus.
       - It cannot make offers.
       - Its share is unaffected.
-    answer: 0
+    answer: 1
     why: A side that loses less by waiting can hold out, and the other side anticipates this.
   - q: What did experiments with the ultimatum game in fifteen small-scale societies show?
     options:
-      - Every society divided the money equally.
+      - Behaviour varied widely between societies and did not fit the model of pure self-interest.
       - Every society offered the smallest possible amount.
       - No offers were ever rejected anywhere.
-      - Behaviour varied widely between societies and did not fit the model of pure self-interest.
-    answer: 3
+      - Every society divided the money equally.
+    answer: 0
     why: Offers and rejections differed considerably, and no society behaved as the self-interest model predicts.
   - q: In the door-in-the-face procedure studied by Cialdini and colleagues, why were people more willing to agree to the second request?
     options:
       - The second request was larger than the first.
-      - The retreat from a large request to a smaller one looked like a concession that invited one in return.
-      - They were paid for agreeing.
       - They had not heard the first request.
-    answer: 1
+      - They were paid for agreeing.
+      - The retreat from a large request to a smaller one looked like a concession that invited one in return.
+    answer: 3
     why: The researchers explained the effect by reciprocal concessions, a form of the norm of reciprocity.
 ---
 

@@ -38,34 +38,34 @@ quiz:
   - q: In a two-level game, what is the win-set?
     options:
       - The set of arguments a negotiator plans to use.
-      - The share of the surplus won by the stronger side.
       - The agreements that a negotiator's own side would accept.
+      - The share of the surplus won by the stronger side.
       - The order in which the parties meet.
-    answer: 2
+    answer: 1
     why: An agreement must fall within what those behind the negotiator will ratify.
   - q: Why does the order in which you approach the parties matter?
     options:
       - It does not matter if all are honest.
-      - Securing some parties first can change how attractive the deal looks to those approached later.
       - The last party always pays the least.
+      - Securing some parties first can change how attractive the deal looks to those approached later.
       - Parties approached first cannot refuse.
-    answer: 1
+    answer: 2
     why: Each commitment changes the value of joining for the others, so the sequence shapes what is possible.
   - q: How does the Shapley value divide a coalition's gains?
     options:
       - Equally among all members regardless of what they contribute.
-      - In proportion to who joined first.
-      - All to the member with the largest alternative.
       - By averaging each member's added value over every order in which the coalition could form.
-    answer: 3
+      - All to the member with the largest alternative.
+      - In proportion to who joined first.
+    answer: 1
     why: It rewards contribution, averaged so that the order of joining favours no one.
   - q: Why did the medical residency match replace offers made by each hospital separately?
     options:
       - Because hospitals had no places to offer.
-      - Because competition was pushing offers ever earlier with very short deadlines, to everyone's cost.
       - Because students refused to work.
+      - Because competition was pushing offers ever earlier with very short deadlines, to everyone's cost.
       - Because salaries were fixed by law.
-    answer: 1
+    answer: 2
     why: A central clearinghouse let hospitals and students decide together, ending the race to make early exploding offers.
 ---
 

@@ -30,42 +30,42 @@ quiz:
   - q: What did research on anxiety in negotiation find anxious negotiators tended to do?
     options:
       - Make ambitious first offers and stay longer.
-      - Refuse to make any offer at all.
       - Make lower first offers and leave the negotiation earlier.
+      - Refuse to make any offer at all.
       - Obtain better results than calm negotiators.
-    answer: 2
+    answer: 1
     why: Anxiety pushed people towards cautious openings and early exits, which cost them value.
   - q: Alison Wood Brooks studied people facing singing, public speaking and mathematics tasks. What helped those who were anxious?
     options:
-      - Telling themselves that they were excited.
-      - Telling themselves to calm down completely.
       - Avoiding the task.
+      - Telling themselves to calm down completely.
+      - Telling themselves that they were excited.
       - Rehearsing silently for an hour.
-    answer: 0
+    answer: 2
     why: Reframing the arousal as excitement tended to improve performance more than trying to calm down.
   - q: Why is concluding that anger is a good bargaining tactic risky?
     options:
-      - Because angry people never obtain concessions.
+      - Because concessions drawn by anger may come with resentment, retaliation or a walk-away when the other side has alternatives.
       - Because anger is illegal in negotiation.
       - Because the other side can't perceive emotion.
-      - Because concessions drawn by anger may come with resentment, retaliation or a walk-away when the other side has alternatives.
-    answer: 3
+      - Because angry people never obtain concessions.
+    answer: 0
     why: Experiments show short-term concessions, but the costs to the relationship and the risk of exit can outweigh them.
   - q: In Schweitzer and colleagues' experiment, which kind of damaged trust never fully recovered?
     options:
-      - Trust harmed by one unlucky outcome.
       - Trust harmed by untrustworthy behaviour accompanied by deception.
+      - Trust harmed by one unlucky outcome.
       - Trust harmed by a late delivery.
       - Trust between people who had just met.
-    answer: 1
+    answer: 0
     why: When lies accompanied the bad behaviour, even apologies, promises and consistent good conduct did not restore it fully.
   - q: According to Kim and colleagues, which response tended to repair trust better after a failure of competence?
     options:
       - Denying responsibility.
-      - Saying nothing.
       - Apologising for it.
+      - Saying nothing.
       - Blaming the other side.
-    answer: 2
+    answer: 1
     why: An apology for a competence failure was read as an error that could be corrected.
 ---
 

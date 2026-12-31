@@ -28,42 +28,42 @@ quiz:
   - q: Which of these is a false statement of fact rather than discretion?
     options:
       - Declining to say what your lowest price is.
-      - Saying that a second buyer has placed an order when none has.
       - Explaining why your timber is durable.
+      - Saying that a second buyer has placed an order when none has.
       - Saying you would prefer not to discuss other customers.
-    answer: 1
+    answer: 2
     why: Inventing an order states something untrue that may lead the other side to decide differently.
   - q: In Robinson, Lewicki and Donahue's research, which group of tactics was treated as conventional bargaining?
     options:
       - Making promises one does not intend to keep.
       - Collecting information by improper means.
-      - Damaging the other side's relationships with its own partners.
       - Ordinary competitive moves such as an ambitious opening.
-    answer: 3
+      - Damaging the other side's relationships with its own partners.
+    answer: 2
     why: The scale distinguishes traditional competitive bargaining from deceptive and intrusive tactics.
   - q: Under common law, what can usually follow if a false statement of fact induced a contract?
     options:
-      - Nothing, because negotiation is private.
-      - The person who made it must be imprisoned.
       - The misled party can usually rescind the contract and may be able to claim damages.
+      - The person who made it must be imprisoned.
+      - Nothing, because negotiation is private.
       - The contract doubles in value.
-    answer: 2
+    answer: 0
     why: Misrepresentation gives the misled party remedies, chiefly rescission and sometimes damages.
   - q: A supplier offers a purchasing manager a private payment to choose his furniture. What is this?
     options:
-      - A bribe, which is unethical and in many places a crime.
+      - A warranty.
       - A normal discount.
       - A form of logrolling.
-      - A warranty.
-    answer: 0
+      - A bribe, which is unethical and in many places a crime.
+    answer: 3
     why: A private payment to influence someone's duty to their employer is bribery.
   - q: Which is the best protection against a claim you cannot check before signing?
     options:
       - Believing it because the speaker seems pleasant.
-      - Writing it into the contract as a warranty, or making a term depend on it.
       - Repeating it back with enthusiasm.
+      - Writing it into the contract as a warranty, or making a term depend on it.
       - Signing quickly before it changes.
-    answer: 1
+    answer: 2
     why: A contractual promise or a contingent term puts the risk of a false claim on the person who made it.
 ---
 
@@ -157,7 +157,7 @@ An agent, whether a lawyer, a broker, an employee or a relative, negotiates on s
 
 ## Bribery and conflicts of interest
 
-Some proposals are not negotiation at all. A supplier who offers a purchasing manager a private "commission" for choosing her furniture is offering a bribe, and the manager who accepts it betrays the employer who trusts his judgment. The United Nations Convention against Corruption requires states to criminalise the bribery of public officials and asks them to consider criminalising bribery in the private sector, which many have done.
+Some proposals are not negotiation at all. A supplier who offers a purchasing manager a private "commission" for choosing her furniture is offering a bribe, and the manager who accepts it betrays the employer who trusts his judgment. The United Nations Convention against Corruption requires states to criminalise the bribery of public officials and asks them to consider criminalising bribery in the private sector. Check what your national law says: paying to win a buyer's choice may be an offence even where no official is involved.
 
 Smaller matters deserve the same care. A gift, a meal or a discount offered to an individual during talks can create a sense of obligation that bends judgment. Follow your organisation's rules, declare anything of value and decline what you would not want your employer to see. If someone across the table asks for a private payment, refuse plainly and, if the deal depends on it, walk away.
 

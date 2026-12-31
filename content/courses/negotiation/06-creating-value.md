@@ -37,11 +37,11 @@ quiz:
     why: The positions clashed, but the interests behind them could be satisfied together.
   - q: Which difference between parties can be a source of joint gain?
     options:
-      - They value the delivery date differently.
-      - They both want the highest possible price.
       - They both dislike long meetings.
+      - They both want the highest possible price.
+      - They value the delivery date differently.
       - They use the same bank.
-    answer: 0
+    answer: 2
     why: When one side cares more about an issue than the other, trading on it creates value.
   - q: A change costs a supplier 320,000 francs and is worth 800,000 francs to the buyer. What does this mean for a deal?
     options:
@@ -55,17 +55,17 @@ quiz:
     options:
       - It confuses the other side so that they accept the worst.
       - It removes the need to prepare.
-      - The other side's choice and comments reveal which issues matter to them, while each option is acceptable to you.
       - It guarantees that the first package is chosen.
-    answer: 2
+      - The other side's choice and comments reveal which issues matter to them, while each option is acceptable to you.
+    answer: 3
     why: Their reaction to equal-value packages is information about their priorities.
   - q: A seller believes sales of a product will be high; the buyer believes they will be low. What can turn this disagreement into an agreement?
     options:
       - Delaying until one of them changes their mind.
-      - A price that depends on how many are actually sold.
-      - Splitting the difference between their forecasts and ignoring the outcome.
       - Asking a friend who is right.
-    answer: 1
+      - Splitting the difference between their forecasts and ignoring the outcome.
+      - A price that depends on how many are actually sold.
+    answer: 3
     why: Each expects the contingent term to favour them, so both can accept it, and the facts decide later.
 ---
 

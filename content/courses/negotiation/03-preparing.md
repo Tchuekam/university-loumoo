@@ -30,9 +30,9 @@ quiz:
     options:
       - So that the other side cannot add any.
       - So that price can be discussed alone.
-      - So that terms can be traded against one another and none is given away unnoticed.
       - So that the meeting can be kept very short.
-    answer: 2
+      - So that terms can be traded against one another and none is given away unnoticed.
+    answer: 3
     why: Knowing all the terms in play lets a negotiator exchange them and notice when a change in one affects the value of the whole.
   - q: A package is worth 3,600,000 francs to a seller at a price of 450,000 for 40 sets. Delivering sooner would cost the seller 1,200,000 francs. By how much must the price per set rise to keep the package equally good?
     options:
@@ -44,27 +44,27 @@ quiz:
     why: The extra cost of 1,200,000 divided over 40 sets is 30,000 francs a set.
   - q: What did the American envoys in Paris in 1803 do that exceeded their instructions?
     options:
-      - They refused to meet the French minister.
+      - They agreed to buy the whole of Louisiana for about 15 million dollars.
       - They declared war on France.
       - They offered less than they had been told to offer for New Orleans.
-      - They agreed to buy the whole of Louisiana for about 15 million dollars.
-    answer: 3
+      - They refused to meet the French minister.
+    answer: 0
     why: Their instructions concerned New Orleans and the Floridas, up to about 10 million dollars, but France offered the whole territory.
   - q: Which is the most useful way to study the other side before a meeting?
     options:
       - Assume they want the opposite of everything you want.
-      - Work out what they need, what their alternatives are and what constraints bind them.
-      - Guess their personality from their name.
       - Ignore them and concentrate on your own speech.
-    answer: 1
+      - Guess their personality from their name.
+      - Work out what they need, what their alternatives are and what constraints bind them.
+    answer: 3
     why: Understanding their needs, alternatives and constraints helps you predict what they can accept and what you might trade.
   - q: Why should you find out early whether the person across the table can sign?
     options:
       - Because only the signatory is allowed to speak.
-      - Because without authority to agree, concessions you make may be reopened by someone else later.
       - Because an agent is always dishonest.
+      - Because without authority to agree, concessions you make may be reopened by someone else later.
       - Because authority decides the price.
-    answer: 1
+    answer: 2
     why: If the real decision sits elsewhere, you may concede to reach a deal that then has to be approved, and concede again.
 ---
 

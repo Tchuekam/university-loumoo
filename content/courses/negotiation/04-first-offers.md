@@ -28,43 +28,43 @@ sources:
 quiz:
   - q: What did Northcraft and Neale find when estate agents valued a house whose listing price had been varied?
     options:
-      - Agents ignored the listing price completely.
-      - Only students were influenced by the price.
       - The valuations of experts, as well as amateurs, moved with the listing price.
+      - Only students were influenced by the price.
+      - Agents ignored the listing price completely.
       - Agents refused to value the house.
-    answer: 2
+    answer: 0
     why: Both groups were pulled towards the listed figure, although the agents did not report being influenced.
   - q: According to Galinsky and Mussweiler, what reduced the advantage of the side that made the first offer?
     options:
-      - The other side thinking about information that was inconsistent with the offer, such as the maker's alternatives and limit.
       - Speaking faster than the person who made it.
+      - The other side thinking about information that was inconsistent with the offer, such as the maker's alternatives and limit.
       - Refusing to reply for several days.
       - Making a second offer before the first was answered.
-    answer: 0
+    answer: 1
     why: Actively considering why the number should not hold, and what the maker would settle for, weakened the anchor.
   - q: When is it usually most sensible to let the other side make the first offer?
     options:
-      - Whenever you know the market better than they do.
+      - When you know little about the value of what is being traded and cannot judge a sensible opening.
       - When you have a very strong alternative.
       - When you want to appear confident.
-      - When you know little about the value of what is being traded and cannot judge a sensible opening.
-    answer: 3
+      - Whenever you know the market better than they do.
+    answer: 0
     why: Without good information, your own opening may be far too modest or absurd, and theirs will teach you something.
   - q: What should you do when the other side opens with a figure far outside any sensible range?
     options:
       - Make a small concession from their figure at once.
-      - Say clearly that it is not a basis for discussion, give your reasons and put your own figure on the table.
       - Match it with an equally absurd figure and say nothing else.
+      - Say clearly that it is not a basis for discussion, give your reasons and put your own figure on the table.
       - Accept it to preserve the relationship.
-    answer: 1
+    answer: 2
     why: Rejecting the anchor openly and replacing it stops it from setting the frame.
   - q: What is a risk of an extremely precise first offer made to an experienced buyer?
     options:
-      - The buyer will have to accept it.
-      - The buyer cannot make a counter-offer.
       - The buyer may judge that the seller does not understand the market.
+      - The buyer cannot make a counter-offer.
+      - The buyer will have to accept it.
       - The buyer will think it is a round number.
-    answer: 2
+    answer: 0
     why: Research by Loschelder and colleagues found that very precise anchors can backfire with experts, who read them as a lack of competence.
 ---
 

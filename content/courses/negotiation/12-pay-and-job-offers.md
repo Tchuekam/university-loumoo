@@ -28,10 +28,10 @@ quiz:
   - q: In Leibbrandt and List's study of job applications, what happened when the advertisement said that wages were negotiable?
     options:
       - Nobody negotiated at all.
-      - The difference between women and men in negotiating disappeared.
-      - Men stopped negotiating entirely.
       - Employers refused every request.
-    answer: 1
+      - Men stopped negotiating entirely.
+      - The difference between women and men in negotiating disappeared.
+    answer: 3
     why: When the rules were stated, the gap in initiating negotiation closed.
   - q: A meta-analysis by Kugler and colleagues found that men were more likely than women to start negotiations on average. When was the difference smaller?
     options:
@@ -43,27 +43,27 @@ quiz:
     why: Reducing ambiguity about whether negotiation is welcome narrowed the gap.
   - q: Why does a modest increase in starting salary matter more than it first appears?
     options:
-      - Because it changes the job title.
       - Because later raises are often calculated as percentages of the current salary.
+      - Because it changes the job title.
       - Because it removes the need for reviews.
       - Because employers never change salaries afterwards.
-    answer: 1
+    answer: 0
     why: A higher base compounds through percentage raises over the years.
   - q: When is it usually best to discuss salary in a hiring process?
     options:
-      - In the first line of the application.
+      - Once the employer has shown they want to hire you, ideally when an offer is made.
       - Only after starting work.
       - Never, since it is impolite.
-      - Once the employer has shown they want to hire you, ideally when an offer is made.
-    answer: 3
+      - In the first line of the application.
+    answer: 0
     why: By then the employer has invested in choosing you and your value is clearest to them.
   - q: An employer says the salary for a grade is fixed. What is a sensible next step?
     options:
-      - Explore other terms, such as a review date, training, start date or allowances.
-      - Withdraw at once without discussion.
       - Invent another offer to force their hand.
+      - Withdraw at once without discussion.
+      - Explore other terms, such as a review date, training, start date or allowances.
       - Accept and never raise the matter again.
-    answer: 0
+    answer: 2
     why: Where one term is fixed, others may move, and a review date keeps salary open later.
 ---
 

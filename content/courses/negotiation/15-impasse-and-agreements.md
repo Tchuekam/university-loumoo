@@ -22,7 +22,7 @@ terms:
 sources:
   - ertel
   - un-mediation
-  - usip-kenya
+  - kenya-agenda
   - kenya-pax
   - ohada-mediation
   - ohada-arbitration
@@ -31,11 +31,11 @@ sources:
 quiz:
   - q: What is the main difference between mediation and arbitration?
     options:
-      - Mediation is always faster.
-      - Arbitration is free of charge.
       - A mediator helps the parties decide, while an arbitrator decides for them.
+      - Arbitration is free of charge.
+      - Mediation is always faster.
       - Only courts can use mediators.
-    answer: 2
+    answer: 0
     why: In mediation the outcome stays with the parties; in arbitration they accept the arbitrator's decision.
   - q: A claim of 8 million francs has a 60 per cent chance of success, costs 1.5 million to pursue and pays in 18 months. Money costs 2 per cent a month. A settlement of 3 million is offered now. What does the calculation suggest?
     options:
@@ -48,26 +48,26 @@ quiz:
   - q: How was Kenya's violent dispute over the 2007 election settled in early 2008?
     options:
       - By a court ruling that one candidate had won.
-      - By a power-sharing accord reached through mediation led by Kofi Annan for the African Union.
-      - By a new election held the following week.
       - By one side's military victory.
-    answer: 1
+      - By a new election held the following week.
+      - By a power-sharing accord reached through mediation led by Kofi Annan for the African Union.
+    answer: 3
     why: The mediation produced the National Accord and Reconciliation Act arrangement, with a new office of Prime Minister.
   - q: Why should an agreement include a way of handling disagreements before any arise?
     options:
-      - Because disagreements are certain to destroy every contract.
+      - Because it is far easier to agree a procedure while relations are good than during a quarrel.
       - Because it removes the need to perform the contract.
       - Because courts require it for every purchase.
-      - Because it is far easier to agree a procedure while relations are good than during a quarrel.
-    answer: 3
+      - Because disagreements are certain to destroy every contract.
+    answer: 0
     why: A procedure agreed in advance gives the parties a path when trust is lowest.
   - q: What did Ertel argue about negotiations that are expected to lead to lasting cooperation?
     options:
       - They should be judged only by the price agreed.
-      - They should end as quickly as possible.
       - They should be negotiated with implementation in mind, not only the signature.
+      - They should end as quickly as possible.
       - They should avoid written agreements.
-    answer: 2
+    answer: 1
     why: A deal that cannot be carried out has little value, however attractive its terms on signing.
 ---
 
@@ -119,7 +119,7 @@ When the parties cannot move alone, they can bring in help. The options differ i
 A mediator can do what the parties cannot do for themselves: hear each side's confidences, test expectations privately, propose options without either side appearing to concede and manage the emotions of the room. The United Nations guidance on effective mediation lists fundamentals that include preparedness, the consent of the parties, impartiality, inclusivity and agreements of good quality.
 
 > [!CASE] Kenya, 2008
-> After a disputed presidential election in December 2007, Kenya was gripped by violence. A panel of African leaders led by Kofi Annan, acting for the African Union, mediated between the government and the opposition for about six weeks. The talks moved from the single question of who had won to a set of matters that included ending the violence, humanitarian needs, the political settlement and longer-term causes of the crisis. On 28 February 2008 the two leaders signed an accord that shared power and created the office of Prime Minister, later written into law. Neither side obtained what it first demanded. Widening the agenda created room for trade, and a mediator trusted enough by both made it possible to use it.
+> After a disputed presidential election in December 2007, Kenya was gripped by violence. A panel of African leaders led by Kofi Annan, acting for the African Union, mediated between the government and the opposition for just over five weeks. The talks moved from the single question of who had won to a set of matters that included ending the violence, humanitarian needs, the political settlement and longer-term causes of the crisis. On 28 February 2008 the two leaders signed an accord that shared power and created the office of Prime Minister, later written into law. Neither side obtained what it first demanded. Widening the agenda created room for trade, and a mediator trusted enough by both made it possible to use it.
 
 A mediator is chosen for trust and skill. Look for training or a recognised panel, experience with disputes of your kind, independence from both sides and fluency in the languages the parties use. Agree in writing who pays, what is confidential and whether the mediator may meet each side separately. Before the first session, prepare as you would for negotiation: your interests, your alternative, what you could accept and what you need from the other side. The mediator manages the process, but the decisions remain yours.
 

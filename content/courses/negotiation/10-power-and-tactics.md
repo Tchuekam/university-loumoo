@@ -44,27 +44,27 @@ quiz:
     why: What others do is persuasive, but it is only a reason if it is accurate and their situation resembles yours.
   - q: What did Magee and colleagues find about people who had more power in negotiations?
     options:
-      - They were more likely to initiate and to make the first move.
       - They always behaved unfairly.
+      - They were more likely to initiate and to make the first move.
       - They avoided making offers.
       - Power made no difference to who opened.
-    answer: 0
+    answer: 1
     why: Power increased the tendency to begin negotiating and to move first.
   - q: After agreeing price and delivery, a buyer says, "And of course you'll include free transport to the second hotel." What is a good reply?
     options:
-      - Agree, since the deal is almost done.
-      - Break off the talks in anger.
       - Treat it as a new term, which can be traded for something in return.
+      - Break off the talks in anger.
+      - Agree, since the deal is almost done.
       - Raise the price of everything by a half.
-    answer: 2
+    answer: 0
     why: A late request reopens the agreement, so it should be priced or exchanged like any other term.
   - q: Which of these is a sensible response to an exploding offer?
     options:
       - Accept immediately in every case.
-      - Ask why the deadline exists and compare the offer with your alternative before deciding.
       - Ignore the deadline and reply a month later.
+      - Ask why the deadline exists and compare the offer with your alternative before deciding.
       - Threaten to tell everyone about the deadline.
-    answer: 1
+    answer: 2
     why: Some deadlines are real and some are pressure; asking and comparing shows which and what it is worth to wait.
 ---
 

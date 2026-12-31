@@ -32,10 +32,10 @@ quiz:
   - q: Which situation is a negotiation in the sense used in this chapter?
     options:
       - A supervisor tells a new employee what time to start work.
-      - A shopper reads the fixed price on a packet of sugar and pays it.
-      - A committee counts votes and announces the winner.
       - A landlord and a tenant work out the rent and repairs for a new lease.
-    answer: 3
+      - A committee counts votes and announces the winner.
+      - A shopper reads the fixed price on a packet of sugar and pays it.
+    answer: 1
     why: Each side needs the other, their interests differ, and either may refuse, so the terms have to be agreed.
   - q: Two partners argue about how to divide a fixed sum of 900,000 francs between them and nothing else. What kind of bargaining is this?
     options:
@@ -47,27 +47,27 @@ quiz:
     why: With one fixed quantity and no other issue, the gains of one are exactly the losses of the other.
   - q: In Follett's library example, why did opening the window in the next room settle the matter?
     options:
-      - It met the other person's interest in fresh air and Follett's interest in avoiding a draught, which the positions had hidden.
+      - One of them gave up what they wanted.
       - It was halfway between the window being open and shut.
       - A librarian decided which of them was right.
-      - One of them gave up what they wanted.
-    answer: 0
+      - It met the other person's interest in fresh air and Follett's interest in avoiding a draught, which the positions had hidden.
+    answer: 3
     why: The positions, open or shut, could not both be met, but the interests behind them could.
   - q: A seller says, "I will not take less than 500,000." Which of these is most likely an interest behind that position?
     options:
       - The number 500,000 itself.
       - The wish to repeat the same sentence.
-      - Covering a supplier's bill that falls due next month.
       - The order in which the parties speak.
-    answer: 2
+      - Covering a supplier's bill that falls due next month.
+    answer: 3
     why: An interest is the reason the demand matters, such as meeting a bill, and it may be satisfied in more than one way.
   - q: Why can leaving the table without a deal be a good outcome?
     options:
       - Every agreement reduces trust.
-      - An agreement worse than what a party can do without it leaves that party worse off.
-      - Negotiators are judged only by how hard they were.
       - No deal is ever permanent.
-    answer: 1
+      - Negotiators are judged only by how hard they were.
+      - An agreement worse than what a party can do without it leaves that party worse off.
+    answer: 3
     why: A deal is worth having only if it beats the alternative of having no deal.
 ---
 

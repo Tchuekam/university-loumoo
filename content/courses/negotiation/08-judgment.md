@@ -48,18 +48,18 @@ quiz:
   - q: What is reactive devaluation?
     options:
       - Lowering a price after the other side reacts badly.
-      - Refusing all offers on principle.
       - Valuing a proposal less because the other side made it.
+      - Refusing all offers on principle.
       - Devaluing the currency in which a deal is priced.
-    answer: 2
+    answer: 1
     why: The source of a proposal colours how good it seems, independently of its content.
   - q: In the game where a company is worth 1.5 times as much to the buyer as to the seller, whose value the seller alone knows, why does any positive offer lose money on average?
     options:
       - The seller always lies about the value.
-      - The buyer pays more than 1.5 times the value in every case.
-      - The company loses value while the offer is being considered.
       - The seller accepts only when the value is low relative to the offer, so acceptance is bad news.
-    answer: 3
+      - The company loses value while the offer is being considered.
+      - The buyer pays more than 1.5 times the value in every case.
+    answer: 1
     why: Conditional on acceptance, the company is worth less than the buyer assumed, and on average worth less than the price.
   - q: In Shubik's dollar auction, why can bidding go above one dollar?
     options:

@@ -25,49 +25,50 @@ sources:
   - aslani-2016
   - gelfand-2011
   - diangitukwa-2014
+  - bidima-palabre
   - maraire-2024
   - informea-indaba
   - indaba-wef
 quiz:
   - q: In Salacuse's survey, how did Spanish and Indian respondents differ on the goal of a negotiation?
     options:
-      - A larger share of Spanish respondents said the goal was a contract rather than a relationship.
       - No Indian respondent mentioned contracts.
+      - A larger share of Spanish respondents said the goal was a contract rather than a relationship.
       - Spanish respondents said the goal was friendship only.
       - There was no difference at all.
-    answer: 0
+    answer: 1
     why: About 74 per cent of Spanish respondents said the goal was a contract, compared with about 37 per cent of Indians.
   - q: What did Aslani and colleagues find when comparing negotiators from the United States, China and Qatar in a simulation?
     options:
       - All used identical strategies.
-      - Dignity culture negotiators were the most competitive.
       - Negotiators in the face and honor cultures used more competitive strategies than those in the dignity culture.
+      - Dignity culture negotiators were the most competitive.
       - Only the Qatari negotiators reached agreement.
-    answer: 2
+    answer: 1
     why: In negotiating a new business relationship, face and honor culture negotiators relied more on competitive strategies.
   - q: What distinguishes a tight culture from a loose one?
     options:
-      - Its size.
       - The strength of its norms and how little it tolerates departures from them.
+      - Its size.
       - Its language.
       - Whether it trades with other countries.
-    answer: 1
+    answer: 0
     why: Tight societies have strong norms and sanction deviation; loose ones allow more variation.
   - q: Which is the best way to use knowledge about another culture in preparation?
     options:
-      - Assume every individual behaves according to the average.
+      - Form tentative expectations, then watch and ask, and revise them for the person in front of you.
       - Ignore it, since individuals differ.
       - Imitate the other side's manners exactly.
-      - Form tentative expectations, then watch and ask, and revise them for the person in front of you.
-    answer: 3
+      - Assume every individual behaves according to the average.
+    answer: 0
     why: Averages give a starting point, but the person you meet may differ widely from them.
   - q: Where has the indaba format been used in recent international negotiation?
     options:
       - In trade disputes between two companies only.
-      - In United Nations climate talks, to work through deadlock.
-      - In salary negotiations in Europe.
       - In auctions of art.
-    answer: 1
+      - In salary negotiations in Europe.
+      - In United Nations climate talks, to work through deadlock.
+    answer: 3
     why: It was introduced at the Durban climate conference in 2011 and used again at Paris in 2015.
 ---
 
@@ -89,7 +90,7 @@ Jeswald Salacuse surveyed 310 people of different nationalities and occupations 
 | Communication | Direct or indirect | How do they say no? |
 | Time | Urgent or unhurried | What does delay mean to them? |
 | Emotion | Expressed or restrained | Is a raised voice normal or alarming? |
-| Form of agreement | General or detailed | Do they expect every case to be written down? |
+| Form of agreement | General or detailed | Do they expect every case spelled out in writing? |
 | Building agreement | From details up or principles down | What must be settled first? |
 | Team organisation | One leader or group consensus | Who really decides? |
 | Risk | Bold or cautious | Will they accept uncertainty for gain? |
@@ -133,7 +134,7 @@ Some people refuse directly. Others signal refusal indirectly: "That may be diff
 
 ## Traditions of deliberation
 
-Many African societies have long practised ways of settling questions through extended discussion among those concerned, often described by the term **palaver**. Writers such as Yves Diangitukwa have presented it as a model of governance built on speaking, listening and seeking a shared decision, though philosophers disagree about how much consensus it produced and how much it allowed lasting disagreement. Wesley Maraire argues that African approaches to resolving disputes rest on a philosophy of their own, older than the Western models often presented as the standard, which includes avoiding disputes, reconciliation, inclusive justice and building consensus.
+Many African societies have long practised ways of settling questions through extended discussion among those concerned, often described by the term **palaver**. Fweley Diangitukwa has argued that the *palaver tree*, the place where such discussions are held, is an overlooked origin of ideas about governance. The Cameroonian philosopher Jean-Godefroy Bidima warns against reading palaver as a search for unanimity that silences dissent. In his account it is a public and ordered form of speech that lets people live with a conflict they cannot make disappear. Wesley Maraire argues that African approaches to resolving disputes rest on a philosophy of their own, older than the Western models often presented as the standard, which includes avoiding disputes, reconciliation, inclusive justice and building consensus.
 
 > [!CASE] The indaba at the climate talks
 > At the United Nations climate conference in Durban in 2011, with talks at risk of collapse, the South African presidency used an **indaba**, a format drawn from the consultative gatherings of Zulu and Xhosa communities. It asked representatives of the main countries to stand in a circle and speak directly to one another. The format was used again at the Paris conference in 2015, where the French presidency under Laurent Fabius convened an "Indaba of Solutions" to settle what remained in the draft. Participants are asked to state the limits they cannot cross and, crucially, to propose ways of meeting the others. Asking each party for a solution along with its objection turns a list of refusals into material for agreement.

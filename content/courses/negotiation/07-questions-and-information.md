@@ -37,34 +37,34 @@ quiz:
   - q: What did Huang and colleagues find about follow-up questions in conversation?
     options:
       - They made speakers seem less competent.
-      - They had no effect on how people were regarded.
-      - They were useful only in interviews.
       - Asking more of them increased how much the questioner was liked.
-    answer: 3
+      - They were useful only in interviews.
+      - They had no effect on how people were regarded.
+    answer: 1
     why: Follow-up questions show that the listener is paying attention and responding.
   - q: What is the purpose of restating what the other side said and asking if it is correct?
     options:
-      - To catch misunderstandings before they become part of the agreement.
-      - To show disagreement.
       - To delay until the other side gives up.
+      - To show disagreement.
+      - To catch misunderstandings before they become part of the agreement.
       - To avoid having to state your own view.
-    answer: 0
+    answer: 2
     why: Testing understanding finds errors early, while they are cheap to correct.
   - q: Which of these is it usually unwise to disclose early?
     options:
       - That on-time delivery matters to you.
-      - Your reservation point.
-      - That you hope for a long relationship.
       - The reason a proposed date is difficult.
-    answer: 1
+      - That you hope for a long relationship.
+      - Your reservation point.
+    answer: 3
     why: Revealing the worst terms you would accept invites an offer at exactly that level.
   - q: In studies of negotiation by electronic mail, what helped pairs who had a short personal telephone conversation first?
     options:
       - They wrote longer messages.
       - They avoided discussing price.
-      - Rapport built beforehand helped them reach agreement and avoid deadlock.
       - They agreed the price on the telephone.
-    answer: 2
+      - Rapport built beforehand helped them reach agreement and avoid deadlock.
+    answer: 3
     why: Brief personal contact eased later cooperation and reduced friction in written exchanges.
 ---
 

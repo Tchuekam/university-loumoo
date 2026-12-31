@@ -60,7 +60,7 @@ business:
 sales:
   - { id: b2b-sales, title: B2B Sales, level: 2, status: published }
   - { id: prospecting, title: Prospecting, level: 1, status: planned }
-  - { id: negotiation, title: Negotiation, level: 2, status: planned, covers: [Negotiation Psychology] }
+  - { id: negotiation, title: Negotiation, level: 2, status: published, covers: [Negotiation Psychology] }
   - { id: closing, title: Closing, level: 2, status: planned }
   - { id: customer-acquisition, title: Customer Acquisition, level: 2, status: planned }
   - { id: account-management, title: Account Management, level: 2, status: planned }

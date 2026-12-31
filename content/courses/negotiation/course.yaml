@@ -1,0 +1,813 @@
+code: SAL 210
+title: Negotiation
+school: sales
+discipline: Negotiation
+level: Intermediate
+motif: rings
+summary: Prepare, make offers, trade, handle pressure and write agreements that last, using research, law and a running case from a furniture workshop in Bafoussam.
+
+description:
+  - Negotiation is how people reach decisions that neither can make alone, whether the matter is a price, a salary, a delivery date or the terms of a partnership. This course sets out what research and practice say about doing it well. It begins with alternatives, limits and the zone of possible agreement, then works through preparation, first offers, concessions, creating value, questioning, errors of judgment, emotion and trust, power and pressure, ethics, pay, teams and several parties, differences between cultures and, last, impasse, mediation and agreements that can be carried out.
+  - A single case runs through the course. Nkem, who owns a furniture workshop in Bafoussam, is negotiating with Eyong, purchasing manager of a small group of hotels in Kribi, over forty sets of room furniture. The people and figures are invented so that every method can be tried on the same numbers. The research findings are cited to their sources, and many of the calculations are shown in short Python programs that print their results.
+
+prerequisites:
+  - No earlier study of negotiation or economics is needed.
+  - Arithmetic with percentages and sums of money. The short Python programs can be read without running them, since each one shows its output.
+  - Willingness to practise, ideally with a partner, and to review your own conduct honestly.
+
+outcomes:
+  - Tell distributive problems from integrative ones, and positions from interests and priorities.
+  - Work out your best alternative, reservation point and target, and judge whether a zone of agreement exists.
+  - Prepare, open, concede and trade in ways that claim a fair share and create value for both sides.
+  - Recognise common errors of judgment, emotional traps and pressure tactics, and answer them.
+  - Negotiate honestly, knowing where law and ethics draw lines and how to protect yourself from deception.
+  - Handle pay discussions, teams, several parties and counterparts whose expectations differ from your own.
+  - Move talks past impasse, choose between negotiation, mediation, arbitration and court, and write agreements that can be carried out.
+
+project:
+  title: Prepare, run and review a real negotiation
+  hours: 30
+  brief: |
+    Choose a negotiation that matters to you but where a poor result would not cause serious harm, such as the terms of a
+    small purchase, a shared arrangement at work, a freelance fee or the division of tasks in a project. If nothing suitable
+    is coming up, run a role-play with a partner, giving each side private figures that the other cannot see.
+
+    Prepare in writing before you talk. List the issues, your interests and theirs, your alternative, your reservation point
+    and target, a score for packages and two or three offers of equal value to you. Then negotiate. Tell the truth, respect
+    the other person's time and ask their permission before recording anything or using their words in your report. Soon
+    afterwards, write down what happened while you still remember it, and compare it with what you expected.
+  deliverables:
+    - A preparation document with issues, interests, alternative, reservation point, target and a package score.
+    - A plan for the opening and for concessions, with the reasons you would give for your figures.
+    - A dated record of the offers made and accepted, with names removed unless the other person agrees to be named.
+    - The agreement written as who does what by when, or a note explaining why no deal was the right result.
+    - A review answering what you estimated wrongly, what value was left unclaimed and what you will change.
+  rubric:
+    - criterion: Preparation
+      weight: 30
+      excellent: The alternative and limit are realistic and supported, interests on both sides are thought through and packages are scored before the talk.
+    - criterion: Conduct
+      weight: 25
+      excellent: Questions draw out interests, concessions are conditional and explained, pressure is handled calmly and nothing false is said.
+    - criterion: Quality of the agreement
+      weight: 20
+      excellent: The result beats the alternative, uses differences between the parties and can be checked and carried out, or walking away is well justified.
+    - criterion: Reflection
+      weight: 25
+      excellent: Estimates are compared honestly with what happened, errors are traced to causes and the changes proposed are specific.
+
+exam:
+  - q: A landlord and a tenant are discussing rent, repairs, the length of a lease and the dates of payment. Why might both be able to gain?
+    options:
+      - Rent is always a fixed sum that cannot be traded.
+      - Repairs never cost either side anything.
+      - There are several issues that each side may value differently, so they can be traded.
+      - Only one party can benefit from any term.
+    answer: 2
+    why: Differences in priorities across several issues allow trades that make both better off.
+  - q: Which is the best test of whether an agreement was a good one for you?
+    options:
+      - The other side looked unhappy when they signed.
+      - It beats your best alternative, meets your important interests, can be carried out and leaves a workable relationship.
+      - You obtained your opening figure.
+      - It was reached in the first meeting.
+    answer: 1
+    why: An agreement is judged against what you could do without it and whether it works in practice.
+  - q: A tailor's materials and labour for a wedding order would cost 400,000 francs. If she declines it, another client's order would bring her a profit of 150,000 francs. What is the lowest price at which she should accept the wedding order?
+    options:
+      - 550,000 francs
+      - 400,000 francs
+      - 250,000 francs
+      - 150,000 francs
+    answer: 0
+    why: The price must cover the cost and also the profit she gives up by not taking the other order.
+  - q: A seller will accept no less than 200,000 francs and a buyer will pay no more than 260,000. Which statement is true?
+    options:
+      - No agreement is possible.
+      - Any price between the two leaves both better off than walking away.
+      - The seller should accept nothing below 260,000.
+      - The only fair price is 230,000.
+    answer: 1
+    why: The range between the two limits is the zone of agreement, and every price inside it beats each side's alternative.
+  - q: Compared with your baseline terms, a longer warranty would cost you 200,000 francs and a larger deposit would be worth 150,000 francs to you. What change in the total price keeps you equally well off with both?
+    options:
+      - A fall of 50,000 francs
+      - A rise of 350,000 francs
+      - A rise of 50,000 francs
+      - No change
+    answer: 2
+    why: The net cost is 200,000 less 150,000, so the price must rise by 50,000 francs.
+  - q: Why is it useful to write down your reservation point and target before a meeting?
+    options:
+      - So that the other side can read them.
+      - So that you never need to listen to new information.
+      - So that pressure and the flow of talk do not move your limit without a real reason.
+      - So that you can avoid making any offer.
+    answer: 2
+    why: A written limit resists drift, while still allowing change when new facts justify it.
+  - q: You intend to open with a range rather than a single figure. Which advice follows from research on range offers?
+    options:
+      - Start the range below the figure you want, to look reasonable.
+      - Make the range as wide as possible.
+      - Give the range only after the other side has accepted.
+      - Start the range at your real opening and extend it in your favour.
+    answer: 3
+    why: The listener attends to both ends and may take the less demanding one as the offer, so that end should be one you can accept.
+  - q: Why is a concession often worded as "If you can pay half on signing, then I can include installation"?
+    options:
+      - It makes the offer legally binding at once.
+      - It ends the negotiation.
+      - It hides the price of installation.
+      - It ties what you give to something you receive.
+    answer: 3
+    why: A conditional concession asks for a return, whereas a free one becomes the starting point for the next request.
+  - q: A buyer cares much about the delivery date and little about when to pay. A seller cares much about payment dates and little about delivery. What should they do?
+    options:
+      - Each give way on the issue that matters less to them in exchange for the one that matters more.
+      - Settle delivery and leave payment unsettled.
+      - Each concede the issue that matters more to them.
+      - Split each issue down the middle.
+    answer: 0
+    why: Trading across issues valued differently creates value that splitting each one would lose.
+  - q: A seller and a buyer disagree about how many units will sell and agree on a price that depends on sales. What must be true for this to work well?
+    options:
+      - Sales can be measured by both, neither side can easily manipulate them and both can pay if the result goes against them.
+      - Only the seller can see the sales figures.
+      - The buyer can change the sales figures when convenient.
+      - The two sides agree on the forecast.
+    answer: 0
+    why: A contingent term creates value only when the event is measurable, hard to manipulate and backed by an ability to pay.
+  - q: Which information is it usually useful, and reasonably safe, to share early in exchange for the same from the other side?
+    options:
+      - Your exact reservation point.
+      - The profit on your best alternative.
+      - Rough priorities among the issues.
+      - How urgently you need cash this week.
+    answer: 2
+    why: Priorities help both sides find trades, while limits and details that reveal them can be exploited.
+  - q: Many firms bid for a contract whose real value nobody knows exactly. What is the best guard against the winner's curse?
+    options:
+      - Bid more than your estimate, to be sure of winning.
+      - Avoid estimating the value at all.
+      - Copy the highest bid of last year.
+      - Bid cautiously, allowing for the fact that winning suggests your estimate was among the highest.
+    answer: 3
+    why: The winner is often the bidder who overestimated most, so bids should be adjusted downwards.
+  - q: A negotiator assumes that whatever the other side gains on any issue, she must lose. What is this error?
+    options:
+      - Anchoring
+      - The fixed-pie bias
+      - Reactive devaluation
+      - Escalation of commitment
+    answer: 1
+    why: The fixed-pie assumption hides differences in priorities that would allow trades.
+  - q: A promised delivery is late because of your own planning mistake. Which response best protects the relationship?
+    options:
+      - Deny that any date was promised.
+      - State what went wrong, take responsibility for your part, offer a remedy and set a checkpoint.
+      - Blame the transporter and give no date.
+      - Wait until the customer complains.
+    answer: 1
+    why: A plain account and a concrete remedy repair trust better than denial or silence.
+  - q: One member of the other side is harsh and another sympathetic, and the sympathetic one urges you to accept before the colleague returns. What should you do?
+    options:
+      - Accept quickly while the friendly one is present.
+      - Argue with the harsh one until the tactic stops.
+      - Recognise the pattern and judge the proposal against your limit and alternative.
+      - Leave at once and never return.
+    answer: 2
+    why: The offer should be weighed on its terms, not against the manner of the colleague.
+  - q: Which statement is most likely to be treated as sales talk rather than a statement of fact?
+    options:
+      - The wood has been seasoned for two years.
+      - We have forty sets ready in stock.
+      - Another buyer has offered 450,000 francs.
+      - Ours is the finest furniture in the West Region.
+    answer: 3
+    why: Vague praise is not relied on as a measurable claim, while the other statements can be checked.
+  - q: An employer offers a salary below what you hoped. Which next step is most useful?
+    options:
+      - Refuse at once by message.
+      - Thank them, ask for time and reply with a reasoned figure and the other terms that matter to you.
+      - Accept and complain to colleagues later.
+      - Invent a competing offer.
+    answer: 1
+    why: A considered reply with reasons opens a discussion about salary and other terms, and it stays truthful.
+  - q: Two sides bargain, and one can show honestly that its members will reject any deal without better pensions. What is the likely effect?
+    options:
+      - The range of terms it can accept narrows, which may strengthen its hand but raises the risk of no agreement.
+      - The range it can accept becomes unlimited.
+      - The other side loses the right to make offers.
+      - It has no effect on the talks.
+    answer: 0
+    why: A narrower set of ratifiable agreements can be a source of strength and a source of failure.
+  - q: Why identify possible blocking coalitions before talks with many parties?
+    options:
+      - So that they can be excluded without notice.
+      - Because coalitions are always unlawful.
+      - So that each party receives an equal share.
+      - Because a group large enough to stop a decision can defeat the agreement, and its concerns need early attention.
+    answer: 3
+    why: An overlooked group able to block can undo work that everyone else supports.
+  - q: A partner abroad answers a proposal with "We will study it carefully" and changes the subject. What is a sensible response?
+    options:
+      - Treat it as acceptance and send the invoice.
+      - End all contact.
+      - Demand a yes or no in front of everyone.
+      - Treat it as a possible polite refusal and gently ask what would need to change or what happens next.
+    answer: 3
+    why: Indirect refusals need gentle confirmation rather than pressure or assumption.
+  - q: A claim of 5,000,000 francs has a 50 per cent chance of success and would cost 1,000,000 francs to pursue. Ignoring delay, what is its expected net value?
+    options:
+      - 1,500,000 francs
+      - 2,500,000 francs
+      - 4,000,000 francs
+      - 500,000 francs
+    answer: 0
+    why: Half of 5,000,000 is 2,500,000, and after costs of 1,000,000 that leaves 1,500,000.
+  - q: A contract requires talks between named contacts, then mediation and only then arbitration. What is the main purpose of these steps?
+    options:
+      - To guarantee that one side always wins.
+      - To prevent any dispute from arising.
+      - To try cheaper and more cooperative methods before a binding decision.
+      - To replace the need to perform the contract.
+    answer: 2
+    why: An escalation clause gives disputes an ordered path that begins with the parties themselves.
+
+resources:
+  - title: "The walk from \"no\" to \"yes\""
+    url: https://www.ted.com/talks/william_ury_the_walk_from_no_to_yes
+    by: William Ury, TEDxMidwest 2010
+    kind: Video
+    note: An eighteen-minute talk by a co-author of Getting to Yes on the role of a third side in hard disputes.
+  - title: "Getting to Yes: Negotiating Agreement Without Giving In"
+    url: https://www.pon.harvard.edu/shop/getting-to-yes-negotiating-agreement-without-giving-in
+    by: Roger Fisher, William Ury and Bruce Patton
+    kind: Book
+    note: The best-known statement of principled negotiation, built on interests, options and fair standards.
+  - title: The Art and Science of Negotiation
+    url: https://www.pon.harvard.edu/shop/art-science-of-negotiation-the/
+    by: Howard Raiffa, Harvard University Press
+    kind: Book
+    note: A foundational work that applies decision analysis to two-party and many-party bargaining.
+  - title: "Bargaining for Advantage: Negotiation Strategies for Reasonable People"
+    url: https://www.penguinrandomhouse.com/books/298835/bargaining-for-advantage-by-g-richard-shell/
+    by: G. Richard Shell
+    kind: Book
+    note: A practical guide organised around personal style, goals, standards, relationships, interests and leverage.
+  - title: "Negotiation Genius"
+    url: https://www.penguinrandomhouse.com/books/106602/negotiation-genius-by-deepak-malhotra-and-max-bazerman/
+    by: Deepak Malhotra and Max Bazerman
+    kind: Book
+    note: Research-based advice on investigating interests, avoiding biases and handling difficult counterparts.
+  - title: Power and Negotiation (15.665)
+    url: https://ocw.mit.edu/courses/15-665-power-and-negotiation-spring-2014
+    by: MIT OpenCourseWare
+    kind: Course
+    note: Materials from a graduate course, shared under a Creative Commons non-commercial licence.
+  - title: Program on Negotiation daily articles
+    url: https://www.pon.harvard.edu/daily/
+    by: Program on Negotiation, Harvard Law School
+    kind: Reading
+    note: Short articles on negotiation research and cases, useful for following up single topics.
+
+sources:
+  - id: openstax-ob
+    title: "Organizational Behavior, section 14.4: Negotiation Behavior"
+    by: "OpenStax, Rice University"
+    url: "https://openstax.org/books/organizational-behavior/pages/14-4-negotiation-behavior"
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mit-walton
+    title: "A classic negotiation framework still applicable after 50 years"
+    by: "MIT Sloan School of Management, Ideas Made to Matter"
+    url: "https://mitsloan.mit.edu/ideas-made-to-matter/a-classic-negotiation-framework-still-applicable-after-50-years"
+    licence: "Copyright MIT Sloan"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: follett
+    title: "Constructive Conflict (1925)"
+    by: "Mary Parker Follett"
+    url: "https://psychsafety.com/wp-content/uploads/2025/11/FollettConstructiveConflict.pdf"
+    licence: "Rights not confirmed"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: pon-principled
+    title: "Principled Negotiation: Focus on Interests to Create Value"
+    by: "Program on Negotiation, Harvard Law School"
+    url: "https://www.pon.harvard.edu/daily/negotiation-skills-daily/principled-negotiation-focus-interests-create-value/"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: curhan-svi
+    title: "What Do People Value When They Negotiate? Mapping the Domain of Subjective Value in Negotiation"
+    by: "Curhan, Elfenbein and Xu; MIT Sloan working paper, published in Journal of Personality and Social Psychology (2006)"
+    url: "https://dspace.mit.edu/handle/1721.1/18234"
+    licence: "Copyright the authors"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mit-ocw
+    title: "Power and Negotiation (15.665), Spring 2014"
+    by: "MIT OpenCourseWare"
+    url: "https://ocw.mit.edu/courses/15-665-power-and-negotiation-spring-2014"
+    licence: "CC BY-NC-SA 4.0"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: pon-batna
+    title: "BATNA: articles on the best alternative to a negotiated agreement"
+    by: "Program on Negotiation, Harvard Law School"
+    url: "https://www.pon.harvard.edu/tag/batna"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: pon-zopa
+    title: "How to Find the ZOPA in Business Negotiations"
+    by: "Program on Negotiation, Harvard Law School"
+    url: "https://www.pon.harvard.edu/daily/business-negotiations/how-to-find-the-zopa-in-business-negotiations/"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: pon-checklist
+    title: "A Negotiation Preparation Checklist"
+    by: "Program on Negotiation, Harvard Law School"
+    url: "https://www.pon.harvard.edu/daily/negotiation-skills-daily/negotiation-preparation-checklist/"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: brett-1996
+    title: "Alternatives to having a BATNA in dyadic negotiation: the influence of goals, self-efficacy, and alternatives on negotiated outcomes"
+    by: "Brett, Pinkley and Jackofsky, International Journal of Conflict Management 7 (1996)"
+    url: "https://asu.elsevierpure.com/en/publications/alternatives-to-having-a-batna-in-dyadic-negotiation-the-influenc/"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: nara-prologue
+    title: "Jefferson Buys Louisiana Territory, and the Nation Moves Westward"
+    by: "Wayne T. De Cesar and Susan Page, Prologue 35 (2003), US National Archives"
+    url: "https://www.archives.gov/publications/prologue/2003/spring/louisiana-purchase"
+    licence: "US government work"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: monticello
+    title: "The Louisiana Purchase"
+    by: "Thomas Jefferson Foundation, Monticello"
+    url: "https://www.monticello.org/the-louisiana-purchase"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: galinsky-2008
+    title: "It Pays to Know Your Opponent: Success in Negotiations Improved by Perspective-Taking, but Limited by Empathy"
+    by: "Association for Psychological Science, on Galinsky and colleagues (2008)"
+    url: "https://www.psychologicalscience.org/news/releases/it-pays-to-know-your-opponent-success-in-negotiations-improved-by-perspective-taking-but-limited-by-empathy.html"
+    licence: "Copyright APS"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: northcraft-1987
+    title: "Experts, amateurs, and real estate: An anchoring-and-adjustment perspective on property pricing decisions"
+    by: "Northcraft and Neale, Organizational Behavior and Human Decision Processes 39 (1987)"
+    url: "https://ideas.repec.org/a/eee/jobhdp/v39y1987i1p84-97.html"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: galinsky-2001
+    title: "First offers as anchors: The role of perspective-taking and negotiator focus"
+    by: "Galinsky and Mussweiler, Journal of Personality and Social Psychology 81 (2001)"
+    url: "https://pubmed.ncbi.nlm.nih.gov/11642352"
+    licence: "© American Psychological Association"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: mason-2013
+    title: "New research shows asking precise, not round, number during negotiations"
+    by: "Columbia Business School, on Mason and colleagues (2013)"
+    url: "https://business.columbia.edu/press-release/cbs-press-releases/new-research-shows-asking-precise-not-round-number-during"
+    licence: "Copyright Columbia Business School"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: loschelder-2016
+    title: "$384,961.42 for a House? When Precise Bids Work, and When They Backfire"
+    by: "Association for Psychological Science, on Loschelder and colleagues (2016)"
+    url: "https://www.psychologicalscience.org/news/releases/384961-42-for-a-house-when-precise-bids-work-and-when-they-backfire.html"
+    licence: "Copyright APS"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ames-2015
+    title: "Tandem anchoring: Informational and politeness effects of range offers in social exchange"
+    by: "Ames and Mason, Journal of Personality and Social Psychology 108 (2015)"
+    url: "https://pubmed.ncbi.nlm.nih.gov/25603375/"
+    licence: "© American Psychological Association"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cialdini-replication
+    title: "Does social psychology persist over half a century? A direct replication of Cialdini et al.’s (1975) classic door-in-the-face technique"
+    by: "Genschow and colleagues, Journal of Personality and Social Psychology 120 (2021)"
+    url: "https://research.tilburguniversity.edu/en/publications/does-social-psychology-persist-over-half-a-century-a-direct-repli/"
+    licence: "© American Psychological Association"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rubinstein-1982
+    title: "Perfect Equilibrium in a Bargaining Model"
+    by: "Ariel Rubinstein, Econometrica 50 (1982)"
+    url: "https://www.econometricsociety.org/publications/econometrica/1982/01/01/perfect-equilibrium-bargaining-model"
+    licence: "Copyright the Econometric Society"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: henrich-2001
+    title: "In Search of Homo Economicus: Behavioral Experiments in 15 Small-Scale Societies"
+    by: "Henrich and colleagues, American Economic Review 91 (2001)"
+    url: "https://authors.library.caltech.edu/11498"
+    licence: "Copyright the American Economic Association"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: nash-1950
+    title: "The Bargaining Problem"
+    by: "John F. Nash, Econometrica 18 (1950)"
+    url: "https://www.econometricsociety.org/publications/econometrica/1950/04/01/bargaining-problem"
+    licence: "Copyright the Econometric Society"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: pon-hardball
+    title: "10 Hard-Bargaining Tactics to Watch Out For"
+    by: "Program on Negotiation, Harvard Law School"
+    url: "https://www.pon.harvard.edu/daily/batna/10-hard-bargaining-tactics"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: camp-david
+    title: "Camp David Accords and the Arab-Israeli Peace Process"
+    by: "Office of the Historian, US Department of State"
+    url: "https://history.state.gov/milestones/1977-1980/camp-david"
+    licence: "US government work"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: thompson-hastie
+    title: "Social perception in negotiation"
+    by: "Thompson and Hastie, Organizational Behavior and Human Decision Processes 47 (1990)"
+    url: "https://www.kellogg.northwestern.edu/faculty/research/detail/1990/social-perception-in-negotiation"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: medvec-2005
+    title: "Putting more on the table: How making multiple offers can increase the final value of the deal"
+    by: "Medvec and Galinsky, Negotiation 8 (2005)"
+    url: "https://www.kellogg.northwestern.edu/faculty/research/detail/2005/putting-more-on-the-table-how-making-multiple-offers/"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: bazerman-gillespie
+    title: "Betting on the future: the virtues of contingent contracts"
+    by: "Bazerman and Gillespie, Harvard Business Review 77 (1999)"
+    url: "https://pubmed.ncbi.nlm.nih.gov/10621265"
+    licence: "© Harvard Business School Publishing"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: raiffa-post
+    title: "Congratulations, You Reached Agreement. Now Can You Make It Better?"
+    by: "Joshua N. Weiss, The Book of Real-World Negotiations (Wiley, 2020)"
+    url: "https://www.oreilly.com/library/view/the-book-of/9781119616191/c03.xhtml"
+    licence: "all rights reserved"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: lax-sebenius
+    title: "Summary of The Manager as Negotiator: The Negotiator’s Dilemma, by David Lax and James Sebenius"
+    by: "Beyond Intractability"
+    url: "https://www.beyondintractability.org/artsum/lax-themanager"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: huang-2017
+    title: "Asking Questions Increases Likability"
+    by: "Association for Psychological Science, on Huang and colleagues (2017)"
+    url: "https://psychologicalscience.org/news/minds-business/asking-questions-increases-likability.html"
+    licence: "Copyright APS"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: rackham-handout
+    title: "Negotiation Communication Behaviors, summarising Neil Rackham’s research"
+    by: "Mitchell Hamline School of Law, Dispute Resolution Institute"
+    url: "https://mitchellhamline.edu/dri-skills-lab/wp-content/uploads/sites/1003/2025/06/Negotiation-Communication-Behaviors.pdf"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: morris-2002
+    title: "Schmooze or lose: Social friction and lubrication in e-mail negotiations"
+    by: "Morris, Nadler, Kurtzberg and Thompson, Stanford GSB working paper, published in Group Dynamics 6 (2002)"
+    url: "https://www.gsb.stanford.edu/faculty-research/working-papers/schmooze-or-lose-social-friction-lubrication-e-mail-negotiations"
+    licence: "Copyright the authors"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: de-dreu-1994
+    title: "Effects of gain-loss frames in negotiation: Loss aversion, mismatching, and frame adoption"
+    by: "De Dreu and colleagues, Organizational Behavior and Human Decision Processes 60 (1994)"
+    url: "https://dare.uva.nl/id/fde1d854-d82f-4d3c-8515-824d0cd87bd6"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: pon-expect
+    title: "When We Expect Too Much"
+    by: "Program on Negotiation, Harvard Law School"
+    url: "https://www.pon.harvard.edu/daily/business-negotiations/when-we-expect-too-much"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: thompson-loewenstein
+    title: "Egocentric interpretations of fairness and interpersonal conflict"
+    by: "Thompson and Loewenstein, Organizational Behavior and Human Decision Processes 51 (1992)"
+    url: "https://www.kellogg.northwestern.edu/academics-research/research/detail/1992/egocentric-interpretations-of-fairness-and-interpersonal-conflict"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: babcock-loewenstein
+    title: "Explaining Bargaining Impasse: The Role of Self-Serving Biases"
+    by: "Babcock and Loewenstein, Journal of Economic Perspectives 11 (1997)"
+    url: "https://ideas.repec.org/a/aea/jecper/v11y1997i1p109-26.html"
+    licence: "Copyright the American Economic Association"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ross-stillinger
+    title: "Barriers to conflict resolution"
+    by: "Lee Ross and Constance Stillinger, Negotiation Journal 7 (1991)"
+    url: "https://link.springer.com/doi/10.1007/BF01000332"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: bazerman-samuelson
+    title: "I Won the Auction but Don’t Want the Prize"
+    by: "Bazerman and Samuelson, Journal of Conflict Resolution 27 (1983)"
+    url: "https://www.cs.princeton.edu/courses/archive/spr10/cos444/papers/BazermanSamuelson83.pdf"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: charness-levin
+    title: "The Origin of the Winner’s Curse: A Laboratory Study"
+    by: "Charness and Levin, American Economic Journal: Microeconomics 1 (2009)"
+    url: "https://faculty.econ.ucsb.edu/~charness/papers/origin.pdf"
+    licence: "Copyright the American Economic Association"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: shubik-1971
+    title: "The Dollar Auction game: a paradox in noncooperative behavior and escalation"
+    by: "Martin Shubik, Journal of Conflict Resolution 15 (1971)"
+    url: "https://econpapers.repec.org/RePEc:sae:jocore:v:15:y:1971:i:1:p:109-111"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: brooks-anxiety
+    title: "Overcoming Nervous Nelly"
+    by: "Harvard Business School Working Knowledge, on Brooks and Schweitzer"
+    url: "https://www.library.hbs.edu/working-knowledge/overcoming-nervous-nelly"
+    licence: "© Harvard Business School Publishing"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: brooks-2014
+    title: "Get excited: Reappraising pre-performance anxiety as excitement"
+    by: "Alison Wood Brooks, Journal of Experimental Psychology: General 143 (2014)"
+    url: "https://pubmed.ncbi.nlm.nih.gov/24364682/"
+    licence: "© American Psychological Association"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: van-kleef-2004
+    title: "The interpersonal effects of anger and happiness in negotiations"
+    by: "Van Kleef, De Dreu and Manstead, Journal of Personality and Social Psychology 86 (2004)"
+    url: "https://dare.uva.nl/id/7873be73-e316-4e45-9d74-5a78c9c58616"
+    licence: "© American Psychological Association"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: schweitzer-2006
+    title: "Promises and lies: Restoring violated trust"
+    by: "Schweitzer, Hershey and Bradlow, Organizational Behavior and Human Decision Processes 101 (2006)"
+    url: "https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Promises-and-Lies.pdf"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: kim-2004
+    title: "Removing the shadow of suspicion: The effects of apology versus denial for repairing competence- versus integrity-based trust violations"
+    by: "Kim, Ferrin, Cooper and Dirks, Journal of Applied Psychology 89 (2004)"
+    url: "https://ink.library.smu.edu.sg/lkcsb_research/686"
+    licence: "© American Psychological Association"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: openstax-power
+    title: "Organizational Behavior, section 13.1: Power in Interpersonal Relations"
+    by: "OpenStax, Rice University"
+    url: "https://openstax.org/books/organizational-behavior/pages/13-1-power-in-interpersonal-relations"
+    licence: "CC BY 4.0"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: magee-2007
+    title: "Power, propensity to negotiate, and moving first in competitive interactions"
+    by: "Magee, Galinsky and Gruenfeld, Personality and Social Psychology Bulletin 33 (2007)"
+    url: "https://pubmed.ncbi.nlm.nih.gov/17259581/"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cialdini-iaw
+    title: "The Complete Library of Books and Publications by Dr. Robert Cialdini"
+    by: "Influence at Work"
+    url: "https://www.influenceatwork.com/books/"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: sins-scale
+    title: "Extending and testing a five factor model of ethical and unethical bargaining tactics: Introducing the SINS scale"
+    by: "Robinson, Lewicki and Donahue, Journal of Organizational Behavior 21 (2000)"
+    url: "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_57757888"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: saylor-misrepresentation
+    title: "Business Law and the Legal Environment: Misrepresentation"
+    by: "Saylor Academy open textbook"
+    url: "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s13-02-misrepresentation.html"
+    licence: "CC BY-NC-SA 3.0"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: uncac-nutshell
+    title: "UNCAC in a nutshell"
+    by: "U4 Anti-Corruption Resource Centre (2019)"
+    url: "https://www.u4.no/publications/uncac-in-a-nutshell-2019/fullversion"
+    licence: "see publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: leibbrandt-list
+    title: "Do Women Avoid Salary Negotiations? Evidence from a Large Scale Natural Field Experiment"
+    by: "Leibbrandt and List, NBER Working Paper 18511 (2012)"
+    url: "https://www.nber.org/papers/w18511"
+    licence: "Copyright the authors"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: bowles-2007
+    title: "Social incentives for gender differences in the propensity to initiate negotiations: Sometimes it does hurt to ask"
+    by: "Bowles, Babcock and Lai, Organizational Behavior and Human Decision Processes 103 (2007)"
+    url: "https://gap.hks.harvard.edu/social-incentives-gender-differences-propensity-initiate-negotiations-sometimes-it-does-hurt-ask"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: kugler-pon
+    title: "Negotiation Research You Can Use: When Men Are and Aren’t More Likely to Negotiate than Women"
+    by: "Program on Negotiation, Harvard Law School"
+    url: "https://www.pon.harvard.edu/daily/leadership-skills-daily/negotiation-research-you-can-use-when-men-are-and-arent-more-likely-to-negotiate-than-women-nb/"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: thompson-teams-1996
+    title: "Team negotiation: An examination of integrative and distributive bargaining"
+    by: "Thompson, Peterson and Brodt, Journal of Personality and Social Psychology 70 (1996)"
+    url: "https://www.kellogg.northwestern.edu/academics-research/research/detail/1996/team-negotiation-an-examination-of-integrative-and-distributive-bargaining"
+    licence: "© American Psychological Association"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: putnam-1988
+    title: "Diplomacy and domestic politics: the logic of two-level games"
+    by: "Robert D. Putnam, International Organization 42 (1988)"
+    url: "https://doi.org/10.1017/s0020818300027697"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: susskind-convening
+    title: "Conducting a Conflict Assessment (The Consensus Building Handbook, chapter 2)"
+    by: "Susskind and Thomas-Larmer, MIT-Harvard Public Disputes Program"
+    url: "https://web.mit.edu/publicdisputes/practice/cbh_ch2.html"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: sebenius-backward
+    title: "A Better Way to Negotiate: Backward"
+    by: "Harvard Business School Working Knowledge, on James Sebenius"
+    url: "https://www.library.hbs.edu/working-knowledge/a-better-way-to-negotiate-backward"
+    licence: "© Harvard Business School Publishing"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: shapley-1952
+    title: "A Value for n-Person Games"
+    by: "Lloyd S. Shapley, RAND Corporation P-295 (1952)"
+    url: "https://www.rand.org/pubs/papers/P295.html"
+    licence: "Copyright RAND"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: roth-match
+    title: "The Origins, History, and Design of the Resident Match"
+    by: "Alvin E. Roth, JAMA 289 (2003)"
+    url: "https://stanford.edu/~alroth/papers/JAMA.OriginsAndHistoryNRMP.Roth.pdf"
+    licence: "Copyright American Medical Association"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: salacuse-survey
+    title: "Ten Ways That Culture Affects Negotiating Style: Some Survey Results"
+    by: "Jeswald W. Salacuse, Negotiation Journal 14 (1998), abstract at NCJRS"
+    url: "https://ojp.gov/ncjrs/virtual-library/abstracts/ten-ways-culture-affects-negotiating-style-some-survey-results"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: salacuse-tufts
+    title: "Jeswald Salacuse’s column on negotiating styles across cultures"
+    by: "Tufts Magazine, winter 2010"
+    url: "https://news.tufts.edu/magazine/winter2010/columns/life.html"
+    licence: "Copyright Tufts University"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: aslani-2016
+    title: "Dignity, face, and honor cultures: A study of negotiation strategy and outcomes in three cultures"
+    by: "Aslani and colleagues, Journal of Organizational Behavior 37 (2016)"
+    url: "https://www.kellogg.northwestern.edu/academics-research/research/detail/2015/dignity-face-and-honor-cultures-a-study-of-negotiation/"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: gelfand-2011
+    title: "Differences Between Tight and Loose Cultures: A 33-Nation Study"
+    by: "Gelfand and colleagues, Science 332 (2011)"
+    url: "https://doi.org/10.1126/science.1197754"
+    licence: "Copyright AAAS"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: diangitukwa-2014
+    title: "La lointaine origine de la gouvernance en Afrique : l’arbre à palabres"
+    by: "Fweley Diangitukwa, Revue Gouvernance 11 (2014)"
+    url: "https://www.erudit.org/en/revue/gouvernance/2014/v11/n1/1038881ar.pdf"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: bidima-palabre
+    title: "Palabre"
+    by: "Jean-Godefroy Bidima, Diogenes"
+    url: "https://core-prod.cambridgecore.org/core/services/aop-cambridge-core/content/view/97BC2013515EBEC81A6DD9397D0CA2DC/S0392192100323240a.pdf/palabre.pdf"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: maraire-2024
+    title: "The Pursuit of an Appropriate Dispute Resolution Philosophy for Africa"
+    by: "Wesley Maraire, Journal of African Law (2024)"
+    url: "https://www.cambridge.org/core/product/7A4F20403D74637C2CE299632C20EF27/core-reader"
+    licence: "see publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: informea-indaba
+    title: "Indaba, in the Negotiators’ Toolkit glossary"
+    by: "InforMEA, United Nations Environment Programme"
+    url: "https://informea.org/en/negotiators-toolkit/glossary/indaba"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: indaba-wef
+    title: "This simple negotiation tactic helped bring 195 countries to consensus"
+    by: "World Economic Forum, republished from Quartz (2015)"
+    url: "https://www.weforum.org/stories/leadership/this-simple-negotiation-tactic-helped-bring-195-countries-to-consensus/"
+    licence: "Copyright the publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ertel
+    title: "Getting Past Yes: Negotiating as if Implementation Mattered"
+    by: "Danny Ertel, Harvard Business Review (2004), at Vantage Partners"
+    url: "https://www.vantagepartners.com/insights/getting-past-yes-negotiating-as-if-implementation-mattered"
+    licence: "© Harvard Business School Publishing"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: un-mediation
+    title: "United Nations Guidance for Effective Mediation"
+    by: "United Nations (2012)"
+    url: "https://peacemaker.un.org/sites/default/files/document/files/2022/08/guidanceeffectivemediationundpa2012english0_0.pdf"
+    licence: "Copyright United Nations"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: kenya-agenda
+    title: "Kenyan National Dialogue and Reconciliation: Annotated Agenda and Timetable"
+    by: "PA-X Peace Agreements Database, University of Edinburgh"
+    url: "https://www.peaceagreements.org/view/1075/"
+    licence: "see publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: kenya-pax
+    title: "Acting Together for Kenya: Agreement on the Principles of Partnership of the Coalition Government"
+    by: "PA-X Peace Agreements Database, University of Edinburgh"
+    url: "https://www.peaceagreements.org/view/693/"
+    licence: "see publisher"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ohada-mediation
+    title: "Uniform Act on Mediation"
+    by: "Organisation for the Harmonisation of Business Law in Africa (OHADA)"
+    url: "https://www.ohada.org/en/uniform-act-on-mediation/"
+    licence: "Official legal text"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: ohada-arbitration
+    title: "Arbitration law"
+    by: "Organisation for the Harmonisation of Business Law in Africa (OHADA)"
+    url: "https://www.ohada.org/en/arbitration-law/"
+    licence: "Official legal text"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: singapore-convention
+    title: "Nigeria ratifies the United Nations Convention on International Settlement Agreements Resulting from Mediation"
+    by: "United Nations Information Service Vienna (2023)"
+    url: "https://unis.unvienna.org/unis/en/pressrels/2023/unisl352.html"
+    licence: "Copyright United Nations"
+    use: consulted
+    accessed: "2026-12-30"
+  - id: cameroon-labour
+    title: "Loi n° 92/007 du 14 août 1992 portant Code du travail"
+    by: "Republic of Cameroon, text at UNEP Law and Environment Assistance Platform"
+    url: "https://leap.unep.org/en/countries/cm/national-legislation/loi-ndeg92-007-du-14-aout-1992-portant-code-du-travail"
+    licence: "Official legal text"
+    use: consulted
+    accessed: "2026-12-30"

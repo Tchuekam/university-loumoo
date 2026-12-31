@@ -35,27 +35,27 @@ quiz:
     why: The price must cover the cost and at least match the profit given up, so 4 million plus 1 million.
   - q: A buyer will pay at most 90,000 francs and a seller will accept no less than 100,000. What follows?
     options:
-      - There is no zone of agreement on price alone, so they should part or change what is being traded.
+      - The buyer must pay at least 100,000 francs.
       - The fair price is 95,000 francs.
       - The seller should concede to 90,000 francs.
-      - The buyer must pay at least 100,000 francs.
-    answer: 0
+      - There is no zone of agreement on price alone, so they should part or change what is being traded.
+    answer: 3
     why: No price satisfies both limits. Agreement needs either a change in the terms of the deal or a change in an alternative.
   - q: What is the main difference between a target and a reservation point?
     options:
       - A target is secret and a reservation point is announced.
-      - A target is what you aim for; a reservation point is the worst you will accept.
       - A target applies to buyers and a reservation point to sellers.
+      - A target is what you aim for; a reservation point is the worst you will accept.
       - They are two names for one number.
-    answer: 1
+    answer: 2
     why: Aiming only for your limit invites a poor result, so the two must be kept separate.
   - q: In the chapter's example, the seller's reservation price is 360,000 francs and the buyer's is 480,000 francs. At a price of 420,000, how is the surplus on each set divided?
     options:
       - All of it goes to the seller.
       - 40,000 to the seller and 80,000 to the buyer.
-      - 80,000 to the seller and 40,000 to the buyer.
       - 60,000 to each.
-    answer: 3
+      - 80,000 to the seller and 40,000 to the buyer.
+    answer: 2
     why: The seller gains 420,000 minus 360,000 and the buyer 480,000 minus 420,000, which is 60,000 each.
   - q: Which action most directly strengthens a negotiator's position?
     options:
@@ -83,7 +83,7 @@ Finding the best alternative is work. It means listing possibilities, finding ou
 
 An alternative is a course of action. To use it at the table you turn it into a number or a set of terms: the **reservation point**, also called the reservation price or walk-away point. It is the deal at which you would be indifferent between agreeing and taking your alternative. Anything better, you accept; anything worse, you refuse.
 
-For Nkem the conversion is direct. The order would cost her 300,000 francs a set, or 12 million francs for forty sets. If she refuses it, she expects smaller orders to fill the same weeks. She cannot be sure how many will come. Her best judgement is that there is a 70 per cent chance they will earn her 3 million francs and a 30 per cent chance they will earn only 1 million. The **expected value** of that alternative weights each result by its chance.
+For Nkem the conversion is direct. The order would cost her 300,000 francs a set, or 12 million francs for forty sets. Turning it down would leave the workshop free for other work, mostly smaller orders, but she cannot be sure how many will come. Her best judgement is that there is a 70 per cent chance they will earn her 3 million francs and a 30 per cent chance they will earn only 1 million. The **expected value** of that alternative weights each result by its chance.
 
 ```python
 cost_per_set = 300_000
