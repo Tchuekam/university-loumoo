@@ -103,6 +103,7 @@ The tests give different verdicts on techniques that look alike.
 | A comparison | It uses relevant options and stated assumptions | It compares unlike things to flatter one |
 | A default | It serves most people and is easy to change | It charges those who do not notice |
 | Fear | The danger is real, proportioned and answerable | It is exaggerated or aimed at guilt |
+| A smaller pack | The new quantity is stated where buyers will see it | It relies on the change going unnoticed |
 | A decoy | Every option shown is one some buyer should choose | An option exists only to mislead |
 
 Three further cases show why judgment is still needed. Telling a buyer that most of her street uses the filter is fair if true, and unfair if said to make her feel she is the odd one out and must hurry. Reminding a parent that children are more easily harmed by unsafe water is fair information, and unfair when repeated until she cannot think about anything else. Asking a buyer to read back the terms is protection for both, unless it is done so quickly and formally that she agrees in order to end the discomfort. The same words can respect or exploit, depending on whether they leave room to think.

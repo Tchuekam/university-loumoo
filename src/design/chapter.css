@@ -549,6 +549,16 @@
 }
 
 @media (max-width: 34rem) {
+  /* Room for a row label such as "Necessity" without breaking it mid-word. */
+  .chapter .dg-grid thead th:first-child {
+    width: 26%;
+  }
+
+  .chapter .dg-grid tbody th {
+    padding-inline: 0;
+    hyphens: auto;
+  }
+
   .chapter .dg-grid thead th:first-child span {
     display: block;
     width: 1px;

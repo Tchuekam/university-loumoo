@@ -67,9 +67,9 @@ quiz:
     why: The same words can express different obstacles with different remedies.
 ---
 
-Two helpers sold for Sanaga one Saturday. The first had learned a speech and delivered it to everyone, faster when interrupted. The second began by asking where the household got its drinking water and what was tiresome about it, and said very little until she had heard the answer. By afternoon they had spoken to about the same number of people. The second had sold three units and arranged two visits.
+Two helpers sold for Sanaga one Saturday. The first had learned a speech and delivered it to everyone, faster when interrupted. The second began by asking where the household got its drinking water and what was tiresome about it, and said very little until she had heard the answer. By afternoon they had spoken to about the same number of people. The second had sold three units and arranged two visits, the first one unit.
 
-One morning proves nothing. The difference between the two is nevertheless the subject of this chapter: how knowledge of buyers is put to work in a conversation, and what changes when the buyer is an organisation.
+One day proves nothing. The difference between the two is nevertheless the subject of this chapter: how knowledge of buyers is put to work in a conversation, and what changes when the buyer is an organisation.
 
 ## A conversation with a purpose
 

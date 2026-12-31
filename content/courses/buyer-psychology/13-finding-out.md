@@ -188,14 +188,14 @@ Twenty visits produce a heap of remarks. Sorting them takes method. Write each d
 
 Be on guard against the natural tendency to notice what agrees with what you already believed. Before reading the notes, write down what you expect to find, and afterwards look specifically for remarks that contradict it. Ask a colleague to group a sample of the lines independently and discuss the differences. The aim is not to make the findings look certain but to make it possible for them to surprise you.
 
-| Reason heard | Households that bought | Households that did not | What to check next |
+| Reason heard | Bought | Did not | What to check next |
 | --- | --- | --- | --- |
 | Cost of the whole sum | 2 | 11 | Whether instalments change the result |
 | Another person must agree | 5 | 7 | Whether that person was present |
 | Already uses drops | 0 | 4 | What they dislike about drops |
 | No space for the unit | 0 | 3 | Whether a smaller or raised unit would fit |
 
-The figures in the table are invented to show the form. Note what it does not say: that price is the main reason in the town. It says what was heard from the households visited, by the people who visited them.
+The columns count households, and the figures are invented to show the form. Note what it does not say: that price is the main reason in the town. It says what was heard from the households visited, by the people who visited them.
 
 ## Treating people properly
 

@@ -71,7 +71,7 @@ sales:
 marketing:
   - { id: digital-marketing, title: Digital Marketing, level: 1, status: published }
   - { id: branding, title: Branding, level: 1, status: planned }
-  - { id: buyer-psychology, title: Buyer and Customer Psychology, level: 1, status: draft, covers: [Sales Psychology] }
+  - { id: buyer-psychology, title: Buyer and Customer Psychology, level: 1, status: published, covers: [Sales Psychology] }
   - { id: seo, title: Search Engine Optimization, level: 2, status: planned }
   - { id: social-media-marketing, title: Social Media Marketing, level: 1, status: planned }
   - { id: performance-marketing, title: Performance Marketing, level: 2, status: planned }
